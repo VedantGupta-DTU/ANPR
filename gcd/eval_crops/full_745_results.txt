@@ -1,0 +1,43 @@
+=== ZERO-SHOT parseq_tiny ===
+=== parseq_tiny_zeroshot on CSD crops (n=744) ===
+exact-match: 123/744 = 16.53%  (Wilson 95% CI [14.0, 19.4])
+CER: 47.21%
+per-image predictions -> gcd/eval_crops/preds_parseq_tiny_zeroshot.csv
+
+=== TINY-FT eval_gcd ===
+=== Repair vs Decoding on CSD crops (n=744, parseq_tiny) ===
+A greedy            254/744 =  34.14%  CI [30.8, 37.6]  CER 39.47%
+B greedy+repair     257/744 =  34.54%  CI [31.2, 38.0]  CER 39.49%
+C GCLD              293/744 =  39.38%  CI [35.9, 42.9]  CER 38.53%
+
+McNemar B vs C: repair-only wins=10  gcld-only wins=46  p=1.25e-06
+DAY    n=365  greedy  63.8%  repair  64.4%  gcld  72.3%
+NIGHT  n=361  greedy   3.3%  repair   3.3%  gcld   5.0%
+
+per-image results -> gcd/eval_crops/gcd_compare_parseq_tiny.csv
+
+=== BASE-FT eval_gcd ===
+=== Repair vs Decoding on CSD crops (n=744, parseq) ===
+A greedy            273/744 =  36.69%  CI [33.3, 40.2]  CER 38.62%
+B greedy+repair     275/744 =  36.96%  CI [33.6, 40.5]  CER 38.72%
+C GCLD              285/744 =  38.31%  CI [34.9, 41.9]  CER 38.33%
+
+McNemar B vs C: repair-only wins=14  gcld-only wins=24  p=1.43e-01
+DAY    n=365  greedy  67.4%  repair  67.4%  gcld  71.0%
+NIGHT  n=361  greedy   4.7%  repair   5.0%  gcld   4.7%
+
+per-image results -> gcd/eval_crops/gcd_compare_parseq.csv
+
+=== PADDLE lattice eval ===
+
+=== PP-OCRv5 lattice: repair vs decoding (n=744) ===
+A greedy            188/744 =  25.27%  CI [22.3, 28.5]  CER 44.16%
+B greedy+repair     221/744 =  29.70%  CI [26.5, 33.1]  CER 43.77%
+C GCLD              276/744 =  37.10%  CI [33.7, 40.6]  CER 40.42%
+McNemar repair vs gcld: first-only=4 second-only=59 p=1.38e-13
+McNemar greedy vs repair: first-only=0 second-only=33 p=2.33e-10
+DAY    n=365  greedy  48.5%  repair  56.2%  gcld  68.8%
+NIGHT  n=361  greedy   1.9%  repair   2.8%  gcld   4.4%
+BLUR   n= 51  greedy   3.9%  repair   5.9%  gcld  13.7%
+
+per-image results -> gcd/eval_crops/gcd_compare_paddle.csv

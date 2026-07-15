@@ -16,13 +16,55 @@
         {
             "attributes": {
                 "id": 1,
-                "coordinates": [
-                    0,
-                    0
-                ],
+                "coordinates": [0, 0],
                 "active": true
             },
             "relationships": {}
+        },
+        {
+            "attributes": {
+                "id": 2,
+                "coordinates": [1, 1],
+                "active": true
+            },
+            "relationships": {}
+        }
+    ],
+    "Topology": [
+        {
+            "attributes": {
+                "id": 1
+            },
+            "relationships": {}
+        }
+    ],
+    "NetworkLink": [
+        {
+            "attributes": {
+                "id": 1,
+                "delay": 5,
+                "bandwidth": 1000,
+                "bandwidth_demand": 0,
+                "active": true
+            },
+            "relationships": {
+                "topology": {
+                    "class": "Topology",
+                    "id": 1
+                },
+                "active_flows": [],
+                "applications": [],
+                "nodes": [
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 1
+                    },
+                    {
+                        "class": "NetworkSwitch",
+                        "id": 2
+                    }
+                ]
+            }
         }
     ],
     "EdgeServer": [
@@ -32,15 +74,12 @@
                 "available": true,
                 "model_name": "Raspberry Pi 4",
                 "cpu": 4,
-                "memory": 4096,
+                "memory": 8192,
                 "disk": 32000,
                 "cpu_demand": 0,
                 "memory_demand": 0,
                 "disk_demand": 0,
-                "coordinates": [
-                    0,
-                    0
-                ],
+                "coordinates": [0, 0],
                 "max_concurrent_layer_downloads": 3,
                 "active": true,
                 "power_model_parameters": {
@@ -61,7 +100,12 @@
                 "services": [],
                 "container_layers": [],
                 "container_images": [],
-                "container_registries": []
+                "container_registries": [
+                    {
+                        "class": "ContainerRegistry",
+                        "id": 1
+                    }
+                ]
             }
         },
         {
@@ -75,10 +119,7 @@
                 "cpu_demand": 0,
                 "memory_demand": 0,
                 "disk_demand": 0,
-                "coordinates": [
-                    1,
-                    1
-                ],
+                "coordinates": [1, 1],
                 "max_concurrent_layer_downloads": 10,
                 "active": true,
                 "power_model_parameters": {
@@ -94,10 +135,15 @@
                 },
                 "network_switch": {
                     "class": "NetworkSwitch",
-                    "id": 1
+                    "id": 2
                 },
                 "services": [],
-                "container_layers": [],
+                "container_layers": [
+                    {
+                        "class": "ContainerLayer",
+                        "id": 1
+                    }
+                ],
                 "container_images": [],
                 "container_registries": [
                     {

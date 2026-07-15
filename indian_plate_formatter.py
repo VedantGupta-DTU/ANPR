@@ -14,7 +14,8 @@ Examples:
 - KA 51 N 0099
 """
 import re
-from typing import Optional, Tuple
+from itertools import product as _product
+from typing import Optional, Tuple, List, Dict
 
 # Valid Indian state codes
 INDIAN_STATE_CODES = [
@@ -58,6 +59,93 @@ INDIAN_STATE_CODES = [
     "WB",  # West Bengal
 ]
 
+# ---------------------------------------------------------------------------
+# RTO District Lookup — maximum known district code per state
+# Source: Indian Ministry of Road Transport & Highways RTO database
+# Used as a SOFT scoring signal, NOT a hard filter — unknown districts
+# still pass validation.
+# ---------------------------------------------------------------------------
+RTO_MAX_DISTRICTS: Dict[str, int] = {
+    "AN": 2,   # Andaman and Nicobar Islands (AN-01 to AN-02)
+    "AP": 39,  # Andhra Pradesh (AP-01 to AP-39)
+    "AR": 22,  # Arunachal Pradesh (AR-01 to AR-22)
+    "AS": 34,  # Assam (AS-01 to AS-34)
+    "BR": 78,  # Bihar (BR-01 to BR-78)
+    "CH": 4,   # Chandigarh (CH-01 to CH-04)
+    "CG": 30,  # Chhattisgarh (CG-01 to CG-30)
+    "DD": 4,   # Daman and Diu / Dadra and Nagar Haveli (DD-01 to DD-04)
+    "DL": 16,  # Delhi (DL-01 to DL-16)
+    "GA": 12,  # Goa (GA-01 to GA-12)
+    "GJ": 39,  # Gujarat (GJ-01 to GJ-39)
+    "HP": 79,  # Himachal Pradesh (HP-01 to HP-79)
+    "HR": 99,  # Haryana (HR-01 to HR-99)
+    "JH": 23,  # Jharkhand (JH-01 to JH-23)
+    "JK": 22,  # Jammu and Kashmir (JK-01 to JK-22)
+    "KA": 72,  # Karnataka (KA-01 to KA-72)
+    "KL": 99,  # Kerala (KL-01 to KL-99)
+    "LA": 4,   # Ladakh (LA-01 to LA-04)
+    "LD": 1,   # Lakshadweep (LD-01)
+    "MH": 53,  # Maharashtra (MH-01 to MH-53)
+    "ML": 10,  # Meghalaya (ML-01 to ML-10)
+    "MN": 7,   # Manipur (MN-01 to MN-07)
+    "MP": 75,  # Madhya Pradesh (MP-01 to MP-75)
+    "MZ": 9,   # Mizoram (MZ-01 to MZ-09)
+    "NL": 10,  # Nagaland (NL-01 to NL-10)
+    "OD": 34,  # Odisha (OD-01 to OD-34)
+    "OR": 34,  # Odisha old code (OR-01 to OR-34)
+    "PB": 75,  # Punjab (PB-01 to PB-75)
+    "PY": 8,   # Puducherry (PY-01 to PY-08)
+    "RJ": 53,  # Rajasthan (RJ-01 to RJ-53)
+    "SK": 8,   # Sikkim (SK-01 to SK-08)
+    "TN": 99,  # Tamil Nadu (TN-01 to TN-99)
+    "TS": 38,  # Telangana (TS-01 to TS-38)
+    "TR": 8,   # Tripura (TR-01 to TR-08)
+    "UK": 20,  # Uttarakhand (UK-01 to UK-20)
+    "UA": 20,  # Uttarakhand old code (UA-01 to UA-20)
+    "UP": 85,  # Uttar Pradesh (UP-01 to UP-85)
+    "WB": 94,  # West Bengal (WB-01 to WB-94)
+}
+
+# ---------------------------------------------------------------------------
+# OCR Confusion Maps — position-aware corrections
+# ---------------------------------------------------------------------------
+
+# When a position MUST be a letter, try these digit→letter conversions.
+# Multiple options listed from most to least likely.
+DIGIT_TO_LETTER_OPTIONS: Dict[str, List[str]] = {
+    '0': ['O', 'D', 'Q'],    # 0 can look like O, D, or Q
+    '1': ['L', 'I'],          # 1 can look like L or I (L FIRST — Bug 1 fix)
+    '2': ['Z'],               # 2 ↔ Z
+    '4': ['A'],               # 4 ↔ A
+    '5': ['S'],               # 5 ↔ S
+    '6': ['G'],               # 6 ↔ G
+    '7': ['T'],               # 7 ↔ T
+    '8': ['B'],               # 8 ↔ B
+    '9': ['G'],               # 9 can look like G in some fonts
+}
+
+# When a position MUST be a digit, try these letter→digit conversions.
+LETTER_TO_DIGIT: Dict[str, str] = {
+    'O': '0', 'D': '0', 'Q': '0',
+    'I': '1', 'L': '1',
+    'Z': '2',
+    'A': '4',
+    'S': '5',
+    'G': '6',
+    'T': '7',
+    'B': '8',
+}
+
+# Letter-to-letter visual confusions for series positions.
+# OCR frequently swaps these because the glyphs are nearly identical
+# on license plates.  Used by _correct_to_letters to generate
+# alternative hypotheses even when the raw character is already a letter.
+LETTER_CONFUSIONS: Dict[str, List[str]] = {
+    'D': ['Q', 'O'],   # D ↔ Q (tail missed), D ↔ O
+    'Q': ['D', 'O'],   # Q tail misread as D; Q circle misread as O
+    'O': ['D', 'Q'],   # O ↔ D / Q
+}
+
 # Common OCR misreadings and corrections
 OCR_CORRECTIONS = {
     # Numbers misread as letters
@@ -86,6 +174,7 @@ class IndianPlateFormatter:
     
     def __init__(self):
         self.state_codes = set(INDIAN_STATE_CODES)
+        self.rto_max = RTO_MAX_DISTRICTS
         
         # Pattern for Indian license plate
         # Format: SS DD SSS NNNN (State-District-Series-Number)
@@ -140,10 +229,17 @@ class IndianPlateFormatter:
         
         return text
     
+    # ------------------------------------------------------------------
+    # Multi-Hypothesis Extraction (replaces blind positional correction)
+    # ------------------------------------------------------------------
+
     def extract_components(self, text: str) -> Optional[Tuple[str, str, str, str]]:
         """
-        Extract license plate components from text
-        
+        Extract license plate components from text using multi-hypothesis
+        parsing. Tries both 1-digit and 2-digit district code splits and
+        picks the hypothesis that requires the fewest character corrections
+        while producing a structurally valid Indian plate.
+
         Args:
             text: Cleaned text
             
@@ -155,180 +251,402 @@ class IndianPlateFormatter:
         # Remove all spaces for pattern matching
         compact = text.replace(' ', '')
         
-        # Heuristic: if raw text is already valid, we should still try corrections
-        # because OCR might read digits as letters (e.g. G -> 6) which fits regex but is wrong.
-        # So we calculate corrected version first.
+        if len(compact) < 5:
+            return None
         
+        # --- Primary path: multi-hypothesis parsing ---
+        hypotheses = self._generate_hypotheses(compact)
+        
+        if hypotheses:
+            # Sort by score (highest first), then fewest corrections as tiebreaker
+            hypotheses.sort(
+                key=lambda h: (h['score'], -h['corrections']),
+                reverse=True,
+            )
+            best = hypotheses[0]
+            return (best['state'], best['district'],
+                    best['series'], best['number'])
+        
+        # --- Fallback: legacy regex on corrected text ---
         corrected = self._apply_ocr_corrections(compact)
-        
-        # Check corrected version
-        match = re.match(r'^([A-Z]{2})(\d{1,2})([A-Z]{1,3})(\d{1,4})$', corrected)
+        match = re.match(
+            r'^([A-Z]{2})(\d{1,2})([A-Z]{1,3})(\d{1,4})$', corrected)
         if match:
-            state, district, series, number = match.groups()
-            
-            # Try alt corrections (0->Q instead of 0->O) to see if it produces
-            # a better result — both must be valid, pick the one with valid state
-            alt_corrected = self._apply_ocr_corrections_alt(compact)
-            alt_match = re.match(r'^([A-Z]{2})(\d{1,2})([A-Z]{1,3})(\d{1,4})$', alt_corrected)
-            
-            if alt_match:
-                alt_state, alt_dist, alt_series, alt_num = alt_match.groups()
-                # Prefer alt only if it changes the series (Q vs O) and
-                # the alt state is valid (or both states are equally valid)
-                if alt_series != series:
-                    primary_state_valid = state in self.state_codes
-                    alt_state_valid = alt_state in self.state_codes
-                    if alt_state_valid and not primary_state_valid:
-                        return alt_match.groups()
-            
             return match.groups()
-             
-        # If corrected verification failed, check if raw was valid
-        match = re.search(r'^([A-Z]{2})(\d{1,2})([A-Z]{1,3})(\d{1,4})$', compact)
+        
+        # Fallback: search (not anchored) in corrected text
+        match = re.search(
+            r'([A-Z]{2})(\d{1,2})([A-Z]{1,3})(\d{1,4})', corrected)
         if match:
-             return match.groups()
-
-        # Try OCR-corrected version with search (not anchored) - fallback
-        match = re.search(r'([A-Z]{2})(\d{1,2})([A-Z]{1,3})(\d{1,4})', corrected)
+            return match.groups()
+        
+        # Fallback: search in raw compact text
+        match = re.search(
+            r'([A-Z]{2})(\d{1,2})([A-Z]{1,3})(\d{1,4})', compact)
         if match:
-             return match.groups()
+            return match.groups()
         
         return None
-    
+
+    def _generate_hypotheses(self, compact: str) -> List[Dict]:
+        """Generate multiple structural parse hypotheses for a compact plate
+        string by trying both 1-digit and 2-digit district codes, and all
+        plausible character corrections at each position.
+        
+        Returns a list of hypothesis dicts with keys:
+            state, district, series, number, corrections, score
+        """
+        if len(compact) < 5:
+            return []
+        
+        hypotheses: List[Dict] = []
+        
+        # Fix state code first (always positions 0-1)
+        state_candidates = self._correct_state(compact[:2])
+        
+        for state in state_candidates:
+            # Try 1-digit district (position 2 only)
+            self._try_district_parse(compact, state, 1, hypotheses)
+            # Try 2-digit district (positions 2-3)
+            self._try_district_parse(compact, state, 2, hypotheses)
+        
+        return hypotheses
+
+    def _correct_state(self, raw_state: str) -> List[str]:
+        """Generate possible state codes from raw 2-character input."""
+        candidates: List[str] = []
+        
+        # Try the raw state as-is
+        if raw_state.isalpha() and raw_state in self.state_codes:
+            candidates.append(raw_state)
+        
+        # Try with digit→letter correction
+        corrected = ''
+        for ch in raw_state:
+            if ch.isdigit() and ch in DIGIT_TO_LETTER_OPTIONS:
+                corrected += DIGIT_TO_LETTER_OPTIONS[ch][0]
+            else:
+                corrected += ch
+        if corrected != raw_state and corrected in self.state_codes:
+            candidates.append(corrected)
+        
+        # Known state-code OCR errors
+        state_corrections: Dict[str, str] = {
+            'NH': 'MH', 'OK': 'DL', 'KK': 'KA', 'RI': 'RJ', 'OL': 'DL',
+        }
+        for src in (raw_state, corrected):
+            if src in state_corrections:
+                candidates.append(state_corrections[src])
+        
+        # If nothing matched, include the corrected version anyway so
+        # downstream scoring can still evaluate it
+        if not candidates:
+            candidates.append(corrected if corrected.isalpha() else raw_state)
+        
+        # Deduplicate while preserving order
+        seen = set()
+        result = []
+        for c in candidates:
+            if c not in seen:
+                seen.add(c)
+                result.append(c)
+        return result
+
+    def _try_district_parse(self, compact: str, state: str,
+                            dist_len: int,
+                            hypotheses: List[Dict]) -> None:
+        """Try parsing with a specific district code length (1 or 2)."""
+        # Minimum: state(2) + district(dist_len) + series(1) + number(1)
+        min_len = 2 + dist_len + 2
+        if len(compact) < min_len:
+            return
+        
+        dist_start = 2
+        dist_end = 2 + dist_len
+        
+        # --- Correct district characters → must be digits ---
+        raw_dist = compact[dist_start:dist_end]
+        dist_str = ''
+        dist_corrections = 0
+        for ch in raw_dist:
+            if ch.isalpha():
+                if ch in LETTER_TO_DIGIT:
+                    dist_str += LETTER_TO_DIGIT[ch]
+                    dist_corrections += 1
+                else:
+                    return  # Unmappable letter in digit position → hypothesis fails
+            else:
+                dist_str += ch
+        
+        try:
+            dist_num = int(dist_str)
+            if dist_num < 1 or dist_num > 99:
+                return
+        except ValueError:
+            return
+        
+        # --- Parse series + number from remaining characters ---
+        remaining = compact[dist_end:]
+        
+        # Try different number lengths (4 digits preferred, then 3, 2, 1)
+        for num_len in range(4, 0, -1):
+            if num_len >= len(remaining):
+                continue
+            
+            series_raw = remaining[:len(remaining) - num_len]
+            number_raw = remaining[len(remaining) - num_len:]
+            
+            if not series_raw or len(series_raw) > 3:
+                continue
+            
+            # --- Correct number characters → must be digits ---
+            number_str = ''
+            num_corrections = 0
+            valid_number = True
+            for ch in number_raw:
+                if ch.isalpha():
+                    if ch in LETTER_TO_DIGIT:
+                        number_str += LETTER_TO_DIGIT[ch]
+                        num_corrections += 1
+                    else:
+                        valid_number = False
+                        break
+                else:
+                    number_str += ch
+            
+            if not valid_number:
+                continue
+            try:
+                num_val = int(number_str)
+                if num_val < 1 or num_val > 9999:
+                    continue
+            except ValueError:
+                continue
+            
+            # --- Correct series characters → must be letters ---
+            # For ambiguous digits (1→L|I, 0→O|D|Q), generate
+            # multiple candidates to pick the best one.
+            series_candidates = self._correct_to_letters(series_raw)
+            
+            for series_str, series_corrections in series_candidates:
+                if not series_str or not series_str.isalpha():
+                    continue
+                
+                total_corrections = (dist_corrections
+                                     + series_corrections
+                                     + num_corrections)
+                
+                score = self._score_hypothesis(
+                    state, dist_str, series_str, number_str,
+                    total_corrections, compact,
+                )
+                
+                hypotheses.append({
+                    'state': state,
+                    'district': dist_str,
+                    'series': series_str,
+                    'number': number_str,
+                    'corrections': total_corrections,
+                    'score': score,
+                })
+
+    def _correct_to_letters(self, raw: str) -> List[Tuple[str, int]]:
+        """Convert a raw string to all-letter candidates.
+        
+        For digits that have a unique letter mapping (e.g. 2→Z), applies
+        the mapping directly.  For ambiguous digits (1→L|I, 0→O|D|Q),
+        generates all plausible alternatives via combinatorial expansion.
+        
+        Also generates alternatives for visually confusable letter pairs
+        (D↔Q, O↔Q, etc.) with a fractional correction cost (0.3) so
+        these score nearly as high as the unchanged candidate.
+        
+        Returns:
+            List of (corrected_string, num_corrections_applied).
+            Capped at 20 candidates to avoid blowup.
+        """
+        if not raw:
+            return []
+        
+        fixed_chars = list(raw)
+        corrections = 0
+        ambiguous_positions: List[Tuple[int, List[str]]] = []
+        
+        for i, ch in enumerate(raw):
+            if ch.isdigit():
+                options = DIGIT_TO_LETTER_OPTIONS.get(ch, [])
+                if not options:
+                    return []  # Unmappable digit → no valid correction
+                if len(options) == 1:
+                    fixed_chars[i] = options[0]
+                    corrections += 1
+                else:
+                    ambiguous_positions.append((i, options))
+                    corrections += 1
+        
+        # --- Phase 1: expand digit→letter ambiguities ---
+        if not ambiguous_positions:
+            base_candidates = [(''.join(fixed_chars), corrections)]
+        else:
+            option_lists = [opts for _, opts in ambiguous_positions]
+            base_candidates: List[Tuple[str, int]] = []
+            for combo in _product(*option_lists):
+                result = list(fixed_chars)
+                for (pos, _), letter in zip(ambiguous_positions, combo):
+                    result[pos] = letter
+                base_candidates.append((''.join(result), corrections))
+                if len(base_candidates) >= 12:
+                    break
+        
+        # --- Phase 2: expand letter↔letter confusions (D↔Q, O↔Q, etc.) ---
+        # For each base candidate, generate single-swap alternatives using
+        # LETTER_CONFUSIONS.  Uses a fractional cost (0.3) so these compete
+        # closely with the unmodified candidate.
+        CONF_COST = 0.3  # fractional correction cost for letter swaps
+        all_candidates: List[Tuple[str, int]] = list(base_candidates)
+        seen = {c[0] for c in base_candidates}
+        
+        for base_str, base_corr in base_candidates:
+            for i, ch in enumerate(base_str):
+                if ch in LETTER_CONFUSIONS:
+                    for alt in LETTER_CONFUSIONS[ch]:
+                        swapped = base_str[:i] + alt + base_str[i + 1:]
+                        if swapped not in seen:
+                            seen.add(swapped)
+                            # Use base_corr + CONF_COST as the correction count
+                            all_candidates.append((swapped, base_corr + CONF_COST))
+                            if len(all_candidates) >= 20:
+                                return all_candidates
+        
+        return all_candidates
+
+    def _score_hypothesis(self, state: str, district: str,
+                          series: str, number: str,
+                          corrections: int,
+                          raw_compact: str) -> float:
+        """Score a parsed hypothesis.  Higher = better.
+        
+        Scoring factors (in priority order):
+        1. State code validity          (+100)
+        2. District within known RTO range (+20)
+        3. Plate total length normality  (+10)
+        4. Number length (4 preferred)   (+5)
+        5. Series length (2 preferred)   (+3)
+        6. Raw-match bonus: chars that needed no correction (+2 each)
+        7. Correction penalty            (−8 per correction)
+        """
+        score = 0.0
+        
+        # 1. Valid state
+        if state in self.state_codes:
+            score += 100.0
+        
+        # 2. District within known RTO range for this state
+        max_dist = self.rto_max.get(state, 99)
+        try:
+            dist_num = int(district)
+            if 1 <= dist_num <= max_dist:
+                score += 20.0   # known RTO
+            elif 1 <= dist_num <= 99:
+                score += 5.0    # valid range but unrecognised RTO
+        except ValueError:
+            pass
+        
+        # 3. Standard plate length (9 or 10 chars is typical)
+        total_len = len(state) + len(district) + len(series) + len(number)
+        if 9 <= total_len <= 10:
+            score += 10.0
+        elif 8 <= total_len <= 11:
+            score += 5.0
+        
+        # 4. Number length (4-digit most common in India)
+        if len(number) == 4:
+            score += 5.0
+        elif len(number) == 3:
+            score += 2.0
+        
+        # 5. Series length (2-letter most common)
+        if len(series) == 2:
+            score += 3.0
+        elif len(series) in (1, 3):
+            score += 1.0
+        
+        # 6. Raw-match bonus: reward hypotheses that preserve the original
+        #    OCR characters (fewer corrections = OCR already agreed).
+        formatted_compact = state + district + series + number
+        if len(raw_compact) == len(formatted_compact):
+            matching = sum(
+                1 for a, b in zip(raw_compact, formatted_compact) if a == b
+            )
+            score += matching * 2.0
+        
+        # 7. Penalty for corrections
+        score -= corrections * 8.0
+        
+        return score
+
+    # ------------------------------------------------------------------
+    # Legacy correction methods (kept for backward compatibility)
+    # ------------------------------------------------------------------
+
     def _apply_ocr_corrections_alt(self, text: str) -> str:
         """
-        Alternative OCR corrections: tries O instead of Q for series positions,
-        and 6 instead of 0 for G in number positions. Used as a fallback when
-        the primary corrections produce an invalid state code.
+        Alternative OCR corrections are no longer used since we rely on the
+        strict user-defined positional logic and the advanced candidate ranking
+        in video_pipeline.py. We simply return the primary strict corrections.
         """
-        if len(text) < 6:
-            return text
-        result = list(text)
-        # State: same as primary
-        digit_to_letter = {'0': 'O', '1': 'I', '5': 'S', '8': 'B', '6': 'G', '2': 'Z', '7': 'T'}
-        for i in range(min(2, len(result))):
-            if result[i] in digit_to_letter:
-                result[i] = digit_to_letter[result[i]]
-        # District: same as primary
-        letter_to_digit = {'O': '0', 'I': '1', 'L': '1', 'S': '5', 'B': '8', 'G': '0', 'Z': '2', 'T': '1', 'Q': '0'}
-        for i in range(2, min(4, len(result))):
-            if result[i] in letter_to_digit:
-                result[i] = letter_to_digit[result[i]]
-        if len(result) > 2 and result[2].isdigit():
-            if len(result) > 3 and (result[3].isdigit() or result[3] in letter_to_digit):
-                dist_end = 4
-            else:
-                dist_end = 3
-        else:
-            dist_end = 2
-        for i in range(2, min(dist_end, len(result))):
-            if result[i] in letter_to_digit:
-                result[i] = letter_to_digit[result[i]]
-        num_start = len(result)
-        for i in range(len(result) - 1, dist_end - 1, -1):
-            if result[i].isdigit() or result[i] in letter_to_digit:
-                num_start = i
-            else:
-                break
-        num_len = len(result) - num_start
-        if num_len > 4:
-            num_start += (num_len - 4)
-        # Series: use O instead of Q (alternative)
-        alt_series_d2l = {'0': 'O', '1': 'I', '5': 'S', '8': 'B', '6': 'G', '2': 'Z', '7': 'T'}
-        for i in range(dist_end, min(num_start, len(result))):
-            if result[i] in alt_series_d2l:
-                result[i] = alt_series_d2l[result[i]]
-        # Number: same as primary
-        number_l2d = {'O': '0', 'I': '1', 'L': '1', 'S': '5', 'B': '8', 'G': '0', 'Z': '2', 'T': '1', 'Q': '0'}
-        for i in range(num_start, len(result)):
-            if result[i] in number_l2d:
-                result[i] = number_l2d[result[i]]
-        return ''.join(result)
+        return self._apply_ocr_corrections(text)
     
     def _apply_ocr_corrections(self, text: str) -> str:
         """
-        Apply context-aware OCR corrections
-        
-        For Indian plates:
-        - First 2 chars should be letters (state code)
-        - Next 1-2 chars should be digits (district)
-        - Next 1-3 chars should be letters (series)
-        - Last 1-4 chars should be digits (number)
+        Apply strict positional OCR corrections based on user logic:
+        - First 2 characters must be letters
+        - 3rd character must be a number
+        - Last 4 characters must be numbers
+        - 5th character from last must be a letter
+        - Middle characters left ambiguous
         """
-        if len(text) < 6:
+        if len(text) < 7:
             return text
-        
+            
         result = list(text)
         
-        # --- Position 0-1: State code (must be letters) ---
-        digit_to_letter = {'0': 'O', '1': 'I', '5': 'S', '8': 'B', '6': 'G', '2': 'Z', '7': 'T'}
-        for i in range(min(2, len(result))):
+        digit_to_letter = {'0': 'O', '1': 'I', '2': 'Z', '4': 'A', '5': 'S', '6': 'G', '7': 'T', '8': 'B'}
+        letter_to_digit = {'O': '0', 'I': '1', 'L': '1', 'Z': '2', 'A': '4', 'S': '5', 'G': '6', 'B': '8', 'T': '7', 'D': '0', 'Q': '0'}
+        
+        # 1. First 2 characters must be letters
+        for i in range(2):
             if result[i] in digit_to_letter:
                 result[i] = digit_to_letter[result[i]]
-        
-        # --- Position 2-3: District code (must be digits) ---
-        # G -> 0 here (on plates, G is almost always a misread 0, not 6)
-        letter_to_digit = {'O': '0', 'I': '1', 'L': '1', 'S': '5', 'B': '8', 'G': '0', 'Z': '2', 'T': '1', 'Q': '0'}
-        for i in range(2, min(4, len(result))):
+                
+        # 2a. 3rd character must be a number
+        if result[2] in letter_to_digit:
+            result[2] = letter_to_digit[result[2]]
+            
+        # 2b. 4th character heuristic: if it strongly resembles a digit, assume it's
+        # the second half of a 2-digit district code. (Fixes HR 2S -> HR 25).
+        # Otherwise, if it resembles a letter, it must be the start of the series.
+        if len(result) > 3:
+            if result[3] in letter_to_digit:
+                result[3] = letter_to_digit[result[3]]
+            elif result[3] in digit_to_letter:
+                result[3] = digit_to_letter[result[3]]
+                
+        # 2c. Middle characters (index 4 up to the padding) MUST be letters (Series region)
+        for i in range(4, len(result) - 5):
+            if result[i] in digit_to_letter:
+                result[i] = digit_to_letter[result[i]]
+            
+        # 3. Last 4 characters must be numbers
+        for i in range(len(result) - 4, len(result)):
             if result[i] in letter_to_digit:
                 result[i] = letter_to_digit[result[i]]
-        
-        # --- Find where series (letters) starts and trailing number (digits) begins ---
-        # After the district code (pos 2-3), find consecutive letters = series,
-        # then remaining chars = number (digits)
-        # Determine district length: check if char at position 2 and 3 are digits
-        if len(result) > 2 and result[2].isdigit():
-            # At least one digit at pos 2
-            if len(result) > 3 and (result[3].isdigit() or result[3] in letter_to_digit):
-                 dist_end = 4
-            else:
-                 dist_end = 3
-        else:
-            # Fallback (maybe district matches letter_to_digit mapping that wasn't applied?)
-            dist_end = 2
-        
-        # Ensure district positions are digits
-        for i in range(2, min(dist_end, len(result))):
-            if result[i] in letter_to_digit:
-                result[i] = letter_to_digit[result[i]]
-        
-        # --- Find the trailing digits (number) by scanning from the end ---
-        # Work backwards to find where the final number block starts
-        num_start = len(result)
-        for i in range(len(result) - 1, dist_end - 1, -1):
-            is_dig = result[i].isdigit()
-            in_map = result[i] in letter_to_digit
-            if is_dig or in_map:
-                num_start = i
-            else:
-                break
-        
-        # Heuristic: Indian plates always have exactly 4 trailing digits as the number.
-        # If the number block has > 4 digits, the extra leading digits are actually
-        # series letters misread as digits by OCR (e.g. Q -> 0, S -> 5).
-        # Move those extra digits into the series region so they get letter-converted.
-        num_len = len(result) - num_start
-        if num_len > 4:
-            extra_digits = num_len - 4
-            num_start += extra_digits  # Shift number start to keep only last 4 digits
-            # The region [dist_end : num_start] is now Series, and will be letter-converted below
-
-        
-        # --- Series region: chars between district and number (should be letters) ---
-        # Default: 0 -> O (most common). The Q variant is tried separately via
-        # _apply_ocr_corrections_alt and extract_components picks the best match.
-        series_digit_to_letter = {'0': 'O', '1': 'I', '5': 'S', '8': 'B', '6': 'G', '2': 'Z', '7': 'T'}
-        for i in range(dist_end, min(num_start, len(result))):
-            if result[i] in series_digit_to_letter:
-                result[i] = series_digit_to_letter[result[i]]
-        
-        # --- Number region: trailing chars (should be digits) ---
-        # G -> 0 (G is almost always a misread 0 on plates, not 6)
-        number_letter_to_digit = {'O': '0', 'I': '1', 'L': '1', 'S': '5', 'B': '8', 'G': '0', 'Z': '2', 'T': '1', 'Q': '0'}
-        for i in range(num_start, len(result)):
-            if result[i] in number_letter_to_digit:
-                result[i] = number_letter_to_digit[result[i]]
-        
+                
+        # 4. 5th character from last must be a letter
+        if len(result) >= 5:
+            if result[-5] in digit_to_letter:
+                result[-5] = digit_to_letter[result[-5]]
+                
         return ''.join(result)
     
     def format_plate(self, text: str) -> str:
@@ -459,10 +777,24 @@ if __name__ == "__main__":
         "MHG7AG4423",
         "WP53@VGOOD",
         "#R123C0547 1",
+        # --- Bug 1 regression tests (L→1 in trucks) ---
+        "DL1LAM5335",       # should → DL 1 LAM 5335
+        "DL11AM5335",       # ambiguous: could be DL 11 AM or DL 1 LAM
+        "DL1LAG3173",       # should → DL 1 LAG 3173
+        "DL1LY0814",        # should → DL 1 LY 0814
+        # --- Bug 2 regression tests (Q→D) ---
+        "DL10CQ7762",       # should → DL 10 CQ 7762
+        "DL5CQ6664",        # should → DL 5 CQ 6664
+        # --- Bug 2b: OCR reads Q as D in series position ---
+        "DL1LAD7465",       # should → DL 1 LAQ 7465 (Q misread as D)
+        # --- Standard plates ---
+        "DL8CBG2956",       # should → DL 8 CBG 2956
+        "HR96A8471",        # should → HR 96 A 8471
+        "UP14CY7771",       # should → UP 14 CY 7771
     ]
     
     print("Indian License Plate Formatter Test")
-    print("=" * 50)
+    print("=" * 60)
     
     for test in test_cases:
         is_valid, formatted = formatter.validate_plate(test)

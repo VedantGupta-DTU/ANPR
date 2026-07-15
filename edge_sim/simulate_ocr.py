@@ -37,9 +37,9 @@ simulator = Simulator(
 # Assign custom collection
 EdgeServer.collect = custom_collect_method
 
-print("Loading dataset 'ocr_sim.json'...")
+print("Loading dataset 'pi4_sim.json'...")
 try:
-    simulator.initialize(input_file="ocr_sim.json")
+    simulator.initialize(input_file="pi4_sim.json")
 except Exception as e:
     print(f"Error loading dataset: {e}")
     exit(1)

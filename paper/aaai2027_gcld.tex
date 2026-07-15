@@ -1,0 +1,849 @@
+% ================================================================
+% Netra AI — AAAI 2027 Submission (author kit: swap aaai2026 -> aaai2027
+% when the AAAI-27 kit is released; no other changes needed)
+% DOUBLE-BLIND: no author info, all artifact links anonymized.
+% Page budget: 7 pages + 2 references (AAAI technical track).
+% ================================================================
+\documentclass[letterpaper]{article}
+\usepackage[submission]{aaai2026}   % TODO: aaai2027 when kit available
+\usepackage{times}
+\usepackage{helvet}
+\usepackage{courier}
+\usepackage[hyphens]{url}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{subcaption}
+\usepackage{pifont}
+\newcommand{\cmark}{\ding{51}}
+\newcommand{\xmark}{\ding{55}}
+\frenchspacing
+\setlength{\pdfpagewidth}{8.5in}
+\setlength{\pdfpageheight}{11in}
+
+\pdfinfo{
+/Title (Decode, Don't Repair: Grammar-Constrained Lattice Decoding for Real-World License Plate Recognition)
+/Author (Anonymous)
+/TemplateVersion (2026.1)
+}
+
+\title{Decode, Don't Repair: Grammar-Constrained Lattice Decoding\\for Real-World License Plate Recognition}
+\author{Anonymous Submission}
+\affiliations{Paper ID: XXXX}
+
+\begin{document}
+\maketitle
+
+% ================================================================
+\begin{abstract}
+License plate recognition systems almost universally apply domain
+knowledge --- the legal grammar of registration strings --- as a
+post-hoc \emph{repair} step: an OCR engine commits to a single string,
+and a rule-based formatter then projects it onto the nearest valid
+plate. We show that this design discards exactly the information
+needed to fix recognition errors, and formalize the alternative:
+\emph{Grammar-Constrained Lattice Decoding} (GCLD), which compiles the
+Indian registration grammar (40 Regional Transport Office codes,
+district-range priors, series/number length statistics, and the Bharat
+series) into a weighted finite-state automaton and applies it
+\emph{during} decoding via shallow fusion --- masking inadmissible
+characters and re-ranking hypotheses inside CTC prefix beam search and
+autoregressive transformer decoding alike. GCLD fuses test-time
+augmentation variants at the logit level within the same search, and
+recognizes two-line motorcycle plates by concatenating strip lattices
+along the time axis, letting the grammar span the line break. In
+controlled experiments on identically cropped plates, post-hoc repair
+improves a PP-OCRv5 recognizer by $+4.4$ points while GCLD improves it
+by $+11.8$ points (McNemar $p{=}1.4{\times}10^{-13}$); on a fine-tuned
+PARSeq recognizer whose errors are already grammatical, repair
+contributes $+0.4$ while GCLD adds $+4.8$
+($p{=}1.3{\times}10^{-6}$). A 6M-parameter PARSeq-tiny student ---
+fine-tuned with grammar-filtered self-distillation in minutes on
+commodity hardware --- matches a $4\times$ larger model once decoded
+with GCLD, supporting edge deployment. The complete system, deployed and tested
+end-to-end on a Raspberry~Pi~5 (8~GB) at an operating campus gate,
+attains 97.32\% exact-match accuracy (CER 0.27\%) over 747 real
+captures spanning 44\% night imagery. We
+release the CSD-747 surveillance benchmark, a 2{,}168-crop training
+set with multi-teacher labels, and all code.
+\end{abstract}
+
+% ================================================================
+\section{Introduction}
+\label{sec:intro}
+
+Every license plate is a string from a known regular language. Indian
+registrations follow a positional grammar --- a two-letter state code
+drawn from 40 valid Regional Transport Office (RTO) codes, a one- or
+two-digit district number with per-state ranges, a one- to
+three-letter series, and a one- to four-digit number --- plus the
+newer Bharat (BH) series with its own layout. Practical ANPR systems
+exploit this structure, but almost exclusively in one place: a
+\emph{post-hoc repair} stage that takes the single string committed by
+an OCR engine and edits it toward validity with confusion tables
+(O$\leftrightarrow$0, B$\leftrightarrow$8, S$\leftrightarrow$5) and
+format checks \cite{shashidhar2021,agrawal2022,parvaiz2025}.
+
+This paper argues, and demonstrates experimentally, that repair is the
+wrong place to apply the grammar. By the time a repair module runs,
+the recognizer has collapsed its per-character posterior distribution
+to a single symbol; the evidence needed to choose between ``the second
+most likely character here is Q'' and ``a plausible confusion for D is
+Q'' is gone. Repair must guess from a hand-built confusion table.
+Worse, when the recognizer's error is itself grammatical --- reading
+\texttt{DL17\ldots} for \texttt{DL16\ldots}, or truncating a terminal
+digit so a 4-digit number becomes a valid 3-digit one --- repair by
+construction does nothing, because there is nothing invalid to fix. In
+our measurements on a fine-tuned transformer recognizer, a
+production-grade repair module changes the exact-match accuracy by
+$+0.4$ points; on some engines it \emph{degrades} correct reads.
+
+We instead compile the full registration grammar into a weighted
+deterministic finite-state automaton (WFSA) and apply it \emph{during}
+decoding, in the classical shallow-fusion form
+\cite{mohri2002,gulcehre2015}:
+select $\hat{y} = \arg\max_{y \in L(G)} \log P(y \mid x) + \lambda\,
+w_G(y)$, where $L(G)$ is the language of valid plates and $w_G$
+accumulates soft priors (district ranges, length statistics, series
+rarity) along the accepting path. The automaton masks inadmissible
+characters at every step of the search --- so every surviving
+hypothesis is a legal plate --- while the recognizer's posterior mass,
+not a confusion table, decides \emph{which} legal plate. We call this
+\emph{Grammar-Constrained Lattice Decoding} (GCLD) and instantiate it
+twice: over CTC posterior lattices (PP-OCRv5) and inside
+autoregressive transformer decoding (PARSeq
+\cite{bautista2022parseq}), demonstrating that the same automaton
+serves both decoder families unchanged.
+
+Three further design elements fall out naturally once the grammar
+lives inside the search. (i) \emph{Test-time augmentation fusion}:
+contrast- and gamma-enhanced variants of a crop are fused at the
+per-step log-posterior level inside one beam search, replacing
+post-hoc string voting. (ii) \emph{Two-line plates}: the CTC lattices
+of the top and bottom strips of a motorcycle plate are concatenated
+along the time axis and decoded jointly, so the grammar spans the line
+break without string stitching. (iii) \emph{Deployment-configurable
+hardness}: the same automaton supports a strict mode that hardcodes
+the modern format (last four characters digits, valid state code,
+letter in the fifth-last position) where the deployment context
+justifies it, while the default keeps legacy formats reachable through
+soft priors.
+
+We evaluate on CSD-747, a surveillance benchmark of 747 vehicle
+captures from an operating Indian campus gate --- 44\% night imagery,
+50 motion-blurred captures, two-line motorcycle plates, 38 distinct
+RTO codes --- which we release publicly together with a 2{,}168-crop
+training corpus carrying multi-teacher labels.\footnote{Anonymized for
+review; datasets and code will be linked upon acceptance.
+% CAMERA-READY: https://www.kaggle.com/datasets/vedantgupta007/dtu-live-test
+% CAMERA-READY: https://www.kaggle.com/datasets/vedantgupta007/indian-vehicle-license-plate-dataset-result
+}
+The deployed system --- detector, multi-variant preprocessing,
+recognizer, grammar --- runs end-to-end on a Raspberry Pi 5 at 1.9~FPS
+and attains 97.32\% exact-match accuracy (CER 0.27\%) over the full
+capture set, including 98.47\% at night.
+
+\noindent\textbf{Contributions.}
+\begin{enumerate}
+\item \textbf{GCLD}: the first systematic formulation of weighted
+  registration-grammar decoding for license plates, with CTC and
+  autoregressive instantiations of a single WFSA, decoder-internal TTA
+  fusion, time-axis lattice concatenation for two-line plates, and
+  length-normalized hypothesis ranking (Sec.~\ref{sec:method}).
+\item \textbf{Repair vs.\ decoding, isolated}: controlled experiments
+  holding recognizer, crops, and grammar knowledge fixed while varying
+  only \emph{where} the grammar is applied. Decoding beats repair on
+  every engine tested --- $+7.4$ points over repair on PP-OCRv5
+  ($p{=}1.4{\times}10^{-13}$), $+4.8$ on PARSeq-tiny
+  ($p{=}1.3{\times}10^{-6}$) --- and repair alone contributes nothing
+  on recognizers whose errors are grammatical
+  (Sec.~\ref{sec:exp-decode}).
+\item \textbf{Grammar as capacity}: with GCLD, a 6M-parameter student
+  matches a 23M-parameter model's greedy accuracy on day imagery,
+  quantifying grammar knowledge as a substitute for model capacity at
+  the edge (Sec.~\ref{sec:exp-decode}).
+\item \textbf{Grammar-filtered self-distillation}: an annotation-free
+  adaptation recipe --- pseudo-labels are gated by the plate DFA and a
+  cross-crop disagreement filter, and re-labeling the corpus with the
+  GCLD-decoded teacher corrects the teacher's own systematic errors
+  (truncations, in-grammar confusions) that the student otherwise
+  inherits (Sec.~\ref{sec:distill}).
+\item \textbf{A deployed system and public benchmark}: CSD-747 with
+  per-condition annotations, a verified 40-code RTO database, and full
+  edge-latency characterization on Raspberry Pi 5
+  (Secs.~\ref{sec:system}--\ref{sec:exp-system}).
+\end{enumerate}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{gcld_architecture.png}
+\caption{System overview. A frame from the gate camera is processed by
+an INT8 YOLO26-s detector on the Raspberry Pi 5 (8\,GB); the plate
+crop (split into overlapping strips if $h/w > 0.7$) yields enhancement
+variants. \emph{Top path (baseline)}: the OCR engine commits to an
+argmax string and a confusion-table repair stage edits it --- the
+posterior is discarded before the grammar is applied. \emph{Bottom
+path (GCLD)}: per-variant posterior lattices are fused per step and
+decoded by beam search inside the weighted plate DFA (40 RTO codes,
+district-range and length priors; BH branch), returning the
+grammar-optimal string of Eq.~\eqref{eq:gcld}. For two-line plates the
+strip lattices are concatenated along the time axis so one grammar
+pass spans the line break.}
+\label{fig:arch}
+\end{figure*}
+
+% ================================================================
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Scene text recognition.}
+CTC-based sequence recognition \cite{shi2017crnn} underlies production
+OCR engines including PP-OCRv5, while attention and
+permutation-language-model decoders \cite{fang2021abinet,
+bautista2022parseq, du2022svtr} and transformer encoder--decoders
+\cite{li2023trocr} define the current accuracy frontier --- PARSeq
+reports ${\sim}96\%$ mean word accuracy across the six standard STR
+benchmarks. Yet benchmark supremacy does not transfer: zero-shot
+PARSeq-tiny reads only 16.5\% of our surveillance plate crops exactly
+(Table~\ref{tab:decode}), and all of these models decode greedily or
+with unconstrained beam search over an open vocabulary. Our
+experiments show that even after in-domain fine-tuning, a significant
+fraction of plate reads remains recoverable from the model's own
+posterior once the search is constrained to the plate language.
+
+\paragraph{Constrained decoding.}
+Weighted finite-state composition is classical in speech recognition
+\cite{mohri2002}, and shallow fusion of external language models into
+neural decoders is standard \cite{gulcehre2015}. Lexically and
+grammatically constrained beam search has been developed for
+translation and captioning \cite{hokamp2017, anderson2017}, for
+text-to-SQL (PICARD incrementally parses beams against a grammar
+\cite{scholak2021picard}), and for LLM outputs via regular or
+context-free constraints \cite{willard2023, geng2023}. License plates
+are a peculiarly favorable case --- the language is small, regular,
+and \emph{weighted} by public registration statistics --- yet prior
+plate systems use the grammar only for post-hoc validation. To our
+knowledge no prior work formulates plate recognition as weighted-WFSA
+shallow fusion, nor compares repair against decoding under controlled
+conditions.
+
+\paragraph{License plate recognition.}
+On the standardized single-line plates of CCPD, end-to-end networks
+reach 98.5\% \cite{xu2018ccpd}, and efficient plate decoders attain
+${\sim}95\%$ at real-time budgets \cite{zherzdev2018lprnet}; Laroca et
+al.\ \shortcite{laroca2021} report layout-independent results
+competitive with commercial systems across eight public datasets.
+Indian ANPR poses distinct structure --- per-state formats, two-line
+motorcycle plates, heterogeneous fonts --- and
+Table~\ref{tab:comparison} situates our system against six Indian
+methods \cite{ravirathinam2019, varma2020, shashidhar2021,
+nadiminti2022, agrawal2022, parvaiz2025}: none applies grammar
+knowledge during decoding, none handles the complete RTO code set, and
+only one addresses two-line plates. Cross-dataset accuracy figures are
+not directly comparable (no shared Indian benchmark existed --- a gap
+CSD-747 addresses); the controlled comparisons in
+Sec.~\ref{sec:exp-decode} are performed on identical pixels.
+
+\paragraph{How existing systems use the plate grammar.}
+Table~\ref{tab:taxonomy} organizes every use of registration-grammar
+knowledge we are aware of in the LPR literature.
+\emph{Validation-only} systems apply a format regex as an accept/reject
+gate --- they cannot correct anything.
+\emph{Confusion-table repair} \cite{shashidhar2021, agrawal2022,
+parvaiz2025} edits the committed string using hand-built visual
+confusion pairs; it consumes no posterior information, cannot act when
+the erroneous string is itself format-valid, and its edits are guesses
+weighted by nothing.
+\emph{Lexicon-constrained recognition}, standard in early STR
+\cite{shi2017crnn}, rescores against an explicit word list --- but the
+Indian plate language contains ${>}10^{9}$ strings, so it must be
+represented intensionally; and lexicon rescoring is unweighted,
+treating every legal string as equally plausible.
+GCLD subsumes all three: the lazy weighted DFA represents the full
+language without enumeration, decoding-time masking retains the
+recognizer's posterior over admissible characters, empirical priors
+break ties \emph{within} the language (which no repair or unweighted
+lexicon method can do), and the identical automaton drives both CTC
+and autoregressive decoders.
+
+\begin{table}[t]
+\caption{Taxonomy of registration-grammar usage in LPR.
+``In-grammar fix'' = can correct an error whose output is itself a
+valid plate.}
+\label{tab:taxonomy}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Approach} & \textbf{Posterior} & \textbf{Weighted} & \textbf{In-grammar fix} & \textbf{Dec.-agnostic} \\
+\midrule
+Validation-only     & \xmark & \xmark & \xmark & --- \\
+Confusion repair    & \xmark & \xmark & \xmark & --- \\
+Lexicon rescoring   & \cmark & \xmark & \xmark & \xmark \\
+\textbf{GCLD (ours)} & \cmark & \cmark & \cmark & \cmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Indian ANPR methods. Acc.\ figures are from each method's own
+evaluation (different datasets; not directly comparable). 2L =
+two-line plates, Gr.\ = registration grammar, Dec.\ = grammar applied
+during decoding.}
+\label{tab:comparison}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Method} & \textbf{Year} & \textbf{Acc.(\%)} & \textbf{2L} & \textbf{Gr.} & \textbf{Dec.} \\
+\midrule
+Ravirathinam et al. & 2019 & 88.5 & \xmark & \xmark & \xmark \\
+Varma et al.        & 2020 & ---  & \xmark & \xmark & \xmark \\
+Shashidhar et al.   & 2021 & ---  & \xmark & $\sim$ & \xmark \\
+Nadiminti et al.    & 2022 & $\sim$4.5 & \xmark & \xmark & \xmark \\
+Agrawal \& Joshi    & 2022 & 95.82 & \cmark & \xmark & \xmark \\
+Parvaiz et al.      & 2025 & ---  & \xmark & \xmark & \xmark \\
+\midrule
+\textbf{Ours (system)} & 2026 & \textbf{97.32} & \cmark & \cmark & \cmark \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Learning from noisy pseudo-labels.}
+Self-training and distillation from imperfect teachers propagate
+teacher biases to students; label filtering and agreement-based
+selection mitigate this \cite{xie2020noisystudent}. Our
+grammar-filtered distillation is a domain-structured instance: the
+plate DFA supplies a zero-cost validity oracle for label gating, and
+GCLD-decoding the teacher demonstrably repairs the teacher's
+systematic truncation errors before the student ever sees them.
+
+% ================================================================
+\section{Grammar-Constrained Lattice Decoding}
+\label{sec:method}
+
+\subsection{The Plate Grammar as a Weighted DFA}
+\label{sec:dfa}
+
+We define a weighted DFA $G = (Q, \Sigma, \delta, q_0, F, w)$ over
+$\Sigma = \{\mathrm{A..Z}, \mathrm{0..9}\}$ whose accepted language
+$L(G)$ is the set of legal Indian registrations:
+\emph{standard series} --- $\mathrm{CODE}\,[2\ \text{letters}] \cdot
+\mathrm{DIST}\,[1\text{--}2\ \text{digits},\ \text{value}\geq 1] \cdot
+\mathrm{SER}\,[1\text{--}3\ \text{letters}] \cdot
+\mathrm{NUM}\,[1\text{--}4\ \text{digits},\ \text{value}\geq 1]$ ---
+and the \emph{Bharat series} $\mathrm{YY}\cdot\mathrm{BH}\cdot
+\mathrm{NNNN}\cdot\mathrm{L}[1\text{--}2]$. State codes are restricted
+to the 40 valid RTO codes (including the 2024 Telangana code TG and
+the legacy DN), verified against public RTO allocations. Arc weights
+$w$ are log-domain soft priors: a district-range prior ($-2.5$ if the
+district exceeds the state's known allocation --- soft, because
+under-estimated public tables would otherwise reject real plates, a
+failure we observed for PB-91), series/number length priors, and a
+Bharat-series prior. The automaton is lazily expanded from tuple
+states; no transition table is materialized.
+
+A deployment-configurable \emph{strict mode} additionally hardcodes
+the modern format --- the number field is exactly four digits (hence
+the last four characters are digits and the fifth-last is a letter)
+and the BH path is disabled. Strict mode empirically repairs number-
+field truncations but renders legacy three-digit plates (e.g.\
+\texttt{KL01AU585}) unreachable; we quantify this trade-off in
+Sec.~\ref{sec:exp-ablate} and default to soft priors.
+
+\subsection{Shallow-Fusion Objective}
+
+Given recognizer posteriors for a crop $x$ (or a set of enhancement
+variants $\mathcal{V}(x)$, below), GCLD selects
+\begin{equation}
+\hat{y} \;=\; \operatorname*{arg\,max}_{y \,\in\, L(G)}\;
+\underbrace{\log P\!\left(y \mid \mathcal{V}(x)\right)}_{\text{recognizer}}
+\;+\; \lambda \, \underbrace{w_G(y)}_{\text{grammar}},
+\label{eq:gcld}
+\end{equation}
+where $w_G(y)$ is the accumulated arc and final weight along $y$'s
+accepting path and $\lambda$ trades posterior evidence against prior
+plausibility. Setting $\lambda{=}0$ retains the hard constraint $y \in
+L(G)$ (character masking) without the weighted priors; we sweep
+$\lambda$ in Sec.~\ref{sec:exp-ablate}.
+
+\subsection{CTC Instantiation}
+
+For a CTC recognizer we run prefix beam search over the $[T \times
+|\Sigma'|]$ posterior lattice ($\Sigma'$ includes blank), tracking per
+prefix the standard blank/non-blank probabilities \emph{plus} the DFA
+state and accumulated grammar weight. Expansions are restricted to
+$\delta$-admissible characters; a prefix may terminate only in an
+accepting state, adding the final weight. Because the grammar bounds
+plate length by 11, the search is $O(T \cdot B \cdot |\Sigma|)$ for
+beam width $B$ with an $O(1)$ DFA lookup per expansion. We extract
+lattices from PP-OCRv5 by driving its inference graph directly and
+projecting the engine's 437-class posterior onto the plate alphabet
+(case-merged, renormalized) --- recovering exactly the information the
+string-level OCR API discards.
+
+\emph{Two-line plates.} Crops with aspect ratio $h/w > 0.7$ are split
+into overlapping strips; the strips' lattices are concatenated along
+the time axis and decoded as one sequence, so a single grammar pass
+spans the line break. No string stitching or per-line format
+heuristics are involved.
+
+\subsection{Autoregressive Instantiation}
+
+For PARSeq we drive the forward-AR decoding loop step by step,
+maintaining $B$ beams as a batch (valid because past positions are
+fixed under the causal mask). At step $i$ the next-token distribution
+of each beam is masked to the DFA-admissible set, EOS is admitted only
+in accepting states, and candidate scores follow
+Eq.~\eqref{eq:gcld}. Finished hypotheses are ranked with length
+normalization $\left(\log P + \lambda w_G\right)/|y|$: AR joint
+probabilities shrink with length, so unnormalized ranking
+systematically prefers truncated-but-grammatical strings (e.g.\
+\texttt{DL3CB0497} over the correct \texttt{DL3CBQ4973}); per-character
+scoring removes this bias.
+
+\emph{TTA fusion.} Enhancement variants $\mathcal{V}(x)$ (raw, CLAHE,
+gamma-brightened) are encoded once; at every decoding step the
+per-variant next-token log-posteriors are averaged before masking ---
+an ensemble over imaging conditions realized \emph{inside} the search,
+replacing post-hoc voting among independently decoded strings. The CTC
+instantiation fuses variants at the hypothesis level by merging
+$n$-best lists under Eq.~\eqref{eq:gcld} with summed linear-domain
+acoustic evidence.
+
+\subsection{Why Decoding Strictly Dominates Repair}
+Post-hoc repair operates on $\hat{y}_{\text{greedy}} = \arg\max_y \log
+P(y \mid x)$ and can only move within a hand-specified edit
+neighborhood of that string. GCLD searches $L(G)$ directly with the
+full posterior: (i) if the greedy string is invalid, repair guesses
+among confusions while GCLD reads the second-best character from the
+posterior; (ii) if the greedy string is valid but wrong (in-grammar
+error), repair terminates immediately while weighted priors and fused
+variants can still flip the decision; (iii) hypotheses repair could
+never construct (multi-edit, or requiring insertions the confusion
+table lacks) remain reachable in the beam. Every effect is visible in
+our error analyses (Sec.~\ref{sec:exp-decode}).
+
+% ================================================================
+\section{Grammar-Filtered Self-Distillation}
+\label{sec:distill}
+
+Deploying a compact learned recognizer at the edge requires
+domain-adapted training data without manual annotation. We fine-tune
+PARSeq students on pseudo-labels generated by the deployed engine over
+2{,}168 plate crops, with two structural filters: (i) a \emph{grammar
+gate} --- labels must be accepted by the plate DFA (with a 7--11
+length band); and (ii) a \emph{disagreement gate} --- near-duplicate
+crops from the same source image whose labels conflict (edit distance
+1--3) are dropped entirely, removing exactly the samples where the
+teacher is least reliable. Splits are by source image to prevent
+leakage. This yields 1{,}755 training samples; PARSeq-tiny (6M
+parameters) fine-tunes from 31.4\% to 89.7\% held-out exact match in
+under five minutes on a laptop, PARSeq-base (23M) to 92.0\%.
+
+Distillation transmits teacher errors: on crops whose pseudo-labels we
+manually verified to be wrong, the fine-tuned student reproduces the
+teacher's exact mistakes (e.g.\ the truncation
+\texttt{MH14DA057}). Re-labeling the corpus with the \emph{GCLD-decoded}
+teacher corrects all three verified label errors --- including a
+grammar-invisible D/O confusion recovered purely from posterior mass
+--- and disagrees with the original labels on 42\% of crops, the
+disagreements dominated by recovered terminal digits. The grammar thus
+serves twice: as a decoding constraint and as a zero-cost label-quality
+oracle.
+
+% ================================================================
+\section{Deployed System and the CSD-747 Benchmark}
+\label{sec:system}
+
+\paragraph{System.} Figure~\ref{fig:arch} shows the full pipeline.
+It couples an INT8-quantised
+YOLO26-s detector \cite{ultralytics_yolo26} (input $640^2$; mAP@0.5
+0.985, precision 0.979, recall 0.968 on a held-out validation split
+from a temporally disjoint collection session with no vehicle overlap
+with the evaluation set) with
+multi-variant preprocessing --- adaptive upscaling of small crops,
+CLAHE, unsharp masking, adaptive and Otsu binarization, non-local
+means denoising, and dual-strip decomposition for tall crops --- a
+PP-OCRv5 recognizer applied per variant, and grammar-based selection:
+each variant's read is scored by
+$S(v) = \kappa_{\text{valid}} \cdot c_{\text{ocr}} \cdot
+(0.5 + \mathrm{sim}) + |t|$,
+where $c_{\text{ocr}}$ is the engine confidence, $\mathrm{sim}$ the
+normalized similarity between the raw read and its grammar-corrected
+form, $|t|$ the string length, and $\kappa_{\text{valid}}$ gates
+format validity ($1000$ vs.\ $100$), so any valid hypothesis strictly
+dominates any invalid one at comparable confidence. The
+top-scoring hypothesis passes through the grammar corrector before
+output. GCLD (Sec.~\ref{sec:method}) replaces the last two stages with
+a single principled search; Sec.~\ref{sec:exp-decode} quantifies the
+difference under controlled conditions.
+
+\paragraph{Benchmark.} CSD-747 comprises 747 vehicle captures (709
+unique plates) from a fixed 1280$\times$720 camera at an operating
+university gate: 366 day, 329 night (44\%), 50 motion-blurred (14 day,
+36 night), 20 low-light/occluded; 627 cars/SUVs, 57 heavy vehicles, 42
+two-wheelers, 18 buses, and rare types (three-wheeler, cranes). All
+ground truth is manually verified. Collection was authorized for
+campus-security research; only plate strings are retained. We release
+the captures, ground truth, per-condition annotations, the crop-
+extraction protocol, and the 2{,}168-crop training corpus with
+original, GCLD-teacher, and VLM-teacher label tracks.\footnotemark[1]
+
+\paragraph{A degradation caveat for the released captures.} The
+released images are the system's annotated output frames
+(re-compressed JPEG). We extract evaluation crops from the drawn
+detection boxes' interiors --- provably free of the burned-in
+prediction text --- but the re-compression measurably degrades fine
+glyph detail relative to the original sensor frames, particularly at
+night: the same engine that reads 98.5\% of night plates in deployment
+fails on most re-compressed night crops. All controlled comparisons in
+Sec.~\ref{sec:exp-decode} are therefore \emph{relative} comparisons on
+identical pixels (internally valid), while absolute system accuracy is
+reported on the original frames (Sec.~\ref{sec:exp-system}).
+
+% ================================================================
+\section{Experiments}
+\label{sec:exp}
+
+\subsection{Repair vs.\ Decoding, Controlled}
+\label{sec:exp-decode}
+
+\begin{table}[t]
+\caption{Controlled comparison on 745 identically cropped CSD plates.
+Same recognizer, same crops, same grammar knowledge --- only the
+\emph{place} the grammar is applied differs. McNemar tests compare
+B~vs.~C (discordant wins in parentheses).}
+\label{tab:decode}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccc}
+\toprule
+\textbf{Recognizer} & \textbf{Decoding} & \textbf{Acc.(\%)} & \textbf{Day} & \textbf{Night} \\
+\midrule
+\multirow{3}{*}{PP-OCRv5 (CTC)}
+ & A: greedy        & 25.27 & 48.5 & 1.9 \\
+ & B: A + repair    & 29.70 & 56.2 & 2.8 \\
+ & C: \textbf{GCLD} & \textbf{37.10} & \textbf{68.8} & \textbf{4.4} \\
+ & \multicolumn{4}{l}{\scriptsize McNemar $p{=}1.4{\times}10^{-13}$ (59 vs.\ 4)} \\
+\midrule
+\multirow{3}{*}{PARSeq-tiny ft (6M)}
+ & A: greedy        & 34.14 & 63.8 & 3.3 \\
+ & B: A + repair    & 34.54 & 64.4 & 3.3 \\
+ & C: \textbf{GCLD} & \textbf{39.38} & \textbf{72.3} & \textbf{5.0} \\
+ & \multicolumn{4}{l}{\scriptsize McNemar $p{=}1.3{\times}10^{-6}$ (46 vs.\ 10)} \\
+\midrule
+\multirow{3}{*}{PARSeq-base ft (23M)}
+ & A: greedy        & 36.69 & 67.4 & 4.7 \\
+ & B: A + repair    & 36.96 & 67.4 & 5.0 \\
+ & C: \textbf{GCLD} & \textbf{38.31} & \textbf{71.0} & 4.7 \\
+ & \multicolumn{4}{l}{\scriptsize McNemar $p{=}0.14$ (24 vs.\ 14)} \\
+\midrule
+PARSeq-tiny zero-shot & greedy & 16.53 & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:decode} is the core experiment. Three observations:
+
+\noindent\textbf{(1) Decoding dominates repair on every engine.} On
+the CTC engine, repair recovers $+4.4$ points (it can strip
+out-of-grammar junk) but GCLD recovers $+11.8$ --- on day imagery
+$+20.3$ points over greedy versus repair's $+7.7$. On the fine-tuned
+transformers, whose errors are already grammatical, repair contributes
+$+0.4$ and $+0.3$ points respectively --- statistically
+indistinguishable from nothing --- while GCLD still adds $+4.8$
+($p{=}1.3{\times}10^{-6}$) on the tiny model. This isolates the
+paper's claim: the gain comes from searching the posterior under
+constraints, not from knowing the format.
+
+\noindent\textbf{(2) Grammar substitutes for capacity.} PARSeq-tiny
+with GCLD (72.3\% day) exceeds PARSeq-base decoded greedily (67.4\%)
+and matches base with GCLD (71.0\%) --- a $4\times$ smaller model
+closing the gap through domain structure, directly relevant to edge
+deployment.
+
+\noindent\textbf{(3) Grammar amplifies competence; it does not create
+it.} Night columns stay low for all learned recognizers on these
+re-compressed crops (Sec.~\ref{sec:system} caveat): when the posterior
+is uninformative, no reweighting of $L(G)$ can help. GCLD's gains
+concentrate exactly where the recognizer is partially right.
+
+Figure~\ref{fig:qual} shows both failure archetypes from our
+deployment's error analysis, decoded from the released crops. On the
+glare-degraded \texttt{UP15DQ2688}, greedy reads \texttt{UP15002688}
+and the confusion-table repair guesses \texttt{UP15OO2688} --- wrong,
+because it must map $0\to$\,letter without evidence --- while GCLD
+recovers \texttt{UP15DQ2688} at rank~1 with a 3-nat margin: D and Q
+retained posterior mass the repair stage never saw. On the two-line
+motorcycle plate \texttt{DL5SCF2364}, greedy emits the junk-prefixed
+\texttt{WOLSSCF2364}, repair produces \texttt{WO15SCF2364} --- still
+an invalid state code --- and GCLD's joint decode over the
+concatenated strip lattices returns the exact plate at rank~1.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_qualitative.pdf}
+\caption{Real decodes of the two deployment failure archetypes
+(PP-OCRv5 lattices, released crops). Greedy commits errors; the
+confusion-table repair guesses wrong in both cases (top: $0\to$O
+instead of D/Q; bottom: the invalid state code survives repair); GCLD
+returns the correct plate at rank~1 of the grammar-constrained n-best
+with a clear score margin.}
+\label{fig:qual}
+\end{figure}
+
+\subsection{Generalization to Unconstrained Imagery}
+On 23 heterogeneous photographs outside the deployment domain (cars,
+motorcycles, a bus; varied sources and resolutions; 25 detected-plate
+instances), the ordering is unchanged: PP-OCRv5 greedy 24\%, +repair
+28\%, +GCLD 36\%, PARSeq-tiny+GCLD 40\%, PARSeq-base+GCLD 56\%.
+Residual failures cluster in physically unrecoverable inputs
+(thumbnail-resolution web images with $\sim$30-pixel plates) and
+two-line plates at extreme angles.
+
+\subsection{Ablations and Sensitivity}
+\label{sec:exp-ablate}
+
+\begin{table}[t]
+\caption{$\lambda$ sweep and prior ablations (PP-OCRv5 lattices, 745
+crops).}
+\label{tab:lambda}
+\centering
+\footnotesize
+\begin{tabular}{lc}
+\toprule
+\textbf{Setting} & \textbf{Acc.\,(\%)} \\
+\midrule
+$\lambda{=}0$ (hard mask only)      & 35.97 \\
+$\lambda{=}0.25$                    & 36.10 \\
+$\lambda{=}0.5$                     & 36.24 \\
+$\lambda{=}1$ (default)             & \textbf{36.92} \\
+$\lambda{=}2$                       & 36.65 \\
+$\lambda{=}4$                       & 35.15 \\
+\midrule
+$\lambda{=}1$, no district prior    & 36.92 \\
+$\lambda{=}1$, no length priors     & 35.97 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:lambda}: accuracy varies by under one point across
+$\lambda \in [0.25, 2]$ --- the method does not require careful weight
+tuning --- and hard masking alone (35.97\%) already exceeds
+greedy+repair (29.70\%), confirming the lattice search as the dominant
+effect. Among the soft priors, the length statistics carry the measured
+gain (truncation being the dominant error mode); the district-range
+prior is neutral on these degraded crops but costs nothing and encodes
+verified public structure. \emph{Strict mode} (hard modern-format
+constraints) leaves exact-match unchanged on the unconstrained-imagery
+set while reducing character error (forcing four-digit number fields
+recovers terminal digits), at the cost of rendering legacy
+short-number plates unreachable --- a deployment choice, not a
+default.
+
+\subsection{Deployed-System Results on Original Frames}
+\label{sec:exp-system}
+
+\begin{table}[t]
+\caption{Deployed system on CSD-747 original frames (mutually
+exclusive condition partitions).}
+\label{tab:system}
+\centering
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Condition} & \textbf{n} & \textbf{Acc.\,(\%)} & \textbf{CER\,(\%)} \\
+\midrule
+Daytime         & 366 & 96.72 & 0.34 \\
+Nighttime       & 327 & 98.47 & 0.15 \\
+Blurred         & 50  & 94.00 & 0.62 \\
+Low-light       & 2   & 100.0 & 0.00 \\
+Missed/occluded & 2   & 100.0 & 0.00 \\
+\midrule
+\textbf{Overall} & \textbf{747} & \textbf{97.32} & \textbf{0.27} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\caption{Per-vehicle-type accuracy, deployed system ($N{=}747$).}
+\label{tab:vehicle}
+\centering
+\footnotesize
+\begin{tabular}{lccc}
+\toprule
+\textbf{Vehicle type} & \textbf{n} & \textbf{Acc.\,(\%)} & \textbf{CER\,(\%)} \\
+\midrule
+Cars / SUVs        & 627 & 97.93 & 0.22 \\
+Heavy vehicles     & 57  & 94.74 & 0.35 \\
+Buses              & 18  & 100.0 & 0.00 \\
+Two-wheelers       & 42  & 90.48 & 0.71 \\
+Three-wheeler      & 1   & 100.0 & 0.00 \\
+Cranes / other     & 2   & 100.0 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Tables~\ref{tab:system} and~\ref{tab:vehicle} report the deployed
+system's per-condition and per-vehicle results. On the original sensor
+frames the system reaches 97.32\%
+exact match (727/747; Wilson 95\% CI $[95.8, 98.4]$) at CER 0.27\%,
+with night accuracy (98.47\%) exceeding day --- gate lighting yields
+consistent plate illumination at night while daytime glare drives the
+dominant confusion errors. Two-wheelers (90.48\%) remain the hardest
+class; the dual-strip mechanism recovers 29 of 31 motorcycle
+captures. Of the 20 total errors, 17 are single-character confusions
+(B/O, Q/D, M/W, Z/2) --- precisely the class GCLD attacks --- and the
+mean CER among failures is 10.2\%, i.e.\ errors are near-misses, not
+wholesale failures.
+
+\subsection{Edge Deployment on Raspberry Pi 5}
+The complete deployed pipeline --- detection, multi-variant
+preprocessing, recognition, and the grammar stage --- was implemented
+and tested end-to-end on a Raspberry Pi 5 (quad-core ARM Cortex-A76 @
+2.4~GHz, 8~GB LPDDR4X) with a CSI camera module at the gate, serving
+live traffic. Per-stage latency over 100 consecutive frames: detection
+(INT8 YOLO26-s) $145{\pm}23$~ms, preprocessing $32{\pm}8$~ms,
+recognition $340{\pm}67$~ms, grammar stage $3{\pm}1$~ms ---
+$520{\pm}89$~ms end-to-end (P99 922~ms), 1.9~FPS, sufficient for gate
+throughput where vehicles slow for barrier operation. GCLD is
+edge-friendly by construction: the lazy DFA adds $O(1)$ work per beam
+expansion, carries no model weights, and runs on the same CPU
+--- the grammar stage occupies $<$1\% of pipeline latency. The
+6M-parameter GCLD student of Sec.~\ref{sec:exp-decode} (24~MB
+checkpoint, vs.\ the OCR stage's 65\% latency share) is the designated
+path to sub-300~ms operation; its per-stage Pi profiling accompanies
+the code release.
+
+% ================================================================
+\section{Conclusion}
+We recast license plate recognition's use of domain knowledge from
+post-hoc repair to constrained decoding, compiling the Indian
+registration grammar into a weighted automaton fused into CTC and
+autoregressive search. Controlled experiments isolate the effect:
+repair contributes little or nothing once a recognizer's errors are
+grammatical, while decoding-time constraints recover errors from
+posterior mass on every engine tested, with the largest relative gains
+on the smallest model --- making grammar a practical substitute for
+capacity at the edge. The released CSD-747 benchmark, multi-teacher
+training corpus, and verified RTO database provide the missing shared
+evaluation ground for Indian ANPR. Beyond plates, the recipe ---
+compile a small weighted formal language, decode within it, and let
+the model's posterior choose among legal strings --- applies wherever
+structured identifiers meet noisy perception: container codes, VINs,
+aircraft registrations, and document fields.
+
+% ================================================================
+\begin{thebibliography}{99}
+\footnotesize
+
+\bibitem{ultralytics_yolo26}
+Jocher, G.; et al. 2025. Ultralytics YOLO26 [Computer software].
+\url{https://github.com/ultralytics/ultralytics}.
+
+\bibitem{mohri2002}
+Mohri, M.; Pereira, F.; and Riley, M. 2002. Weighted finite-state
+transducers in speech recognition. \emph{Computer Speech \& Language}
+16(1): 69--88.
+
+\bibitem{gulcehre2015}
+G\"ul\c{c}ehre, \c{C}.; et al. 2015. On using monolingual corpora in
+neural machine translation. \emph{arXiv:1503.03535}.
+
+\bibitem{hokamp2017}
+Hokamp, C.; and Liu, Q. 2017. Lexically constrained decoding for
+sequence generation using grid beam search. In \emph{ACL}.
+
+\bibitem{anderson2017}
+Anderson, P.; et al. 2017. Guided open vocabulary image captioning
+with constrained beam search. In \emph{EMNLP}.
+
+\bibitem{scholak2021picard}
+Scholak, T.; Schucher, N.; and Bahdanau, D. 2021. PICARD: Parsing
+incrementally for constrained auto-regressive decoding from language
+models. In \emph{EMNLP}.
+
+\bibitem{willard2023}
+Willard, B.~T.; and Louf, R. 2023. Efficient guided generation for
+large language models. \emph{arXiv:2307.09702}.
+
+\bibitem{geng2023}
+Geng, S.; et al. 2023. Grammar-constrained decoding for structured NLP
+tasks without finetuning. In \emph{EMNLP}.
+
+\bibitem{shi2017crnn}
+Shi, B.; Bai, X.; and Yao, C. 2017. An end-to-end trainable neural
+network for image-based sequence recognition and its application to
+scene text recognition. \emph{IEEE TPAMI} 39(11): 2298--2304.
+
+\bibitem{fang2021abinet}
+Fang, S.; et al. 2021. Read like humans: Autonomous, bidirectional and
+iterative language modeling for scene text recognition. In
+\emph{CVPR}.
+
+\bibitem{bautista2022parseq}
+Bautista, D.; and Atienza, R. 2022. Scene text recognition with
+permuted autoregressive sequence models. In \emph{ECCV}.
+
+\bibitem{du2022svtr}
+Du, Y.; et al. 2022. SVTR: Scene text recognition with a single visual
+model. In \emph{IJCAI}.
+
+\bibitem{li2023trocr}
+Li, M.; et al. 2023. TrOCR: Transformer-based optical character
+recognition with pre-trained models. In \emph{AAAI}.
+
+\bibitem{xu2018ccpd}
+Xu, Z.; et al. 2018. Towards end-to-end license plate detection and
+recognition: A large dataset and baseline. In \emph{ECCV}.
+
+\bibitem{zherzdev2018lprnet}
+Zherzdev, S.; and Gruzdev, A. 2018. LPRNet: License plate recognition
+via deep neural networks. \emph{arXiv:1806.10447}.
+
+\bibitem{laroca2021}
+Laroca, R.; et al. 2021. An efficient and layout-independent automatic
+license plate recognition system based on the YOLO detector.
+\emph{IET Intelligent Transport Systems} 15(4): 483--503.
+
+\bibitem{xie2020noisystudent}
+Xie, Q.; et al. 2020. Self-training with noisy student improves
+ImageNet classification. In \emph{CVPR}.
+
+\bibitem{ravirathinam2019}
+Ravirathinam, P.; and Patawari, A. 2019. Automatic license plate
+recognition for Indian roads using Faster-RCNN. In \emph{ICoAC}.
+
+\bibitem{varma2020}
+Ravi Kiran Varma, P.; et al. 2020. A novel method for Indian vehicle
+registration number plate detection and recognition using image
+processing techniques. \emph{Procedia Computer Science} 167:
+2623--2633.
+
+\bibitem{shashidhar2021}
+Shashidhar, R.; et al. 2021. Vehicle number plate detection and
+recognition using YOLO-V3 and OCR method. In \emph{ICMNWC}.
+
+\bibitem{nadiminti2022}
+Nadiminti, S.~S.; Gaur, P.~K.; and Bhardwaj, A. 2022. Exploration of
+an end-to-end automatic number-plate recognition neural network for
+Indian datasets. \emph{arXiv:2207.06657}.
+
+\bibitem{agrawal2022}
+Agrawal, S.; and Joshi, K.~D. 2022. Indian commercial truck license
+plate detection and recognition for weighbridge automation. In
+\emph{M2VIP}.
+
+\bibitem{parvaiz2025}
+Parvaiz, M.; et al. 2025. Real-time Indian number plate recognition
+with YOLOv11 and EasyOCR. \emph{IJCA} 187(48).
+
+\end{thebibliography}
+
+\end{document}

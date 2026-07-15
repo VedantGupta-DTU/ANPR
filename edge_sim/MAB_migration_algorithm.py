@@ -116,7 +116,7 @@ simulator = Simulator(
 )
 
 # Loading a sample dataset
-simulator.initialize(input_file="sample_dataset3.json")
+simulator.initialize(input_file="pi4_sim.json")
 
 
 #Assigning the custom collect method
