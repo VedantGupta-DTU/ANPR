@@ -13,10 +13,13 @@
 | EasyOCR (raw crops) | 18.4 | 319 | **348** | 301 | 84 | 2672 | 222 | 538 | 668 | 1381 | 2.9 |
 | EasyOCR (+adaptive upscale) | 21.9 | 793 | **909** | 848 | 188 | 2954 | 407 | 1374 | 1648 | 2538 | 1.1 |
 | PARSeq-tiny + GCLD-AR (beam 8) | 35.5 | 1243 | **991** | 939 | 346 | 2428 | 327 | 1424 | 1626 | 2042 | 1.0 |
-| PaddleOCR PP-OCRv5 (det+rec) | *(run in progress — filled on completion)* | | | | | | | | | | |
-| TrOCR-small-printed (AR generate) | *(run in progress — filled on completion)* | | | | | | | | | | |
+| TrOCR-small-printed (AR generate)² | 33.4 | 2952 | (2686³) | 2685 | 776 | — | — | 5455 | 8397 | — | ~0.37 |
+| PaddleOCR PP-OCRv5 (det+rec, MKLDNN off)⁴ | 23.7 | ~4000 | ~1750 (partial) | — | — | — | — | — | — | — | ~0.57 |
 
 ¹ includes one-time torch.hub GitHub fetch; subsequent loads ≈ 30 s.
+² TrOCR ran concurrently with the (later-discarded) first PaddleOCR pass; its mean/max/P99 are contention-contaminated (one OS-level stall of ~100 min inflates the mean to 11.7 s). Median/min/P90 are reported as the robust statistics; a dedicated uncontended re-measurement is queued.
+³ median used in place of mean (see ²).
+⁴ Full-run distribution pending — the first PaddleOCR pass failed wholesale on a paddlepaddle 3.3.1 oneDNN/PIR bug (`ConvertPirAttribute2RuntimeAttribute not support`, every crop errored → 0%); fixed by `FLAGS_use_mkldnn=0`, legacy executor, pinned `ocr_version="PP-OCRv5"`, doc-orientation modules disabled. Numbers shown are from the in-flight fixed run (load, first-image, running mean at 150/744) and will be finalized on completion.
 
 ## 2. Stage findings
 
@@ -35,7 +38,7 @@
 | EasyOCR raw | 2.9 | accuracy collapses on small crops (3.2%) |
 | EasyOCR upscaled | 1.1 | still 4.3% — engine unsuited to these crops alone |
 | PARSeq-tiny + GCLD-AR | 1.0 | +9.0 pts over greedy; beam-parallelizable |
-| TrOCR-small | *(pending)* | modern-STR baseline; AR generate dominates |
-| PaddleOCR v5 | *(pending)* | det+rec stack |
+| TrOCR-small | ~0.37 (median-based) | modern-STR baseline; AR generate dominates |
+| PaddleOCR v5 (fixed cfg) | ~0.57 (running est.) | det+rec; final numbers on run completion |
 
 Plots: `benchmark_analysis/plots/latency_bars.png`, `acc_vs_latency.png`.
