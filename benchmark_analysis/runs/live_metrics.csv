@@ -1,0 +1,9 @@
+model,n,exact_acc_pct,wilson_lo,wilson_hi,char_acc_pct,CER_pct,mean_edit,ed1_pct,state_acc_pct,day_acc_pct,night_acc_pct
+easyocr_greedy,744,3.23,2.2,4.8,37.03,62.97,6.171,11.69,33.06,6.03,0.31
+easyocr_greedy+repair,744,7.8,6.1,9.9,40.06,59.94,5.874,17.2,38.31,15.34,0.31
+easyocr_greedy_upscaled,744,4.3,3.1,6.0,37.7,62.3,6.105,14.92,45.43,7.95,0.31
+easyocr_greedy_upscaled+repair,744,10.35,8.4,12.7,42.57,57.43,5.628,22.58,47.18,19.73,0.62
+parseq_tiny_zeroshot_gcld,744,39.52,36.1,43.1,59.57,40.43,3.962,47.04,69.35,73.15,5.54
+parseq_tiny_zeroshot_gcld+repair,744,39.52,36.1,43.1,60.22,39.78,3.898,46.91,69.35,73.15,5.54
+parseq_tiny_zeroshot_rerun,744,30.51,27.3,33.9,57.54,42.46,4.161,42.61,58.47,57.26,3.69
+parseq_tiny_zeroshot_rerun+repair,744,30.51,27.3,33.9,56.77,43.23,4.237,37.9,57.12,56.99,3.38

@@ -1,0 +1,4 @@
+image_path,gt,raw,conf,latency_ms
+trocr_training_data/crops/kaggle_00000000_0.jpg,KL01BM5673,(KL&01BM 5673),0.5000,827.3
+trocr_training_data/crops/kaggle_00000000_1.jpg,KL01BM5673,(BMB&G),0.5000,568.2
+trocr_training_data/crops/kaggle_00000002_0.jpg,KA04JQ5657,(KA 04 J05657),0.5000,625.9
