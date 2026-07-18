@@ -94,6 +94,8 @@ def main():
     repair_lat = []
     for path in sorted(glob.glob(os.path.join(RUNS, "preds_*.csv"))):
         name = os.path.basename(path)[len("preds_"):-len(".csv")]
+        if name.endswith("_repair"):  # derived file, not a base engine run
+            continue
         rows = load_preds(path)
         out_rows.append(metrics(rows, name))
 
