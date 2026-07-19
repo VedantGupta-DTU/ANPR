@@ -14,12 +14,12 @@
 | EasyOCR (+adaptive upscale) | 21.9 | 793 | **909** | 848 | 188 | 2954 | 407 | 1374 | 1648 | 2538 | 1.1 |
 | PARSeq-tiny + GCLD-AR (beam 8) | 35.5 | 1243 | **991** | 939 | 346 | 2428 | 327 | 1424 | 1626 | 2042 | 1.0 |
 | TrOCR-small-printed (AR generate)² | 33.4 | 2952 | (2686³) | 2685 | 776 | — | — | 5455 | 8397 | — | ~0.37 |
-| PaddleOCR PP-OCRv5 (det+rec, MKLDNN off)⁴ | 23.7 | ~4000 | ~1750 (partial) | — | — | — | — | — | — | — | ~0.57 |
+| PaddleOCR PP-OCRv5 (det+rec, MKLDNN off)⁴ | 27.7 | 1972 | **1472** | 1344 | 535 | 8660 | 613 | 2155 | 2458 | 3616 | 0.68 |
 
 ¹ includes one-time torch.hub GitHub fetch; subsequent loads ≈ 30 s.
 ² TrOCR ran concurrently with the (later-discarded) first PaddleOCR pass; its mean/max/P99 are contention-contaminated (one OS-level stall of ~100 min inflates the mean to 11.7 s). Median/min/P90 are reported as the robust statistics; a dedicated uncontended re-measurement is queued.
 ³ median used in place of mean (see ²).
-⁴ Full-run distribution pending — the first PaddleOCR pass failed wholesale on a paddlepaddle 3.3.1 oneDNN/PIR bug (`ConvertPirAttribute2RuntimeAttribute not support`, every crop errored → 0%); fixed by `FLAGS_use_mkldnn=0`, legacy executor, pinned `ocr_version="PP-OCRv5"`, doc-orientation modules disabled. Numbers shown are from the in-flight fixed run (load, first-image, running mean at 150/744) and will be finalized on completion.
+⁴ The first PaddleOCR pass failed wholesale on a paddlepaddle 3.3.1 oneDNN/PIR bug (`ConvertPirAttribute2RuntimeAttribute not support`, every crop errored → 0%); fixed by `FLAGS_use_mkldnn=0`, legacy executor, pinned `ocr_version="PP-OCRv5"`, doc-orientation modules disabled. Row shows the clean, uncontended full re-run (N=739 steady-state). With the fix, PaddleOCR is the strongest and priciest single-pass engine: 38.71% exact (41.94% + repair) at 1.47 s/crop — ~7.8× PARSeq-tiny latency for +8.2 pts.
 
 ## 2. Stage findings
 
@@ -39,6 +39,6 @@
 | EasyOCR upscaled | 1.1 | still 4.3% — engine unsuited to these crops alone |
 | PARSeq-tiny + GCLD-AR | 1.0 | +9.0 pts over greedy; beam-parallelizable |
 | TrOCR-small | ~0.37 (median-based) | modern-STR baseline; AR generate dominates |
-| PaddleOCR v5 (fixed cfg) | ~0.57 (running est.) | det+rec; final numbers on run completion |
+| PaddleOCR v5 (fixed cfg) | 0.68 | det+rec; best single-pass accuracy (38.7%, 41.9% + repair) |
 
 Plots: `benchmark_analysis/plots/latency_bars.png`, `acc_vs_latency.png`.

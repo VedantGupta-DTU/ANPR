@@ -115,6 +115,39 @@ Pattern: 18/20 substitutions, 2/20 last-char deletions (both two-wheelers). Q→
 - `ANPR DATASET - Sheet1 (1).csv` — ground truth + deployed pipeline predictions
 
 ---
+
+# APPENDED 2026-07-18 (evening session): live re-execution on this machine
+
+Unlike §1–6 (which re-analyzed preserved prediction logs), this section reports **models actually re-executed this session** on a rebuilt environment (Python 3.12.13, torch 2.5.1+cpu, paddlepaddle 3.3.1, CPU-only; see `environment_report.md`). Identical protocol to the logged rows: same 744 YOLO crops (`gcd/eval_crops/`), same tall-crop strip-split rule, same normalization. Per-image predictions in `benchmark_analysis/runs/preds_*.csv`; machine-readable metrics in `benchmark_analysis/runs/live_metrics.csv`.
+
+## 7. Live re-run results (N=744, exact-match %, Wilson 95% CI)
+
+| Model (live run) | Exact | 95% CI | CER | ED≤1 | State | Day | Night | Mean lat (ms) |
+|---|---|---|---|---|---|---|---|---|
+| PaddleOCR PP-OCRv5 + repair (formatter) | **41.94** | [38.4, 45.5] | 39.27 | 48.9 | 67.1 | 77.53 | 5.54 | 1472 + 0.13 |
+| PaddleOCR PP-OCRv5 (fixed cfg, det+rec) | 38.71 | [35.3, 42.3] | 41.65 | 48.0 | 65.2 | 73.70 | 3.69 | 1472 |
+| **PARSeq-tiny zero-shot + GCLD (constrained AR beam 8)** | **39.52** | [36.1, 43.1] | 40.43 | 47.0 | 69.4 | **73.15** | 5.54 | 991 |
+| PARSeq-tiny zero-shot greedy | 30.51 | [27.3, 33.9] | 42.46 | 42.6 | 58.5 | 57.26 | 3.69 | 189 |
+| PARSeq-tiny zero-shot + repair (formatter) | 30.51 | [27.3, 33.9] | 43.23 | 37.9 | 57.1 | 56.99 | 3.38 | 189 + 0.13 |
+| TrOCR-small-printed + repair | 24.46 | [21.5, 27.7] | 48.33 | 32.9 | 48.8 | 47.12 | 1.23 | ~2686 |
+| TrOCR-small-printed (zero-shot) | 20.30 | [17.6, 23.3] | 49.40 | 34.7 | 40.3 | 40.00 | 0.62 | ~2686 |
+| EasyOCR (+upscale) + repair | 10.35 | [8.4, 12.7] | 57.43 | 22.6 | 47.2 | 19.73 | 0.62 | 909 + 0.13 |
+| EasyOCR (+adaptive upscale) | 4.30 | [3.1, 6.0] | 62.30 | 14.9 | 45.4 | 7.95 | 0.31 | 909 |
+| EasyOCR (raw crops) | 3.23 | [2.2, 4.8] | 62.97 | 11.7 | 33.1 | 6.03 | 0.31 | 348 |
+
+## 8. New findings from the live runs
+
+1. **GCLD reproduces live, on a model it was never tuned for.** Zero-shot PARSeq-tiny: 30.51% → **39.52% (+9.0 pts)** under grammar-constrained decoding; day subset 57.3% → **73.2% (+15.9 pts)**. This is the third independent recognizer showing the greedy < repair < GCLD ordering.
+2. **Repair adds *nothing* on top of GCLD** (39.52% both ways) — constrained decoding's output is already in L(G), so post-hoc repair is subsumed. Conversely repair alone does not lift PARSeq's exact accuracy at all (30.51 → 30.51, CER actually worsens) while it lifts EasyOCR 3.2→7.8 and TrOCR 20.3→24.5. Repair helps only engines whose *format* errors dominate; GCLD helps universally. This is the paper's core method claim, now measured cleanly.
+3. **TrOCR-small (the modern-STR baseline reviewers implied was missing): 20.3% zero-shot, 24.5% + repair** — below PARSeq-tiny, at ~14× the latency. Modern general STR does not transfer to small CCTV plate crops.
+4. **EasyOCR alone is near-useless on these crops (3–4%)**, even with the pipeline's own upscaling rule. Consequently the paper's Table 6 row "EasyOCR only (single path): 87.28%" cannot mean the bare engine on plate crops; it must denote the *full pipeline restricted to EasyOCR* (multi-variant preprocessing + formatter). The resubmission must label ablation rows precisely — a reviewer running EasyOCR on crops would see 3%, not 87%.
+5. **Night-collapse universality confirmed live:** every single-pass engine scored 0.3–5.5% on the 325 night-condition crops in these runs, while the deployed pipeline's logs show 98.5%. The night gap *is* the system's contribution.
+6. **PaddleOCR, properly configured, is the strongest single-pass engine — and GCLD-decoded PARSeq-tiny matches it at a fraction of the cost.** The fixed PP-OCRv5 config reaches 38.71% greedy / 41.94% + repair (vs the 25.07% logged for the earlier greedy path), at 1.47 s/crop. Zero-shot PARSeq-tiny + GCLD reaches 39.52% at 0.99 s/crop (and its greedy base runs at 0.19 s) — a 6M-parameter recognizer with a CPU grammar decoder matching a full det+rec OCR stack, which is exactly the edge story (novelty proposal A4).
+7. **Engineering reproducibility findings** (documented for the paper's artifact appendix): torch ≥2.12 official CPU wheels crash on this hardware (c10.dll init, fixed by pinning 2.5.1); paddlepaddle 3.3.1's oneDNN/PIR path fails on every conv on this machine (`ConvertPirAttribute2RuntimeAttribute`) — first Paddle pass scored 0% until MKLDNN was disabled and PP-OCRv5 pinned; sentencepiece 0.2.2 segfaults on import (pin 0.2.0). Latency distributions for all engines: `latency_report.md`.
+
+*Caveat:* live-run rows are zero-shot engines on raw crops (single pass, no TTA); they are directly comparable to each other and to the logged §2 benchmark rows, not to the deployed pipeline row (a multi-variant, multi-engine system).
+
+---
 ---
 
 # PART 2 — Live Benchmark on `ANPR_DATASET.csv` (Kaggle plate crops, N=2,105)

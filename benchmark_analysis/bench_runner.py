@@ -350,7 +350,7 @@ def main():
     print(f"\n=== {eng.name}: n={n} exact={acc:.2f}% CER={cer:.2f}% ===")
 
     out = os.path.join(OUTDIR, f"preds_{eng.name}.csv")
-    with open(out, "w", newline="") as f:
+    with open(out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)

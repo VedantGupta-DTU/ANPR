@@ -2,3 +2,2105 @@ image_path,gt,raw,conf,latency_ms
 trocr_training_data/crops/kaggle_00000000_0.jpg,KL01BM5673,KL01BM5673,-4.7341,119.6
 trocr_training_data/crops/kaggle_00000000_1.jpg,KL01BM5673,KL15G7313,-27.1037,86.6
 trocr_training_data/crops/kaggle_00000002_0.jpg,KA04JQ5657,BR1CKA0405,-25.0464,93.6
+trocr_training_data/crops/kaggle_00000004_0.jpg,KA41EM7969,KA41EM7969,-3.4726,225.3
+trocr_training_data/crops/kaggle_00000004_1.jpg,KA41EM7969,KA11KA1051,-13.6598,196.9
+trocr_training_data/crops/kaggle_00000005_1.jpg,KL35J4199,KL35I70,-15.7663,175.3
+trocr_training_data/crops/kaggle_00000006_0.jpg,KA41EN1051,KA41N1051,-16.6611,200.1
+trocr_training_data/crops/kaggle_00000006_1.jpg,KA41EM7969,KA41EM7969,-2.8215,199.8
+trocr_training_data/crops/kaggle_00000008_0.jpg,GJ03LK0563,GJ03LK0563,-2.2752,193.7
+trocr_training_data/crops/kaggle_00000008_1.jpg,GJ03LK0563,GJ03L0563,-18.6093,201.3
+trocr_training_data/crops/kaggle_00000010_0.jpg,TN11AK9149,TN19N149,-19.6339,173.5
+trocr_training_data/crops/kaggle_00000010_1.jpg,TN11AK9149,TN11AK9149,-6.0895,191.6
+trocr_training_data/crops/kaggle_00000011_0.jpg,KL04AM165,KL04AM165,-5.6485,198.8
+trocr_training_data/crops/kaggle_00000014_0.jpg,UP14DV8828,UP14DV8828,-6.4975,204.1
+trocr_training_data/crops/kaggle_00000015_0.jpg,JH24C1100,CH2HC1100,-15.3472,169.7
+trocr_training_data/crops/kaggle_00000018_0.jpg,GJ07DA9988,GJ07DA9998,-19.0881,182.7
+trocr_training_data/crops/kaggle_00000019_0.jpg,KL17T2393,KL17T2393,-0.9969,178.6
+trocr_training_data/crops/kaggle_00000020_0.jpg,TN57M0297,TN57M0297,-0.9784,189.6
+trocr_training_data/crops/kaggle_00000020_10.jpg,KL14T9274,KL14T9274,-2.4462,183.5
+trocr_training_data/crops/kaggle_00000020_2.jpg,KL24M9905,KL24M9905,-8.6094,185.9
+trocr_training_data/crops/kaggle_00000020_3.jpg,KL13AJ1664,KL13RJ1664,-6.5925,180.5
+trocr_training_data/crops/kaggle_00000020_5.jpg,KL10R6845,KL10R6845,-1.3916,170.2
+trocr_training_data/crops/kaggle_00000020_6.jpg,KL10R6845,KL10B45,-13.1397,173.0
+trocr_training_data/crops/kaggle_00000023_0.jpg,TN72BF3366,TN72BF3366,-0.7252,197.7
+trocr_training_data/crops/kaggle_00000024_0.jpg,GJ23BL3553,GJ23BL3553,-8.6846,201.1
+trocr_training_data/crops/kaggle_00000025_0.jpg,KA51MK4666,KA51MXX4666,-23.4271,212.0
+trocr_training_data/crops/kaggle_00000026_0.jpg,KL65L2203,KL65L2203,-0.8783,176.2
+trocr_training_data/crops/kaggle_00000029_0.jpg,JH01R004,JK01R004,-5.1911,203.7
+trocr_training_data/crops/kaggle_00000030_0.jpg,MH16G239,MH11K9239,-13.0817,175.4
+trocr_training_data/crops/kaggle_00000032_0.jpg,BR1AVM2,33BH6644NA,-57.2686,170.2
+trocr_training_data/crops/kaggle_00000033_0.jpg,KL07CJ8999,KL07CJB9999,-5.0216,185.3
+trocr_training_data/crops/kaggle_00000035_0.jpg,TN43J0158,TN43TM1015,-21.9144,182.5
+trocr_training_data/crops/kaggle_00000037_0.jpg,KA51KK6666,KA51MXX1100,-16.1672,190.3
+trocr_training_data/crops/kaggle_00000041_0.jpg,DA655QL,DD65S5001,-28.0235,176.6
+trocr_training_data/crops/kaggle_00000043_0.jpg,KL45Q9063,KL45Q9063,-7.1387,179.0
+trocr_training_data/crops/kaggle_00000044_0.jpg,KA02JP7283,KA62JP7283,-7.5571,191.5
+trocr_training_data/crops/kaggle_00000045_0.jpg,KL12H2880,KL12HZH2880,-17.3324,187.9
+trocr_training_data/crops/kaggle_00000046_0.jpg,GA1GJ16,GJ06JO6616,-12.9655,173.2
+trocr_training_data/crops/kaggle_00000046_1.jpg,CG2GG6,GJ6JO6916,-10.8403,149.9
+trocr_training_data/crops/kaggle_00000049_0.jpg,KA04MS7913,KA04MS7912,-4.1060,195.0
+trocr_training_data/crops/kaggle_00000049_1.jpg,KA04MS7912,KA04MS7912,-3.0548,170.8
+trocr_training_data/crops/kaggle_00000053_0.jpg,TN66U7498,TN66U7498,-8.0747,176.0
+trocr_training_data/crops/kaggle_00000054_0.jpg,UP54Z0690,UP54Z0690,-4.7614,191.1
+trocr_training_data/crops/kaggle_00000056_0.jpg,KL18X9570,KL18X9570,-2.6864,161.0
+trocr_training_data/crops/kaggle_00000061_0.jpg,MZ01T5186,MZ01T5186,-7.7183,172.4
+trocr_training_data/crops/kaggle_00000062_0.jpg,TN06O0008,TN06OO0001,-16.6482,183.6
+trocr_training_data/crops/kaggle_00000064_0.jpg,KA2GMC0661,KA12GAC0661,-15.5506,194.7
+trocr_training_data/crops/kaggle_00000064_1.jpg,KA2GMC0661,KA20NGG661,-10.9770,187.4
+trocr_training_data/crops/kaggle_00000066_0.jpg,GJ07DA9988,GJ07DA9988,-8.0682,178.0
+trocr_training_data/crops/kaggle_00000067_0.jpg,AS10M4804,AS10M4804,-7.4458,192.5
+trocr_training_data/crops/kaggle_00000068_0.jpg,KL58AA2833,KL58AA2833,-7.6781,234.3
+trocr_training_data/crops/kaggle_00000068_1.jpg,KA3AA283,KL82B33,-14.7545,160.9
+trocr_training_data/crops/kaggle_00000073_0.jpg,KL13AM1506,KL13AM1506,-0.0440,186.2
+trocr_training_data/crops/kaggle_00000088_1.jpg,KL07CQ2360,ML07CO2360,-10.4092,173.0
+trocr_training_data/crops/kaggle_00000089_0.jpg,UP65O050,UP65CM9680,-9.1350,186.2
+trocr_training_data/crops/kaggle_00000089_1.jpg,UP65CW9680,UP65CW9680,-3.1566,180.1
+trocr_training_data/crops/kaggle_00000093_0.jpg,WB74AL5823,UP17AAL5823,-21.1069,176.1
+trocr_training_data/crops/kaggle_00000102_0.jpg,AN01N7510,AN01N7510,-1.8599,179.3
+trocr_training_data/crops/kaggle_00000104_0.jpg,DL3SBS9880,DL3SBS9880,-2.5917,170.8
+trocr_training_data/crops/kaggle_00000104_1.jpg,DL3SB350,DL38B80,-18.1927,167.6
+trocr_training_data/crops/kaggle_00000107_0.jpg,KL55X3310,ML55SX3310,-13.8803,176.4
+trocr_training_data/crops/kaggle_00000112_0.jpg,TN3AA766,76BH9999SH,-36.0574,167.3
+trocr_training_data/crops/kaggle_00000117_0.jpg,MH20DV2366,MH20DV2366,-5.7065,187.5
+trocr_training_data/crops/kaggle_00000119_0.jpg,KA9GA1,KA03A0361,-13.8009,162.5
+trocr_training_data/crops/kaggle_00000119_1.jpg,KA9GA91,KA03M9961,-19.4487,161.6
+trocr_training_data/crops/kaggle_00000121_0.jpg,KL47F228,KL4L3478,-22.0257,144.3
+trocr_training_data/crops/kaggle_00000121_2.jpg,BR6YB556,KL5G856,-13.3482,165.1
+trocr_training_data/crops/kaggle_00000121_3.jpg,KL08BH6356,KL3GBH6356,-18.7023,165.5
+trocr_training_data/crops/kaggle_00000125_0.jpg,AP11M3804,AP11MM3804,-9.3979,183.3
+trocr_training_data/crops/kaggle_00000126_0.jpg,MH01AE8017,MH01AE8017,-3.2398,192.2
+trocr_training_data/crops/kaggle_00000127_0.jpg,KA03MY08,KA03MY0008,-14.6963,173.6
+trocr_training_data/crops/kaggle_00000127_1.jpg,JH10BF4585,JH10BF4585,-2.1639,176.1
+trocr_training_data/crops/kaggle_00000127_2.jpg,TN01BJ7878,TN01BJ7878,-5.7040,166.6
+trocr_training_data/crops/kaggle_00000127_3.jpg,KA1AA051,KA41N1051,-16.4557,156.2
+trocr_training_data/crops/kaggle_00000128_0.jpg,KL08BS8989,KL89BB8989,-28.2133,172.3
+trocr_training_data/crops/kaggle_00000128_1.jpg,KL08BS8989,KL08BS8989,-1.9198,176.4
+trocr_training_data/crops/kaggle_00000130_0.jpg,CH01AN0001,CH01AN0001,-3.1776,190.5
+trocr_training_data/crops/kaggle_00000130_1.jpg,RJ45CG1,RJ45CG1,-4.1356,178.2
+trocr_training_data/crops/kaggle_00000130_2.jpg,KL3EMP7834,KL39F7777,-36.3423,147.9
+trocr_training_data/crops/kaggle_00000138_0.jpg,MH38S5444,MH38SS4444,-9.0105,156.4
+trocr_training_data/crops/kaggle_00000138_1.jpg,MH3S5,MH38S55,-9.2507,154.1
+trocr_training_data/crops/kaggle_00000139_0.jpg,TN76AZ1197,TN76AZZ1197,-15.6349,189.3
+trocr_training_data/crops/kaggle_00000142_0.jpg,TS06D0009,TS06D0009,-6.1725,203.4
+trocr_training_data/crops/kaggle_00000142_1.jpg,TS06D0009,TS06D0009,-5.5588,193.5
+trocr_training_data/crops/kaggle_00000143_0.jpg,JH11D5044,JH11D5044,-0.9771,176.5
+trocr_training_data/crops/kaggle_00000143_1.jpg,JH11D5044,JH11D5044,-7.0657,182.7
+trocr_training_data/crops/kaggle_00000146_0.jpg,MH20EE0943,MH20EE0943,-0.5693,196.1
+trocr_training_data/crops/kaggle_00000146_1.jpg,MH20TC744,MH20TC744,-3.1125,205.0
+trocr_training_data/crops/kaggle_00000152_0.jpg,MH14TC2061,MH14TC206,-10.2506,189.0
+trocr_training_data/crops/kaggle_00000153_0.jpg,KL55X5721,KL55X5721,-0.9776,175.6
+trocr_training_data/crops/kaggle_00000153_1.jpg,NL7DX92,KL55X21,-8.5620,191.7
+trocr_training_data/crops/kaggle_00000159_0.jpg,MH12FK0512,MH12FK0512,-3.8110,197.6
+trocr_training_data/crops/kaggle_00000159_1.jpg,CH1MK0512,MH12FK0512,-5.5403,196.7
+trocr_training_data/crops/kaggle_00000161_0.jpg,MH20DV2366,MH20DV2366,-4.5503,192.7
+trocr_training_data/crops/kaggle_00000161_1.jpg,MH12DV4353,MH12DV4353,-0.3210,199.2
+trocr_training_data/crops/kaggle_00000161_2.jpg,MH09DV5346,MH09DV5346,-2.8631,210.0
+trocr_training_data/crops/kaggle_00000161_3.jpg,MH10DV3465,MH10DV3465,-3.9104,207.3
+trocr_training_data/crops/kaggle_00000161_4.jpg,MH04DV4321,MH04DV4321,-3.2909,353.7
+trocr_training_data/crops/kaggle_00000163_0.jpg,MH2TA23,MH01A234,-18.3241,777.7
+trocr_training_data/crops/kaggle_00000164_0.jpg,KL08BJ7365,KL68BJ7365,-4.5746,343.7
+trocr_training_data/crops/kaggle_00000164_1.jpg,KL08BJ7365,KL08BJ7365,-3.1655,394.8
+trocr_training_data/crops/kaggle_00000164_2.jpg,KL45N1100,KL45N1100,-11.2578,223.9
+trocr_training_data/crops/kaggle_00000164_3.jpg,KL45N1100,KL45N1100,-8.0035,232.3
+trocr_training_data/crops/kaggle_00000165_0.jpg,KL39F1895,KL39F1895,-1.3233,213.4
+trocr_training_data/crops/kaggle_00000166_0.jpg,KL71F5265,KL71F5265,-0.9882,372.2
+trocr_training_data/crops/kaggle_00000166_1.jpg,KL71F5265,52BH5152GS,-46.8793,494.3
+trocr_training_data/crops/kaggle_00000173_0.jpg,PB8SNA6725,DL8SNA6912,-5.7047,381.7
+trocr_training_data/crops/kaggle_00000176_0.jpg,MH02DZ8,MH02DZ008,-7.3346,350.0
+trocr_training_data/crops/kaggle_00000179_0.jpg,WB06F5977,WB06F5977,-8.4223,741.2
+trocr_training_data/crops/kaggle_00000185_0.jpg,KA63S1900,KA19GS1900,-17.7360,332.4
+trocr_training_data/crops/kaggle_00000185_1.jpg,KA6A3190,KA19GG1900,-22.7024,241.9
+trocr_training_data/crops/kaggle_00000186_0.jpg,KL65F8001,KL65F8001,-0.8531,247.0
+trocr_training_data/crops/kaggle_00000186_1.jpg,KL65F8001,KL18O011,-18.8917,202.5
+trocr_training_data/crops/kaggle_00000191_0.jpg,CH01AN0001,CH01AN0001,-2.9253,211.6
+trocr_training_data/crops/kaggle_00000193_0.jpg,KL65C7283,KL65C7288,-7.5972,191.2
+trocr_training_data/crops/kaggle_00000193_1.jpg,KL65C7283,KL65C7283,-5.4687,192.9
+trocr_training_data/crops/kaggle_00000194_0.jpg,TN72BB4105,TN72BB4165,-0.5009,192.9
+trocr_training_data/crops/kaggle_00000196_0.jpg,KA53ETO50,KA53ET4050,-0.5270,201.0
+trocr_training_data/crops/kaggle_00000197_1.jpg,06BH8659G,BR65B659,-22.8084,183.1
+trocr_training_data/crops/kaggle_00000199_0.jpg,MH2ODV2366,MH20DDV2366,-8.4072,244.9
+trocr_training_data/crops/kaggle_00000202_0.jpg,HR11MB1118,WB11B118,-21.1931,214.0
+trocr_training_data/crops/kaggle_00000203_0.jpg,KA02MK6564,KA02MK6564,-0.8007,208.3
+trocr_training_data/crops/kaggle_00000203_1.jpg,KA02MK6564,KA02MK6564,-1.6936,244.0
+trocr_training_data/crops/kaggle_00000204_0.jpg,KL17T2393,KL17T2393,-0.9568,234.4
+trocr_training_data/crops/kaggle_00000204_2.jpg,RJ36SP7636,RJ36SP7636,-2.5275,217.6
+trocr_training_data/crops/kaggle_00000204_4.jpg,KL65M8846,KL65M8846,-4.6930,298.6
+trocr_training_data/crops/kaggle_00000204_5.jpg,KL65M8846,KL76S555,-18.2193,197.8
+trocr_training_data/crops/kaggle_00000205_0.jpg,TN01BJ7878,TN01BJ7878,-4.6485,323.0
+trocr_training_data/crops/kaggle_00000205_1.jpg,TN01BJ7878,TN01BJ7878,-6.6314,291.6
+trocr_training_data/crops/kaggle_00000206_0.jpg,DL5SCG7463,DL5SC7463,-6.3880,191.7
+trocr_training_data/crops/kaggle_00000208_0.jpg,KL41P7714,KL41P714,-1.7690,181.1
+trocr_training_data/crops/kaggle_00000210_0.jpg,GJ38LL3553,GJ23BL3553,-1.9173,212.5
+trocr_training_data/crops/kaggle_00000213_0.jpg,KL49G4801,KL49G4801,-3.1090,185.3
+trocr_training_data/crops/kaggle_00000213_2.jpg,KL706464,KL3KL7064,-12.4159,185.3
+trocr_training_data/crops/kaggle_00000215_0.jpg,MH03CE9253,MH03CCE9253,-12.4036,206.8
+trocr_training_data/crops/kaggle_00000217_0.jpg,TN59AQ1515,TN59AQ1515,-0.3537,186.2
+trocr_training_data/crops/kaggle_00000220_0.jpg,KA01TC365,KA01TC365,-0.8722,182.5
+trocr_training_data/crops/kaggle_00000221_0.jpg,KA41EN1051,KA20EN1051,-11.1077,195.1
+trocr_training_data/crops/kaggle_00000222_0.jpg,DL1N4268,DL1N4268,-4.9728,153.0
+trocr_training_data/crops/kaggle_00000227_0.jpg,RJ20LK445,RJ22OLK4445,-12.4592,201.0
+trocr_training_data/crops/kaggle_00000227_1.jpg,RJ20LK445,RJ20LK4445,-6.9644,201.4
+trocr_training_data/crops/kaggle_00000228_0.jpg,AP37DS3777,AP37DS3777,-0.3253,182.9
+trocr_training_data/crops/kaggle_00000228_1.jpg,AP37DS3777,AP37Z777,-21.1560,181.6
+trocr_training_data/crops/kaggle_00000229_0.jpg,UP65CW9680,UP65CM9680,-10.0600,178.8
+trocr_training_data/crops/kaggle_00000229_1.jpg,UP65CW9680,UP65CW9680,-4.0387,181.5
+trocr_training_data/crops/kaggle_00000230_0.jpg,RJ36SP7636,RJ36SP7636,-3.2981,212.0
+trocr_training_data/crops/kaggle_00000230_1.jpg,RJ36SP7636,PY36J636,-21.9419,166.7
+trocr_training_data/crops/kaggle_00000231_0.jpg,KL18W3485,KL18W3485,-1.3992,186.9
+trocr_training_data/crops/kaggle_00000231_1.jpg,KL18W3485,KL18W3485,-5.4044,178.5
+trocr_training_data/crops/kaggle_00000232_0.jpg,PY01CQ5959,PY01CQ5959,-1.7503,179.0
+trocr_training_data/crops/kaggle_00000232_1.jpg,PY01CQ5959,PY01CQ5959,-1.9817,181.3
+trocr_training_data/crops/kaggle_00000236_0.jpg,KL58Y8899,KL58Y8899,-13.9176,161.2
+trocr_training_data/crops/kaggle_00000236_1.jpg,KL5S5,KL58B999,-17.5071,168.3
+trocr_training_data/crops/kaggle_00000237_0.jpg,KA03AB3289,KA03AB3289,-0.4570,180.3
+trocr_training_data/crops/kaggle_00000238_0.jpg,HR26BR9044,HR26BBR9044,-17.0710,187.3
+trocr_training_data/crops/kaggle_00000240_0.jpg,PY2G8,MP22CY2208,-8.9326,187.6
+trocr_training_data/crops/kaggle_00000240_1.jpg,OD22G8,MP2CY2208,-9.0903,189.5
+trocr_training_data/crops/kaggle_00000241_0.jpg,AS7OS05,BR15AR105,-17.3008,186.7
+trocr_training_data/crops/kaggle_00000243_1.jpg,MP07NF9055,MP07NF9055,-6.7657,200.3
+trocr_training_data/crops/kaggle_00000245_0.jpg,MP7T7200,MP07C7200,-9.1391,181.4
+trocr_training_data/crops/kaggle_00000245_1.jpg,MP7T7200,MP07C7200,-8.0159,168.0
+trocr_training_data/crops/kaggle_00000249_0.jpg,DL6CK0805,DL6CK0805,-0.2371,251.6
+trocr_training_data/crops/kaggle_00000249_1.jpg,DL9CK8790,DL9CK8790,-1.6321,219.2
+trocr_training_data/crops/kaggle_00000250_0.jpg,WB02AP4274,WB02RP424,-10.0439,196.7
+trocr_training_data/crops/kaggle_00000251_0.jpg,TN11AL1014,TN11AL1014,-0.0597,194.2
+trocr_training_data/crops/kaggle_00000255_0.jpg,KL65E9607,KL65E9607,-6.3684,172.0
+trocr_training_data/crops/kaggle_00000267_0.jpg,GJ23Y8126,GJ23Y8126,-1.3782,192.8
+trocr_training_data/crops/kaggle_00000268_0.jpg,CG1A0001,01BH4000M,-44.5094,174.5
+trocr_training_data/crops/kaggle_00000270_0.jpg,KL39TEM7834,KL39APP4,-41.9078,196.5
+trocr_training_data/crops/kaggle_00000272_0.jpg,WB74AL5823,WB74AL5823,-7.8067,192.6
+trocr_training_data/crops/kaggle_00000275_0.jpg,KL6TD827,KL6DJB2727,-21.7381,200.6
+trocr_training_data/crops/kaggle_00000277_0.jpg,JK55M5656,JK55M5656,-4.9068,180.7
+trocr_training_data/crops/kaggle_00000277_1.jpg,JK55M5656,JK55M5656,-6.9343,191.9
+trocr_training_data/crops/kaggle_00000282_0.jpg,KA02ME1140,HR02ME1140,-4.5175,177.2
+trocr_training_data/crops/kaggle_00000284_0.jpg,KA05KC5877,KA05SKC5877,-14.7064,193.9
+trocr_training_data/crops/kaggle_00000284_1.jpg,KA8KA87,KL65G577,-19.0028,170.1
+trocr_training_data/crops/kaggle_00000285_0.jpg,KL14S8439,KL14S8439,-1.4292,273.8
+trocr_training_data/crops/kaggle_00000286_0.jpg,DL6ST77680,DL66S1,-12.9015,175.7
+trocr_training_data/crops/kaggle_00000289_0.jpg,TN19AF2112,TN19AF2112,-0.5276,178.3
+trocr_training_data/crops/kaggle_00000291_0.jpg,PB8PAL0828,PB11AL0828,-5.1459,189.0
+trocr_training_data/crops/kaggle_00000291_1.jpg,PB19N4746,PB19N4746,-5.4165,163.8
+trocr_training_data/crops/kaggle_00000291_3.jpg,PB408358,83BH1858TM,-42.5153,178.4
+trocr_training_data/crops/kaggle_00000293_0.jpg,HR26AY0731,HR26AY0731,-5.1888,193.4
+trocr_training_data/crops/kaggle_00000299_0.jpg,KL18S2728,KL18S2728,-3.0554,180.9
+trocr_training_data/crops/kaggle_00000299_1.jpg,KL18S2728,AS27Z81,-13.3855,179.7
+trocr_training_data/crops/kaggle_00000300_0.jpg,DL66CC1188,DL66CC1188,-5.2415,216.6
+trocr_training_data/crops/kaggle_00000300_1.jpg,DL66CC1188,DL66CC1188,-5.9623,218.7
+trocr_training_data/crops/kaggle_00000302_0.jpg,RJ14CP1,RJ14CP1,-3.2913,177.5
+trocr_training_data/crops/kaggle_00000304_0.jpg,DL3SBS9880,DL3SBS9880,-3.5455,180.6
+trocr_training_data/crops/kaggle_00000304_1.jpg,DL3SO850,DL3S880,-11.9835,170.8
+trocr_training_data/crops/kaggle_00000311_0.jpg,KA03MG2784,KA03CMG2784,-16.9129,193.9
+trocr_training_data/crops/kaggle_00000318_0.jpg,DL2CAD2720,DL2CAD2729,-1.6284,174.4
+trocr_training_data/crops/kaggle_00000318_1.jpg,DL8GN208,DL6CN2988,-4.2844,173.1
+trocr_training_data/crops/kaggle_00000318_2.jpg,DL1CAS7,DL1CA81,-12.5000,167.8
+trocr_training_data/crops/kaggle_00000318_3.jpg,ML8CG580,NL8CG5805,-8.0534,239.3
+trocr_training_data/crops/kaggle_00000318_4.jpg,UP1AF32,UP14AF3181,-14.6630,299.8
+trocr_training_data/crops/kaggle_00000318_5.jpg,MP6C395,UP11C2596,-11.0060,235.2
+trocr_training_data/crops/kaggle_00000319_0.jpg,DL2CK8169,DL2CK8169,-6.3266,260.0
+trocr_training_data/crops/kaggle_00000320_0.jpg,DL13TC0127,DL13CTC4127,-21.2579,203.0
+trocr_training_data/crops/kaggle_00000325_0.jpg,TN31BJ2808,TN31BJ2808,-0.9831,197.5
+trocr_training_data/crops/kaggle_00000325_1.jpg,TN8UL6,20BH3181TM,-38.0277,177.3
+trocr_training_data/crops/kaggle_00000327_0.jpg,GJ25D95,GJ10C3925,-11.0129,166.7
+trocr_training_data/crops/kaggle_00000328_0.jpg,DL3SBS9880,DL3SBS9880,-1.6060,188.1
+trocr_training_data/crops/kaggle_00000328_1.jpg,DL3SB8,DL3S880,-9.7658,181.6
+trocr_training_data/crops/kaggle_00000333_0.jpg,KL07CJ8999,KL07CJ8999,-0.4510,199.1
+trocr_training_data/crops/kaggle_00000333_1.jpg,KL9S5,KL07CJ1,-5.5257,191.0
+trocr_training_data/crops/kaggle_00000334_0.jpg,JK16K1616,UK16K1616,-20.5566,169.8
+trocr_training_data/crops/kaggle_00000338_0.jpg,GJ23Y8126,GJ23Y8126,-1.3067,185.1
+trocr_training_data/crops/kaggle_00000340_0.jpg,MH20DV2363,MH20DV2363,-0.1147,180.1
+trocr_training_data/crops/kaggle_00000348_0.jpg,KL29G3363,KL29GR3363,-15.1460,185.1
+trocr_training_data/crops/kaggle_00000348_1.jpg,KL29G3363,KL29G3363,-4.3083,151.6
+trocr_training_data/crops/kaggle_00000369_1.jpg,TN37CF4902,TN37CFN3762,-20.4482,183.7
+trocr_training_data/crops/kaggle_00000369_2.jpg,TN66U7498,TN66U7498,-7.6111,161.9
+trocr_training_data/crops/kaggle_00000371_0.jpg,KL18X9570,KL18X9570,-0.9770,156.7
+trocr_training_data/crops/kaggle_00000371_1.jpg,KL11BO6964,KL11BQ6964,-1.3768,171.7
+trocr_training_data/crops/kaggle_00000376_0.jpg,KL07CP0269,KL07CP0269,-3.4421,197.0
+trocr_training_data/crops/kaggle_00000381_0.jpg,KA02JG1061,KA02JQ2106,-27.1675,179.5
+trocr_training_data/crops/kaggle_00000381_1.jpg,KA02JG1061,KA02NG1061,-13.8089,167.2
+trocr_training_data/crops/kaggle_00000383_0.jpg,KL18S2728,KL18S2728,-3.5516,153.8
+trocr_training_data/crops/kaggle_00000384_0.jpg,KA05KC5877,KA05KC5877,-13.0831,170.4
+trocr_training_data/crops/kaggle_00000384_1.jpg,KA05KC5877,KL45G577,-22.2867,157.4
+trocr_training_data/crops/kaggle_00000390_0.jpg,MH20EE0943,MH20EE043,-1.5470,183.4
+trocr_training_data/crops/kaggle_00000395_0.jpg,UP14DH4701,UP14DH4701,-3.9526,189.5
+trocr_training_data/crops/kaggle_00000408_0.jpg,MH26G606,MH26GG6066,-7.1753,179.1
+trocr_training_data/crops/kaggle_00000408_1.jpg,MH26G606,MH26GG6066,-9.8707,183.3
+trocr_training_data/crops/kaggle_00000426_0.jpg,MH48BE9641,MH48BE9641,-7.6253,196.7
+trocr_training_data/crops/kaggle_00000426_1.jpg,MH48BE9641,MH29G41,-16.4181,171.5
+trocr_training_data/crops/kaggle_00000434_1.jpg,BB44N4446,BR44AM4446,-16.1181,182.2
+trocr_training_data/crops/kaggle_00000436_0.jpg,MP04CU5128,MP04CUS128,-8.3569,204.9
+trocr_training_data/crops/kaggle_00000436_1.jpg,MP04CU5128,MP04CU5128,-5.7362,189.2
+trocr_training_data/crops/kaggle_00000439_0.jpg,DL10SZ3519,DL10S19,-9.5849,167.4
+trocr_training_data/crops/kaggle_License (1)_0.jpg,KA03MN9993,KA03MN9993,-4.8063,184.3
+trocr_training_data/crops/kaggle_License (10)_0.jpg,DL1CP0290,DL1CPO290,-3.4035,185.5
+trocr_training_data/crops/kaggle_License (100)_0.jpg,MH02AY7175,MH02AY7175,-1.0863,172.1
+trocr_training_data/crops/kaggle_License (1000)_0.jpg,DL2CAH5398,DL2CAH5398,-2.1855,177.0
+trocr_training_data/crops/kaggle_License (1001)_0.jpg,WB06A2182,WB06S2182,-10.6611,158.6
+trocr_training_data/crops/kaggle_License (1002)_0.jpg,WB06A2182,WB06S2182,-10.6611,161.0
+trocr_training_data/crops/kaggle_License (1003)_0.jpg,WB06S2182,WB06S2182,-10.1856,161.1
+trocr_training_data/crops/kaggle_License (1004)_0.jpg,WB06S2182,WB06S2182,-10.1856,162.5
+trocr_training_data/crops/kaggle_License (1005)_0.jpg,AP29AJ9099,AP29AJ9099,-0.0274,184.4
+trocr_training_data/crops/kaggle_License (1006)_0.jpg,AP29AJ9099,AP29AJ9099,-0.0274,179.2
+trocr_training_data/crops/kaggle_License (1007)_0.jpg,AP29AJ9099,AP29AJ9099,-0.0324,186.3
+trocr_training_data/crops/kaggle_License (1008)_0.jpg,AP29AJ9099,AP29AJ9099,-0.0324,184.4
+trocr_training_data/crops/kaggle_License (1009)_0.jpg,AP10AS2198,AP10AS2198,-0.0665,181.8
+trocr_training_data/crops/kaggle_License (101)_0.jpg,MH02JP1724,MH02JP1724,-2.5742,176.1
+trocr_training_data/crops/kaggle_License (1010)_0.jpg,AP10AS2198,AP10AS2198,-0.0665,186.6
+trocr_training_data/crops/kaggle_License (1011)_0.jpg,TN22BU0781,TN22NBU0781,-27.0697,195.5
+trocr_training_data/crops/kaggle_License (1012)_0.jpg,TN22BU0781,TN22NBU0781,-27.0697,188.2
+trocr_training_data/crops/kaggle_License (1013)_0.jpg,TN22BU0781,TN22NBU8078,-33.4468,178.1
+trocr_training_data/crops/kaggle_License (1014)_0.jpg,TN22BU0781,TN22NBU8078,-33.4468,173.3
+trocr_training_data/crops/kaggle_License (1015)_0.jpg,GJ1HM2973,GJ1LHM2973,-14.6794,165.9
+trocr_training_data/crops/kaggle_License (1016)_0.jpg,GJ1HM2973,GJ1LHM2973,-14.6794,161.5
+trocr_training_data/crops/kaggle_License (1017)_0.jpg,MH12DM4009,MH32PM2,-30.5841,163.0
+trocr_training_data/crops/kaggle_License (1018)_0.jpg,MH12DM4009,MH32PM2,-30.5841,162.8
+trocr_training_data/crops/kaggle_License (1019)_0.jpg,TN05AL1191,TN05CAL1191,-31.1860,174.5
+trocr_training_data/crops/kaggle_License (102)_0.jpg,MH02JP1724,MH02JP1724,-2.5742,163.9
+trocr_training_data/crops/kaggle_License (1020)_0.jpg,TN05AL1191,TN05CAL1191,-31.1860,179.8
+trocr_training_data/crops/kaggle_License (1021)_0.jpg,MH04DN4957,MH04DN4957,-1.0877,162.9
+trocr_training_data/crops/kaggle_License (1022)_0.jpg,MH04DN4957,MH04DN4957,-1.0877,165.1
+trocr_training_data/crops/kaggle_License (1023)_0.jpg,MH04BD7328,MH04BD7328,-0.8735,172.7
+trocr_training_data/crops/kaggle_License (1024)_0.jpg,MH04BD7328,MH04BD7328,-0.8735,173.6
+trocr_training_data/crops/kaggle_License (1025)_0.jpg,MH04BD7328,MH04DBD7328,-9.5242,174.9
+trocr_training_data/crops/kaggle_License (1026)_0.jpg,MH04BD7328,MH04DBD7328,-9.5242,177.7
+trocr_training_data/crops/kaggle_License (1027)_0.jpg,MH04BD7328,MH04BBD7328,-11.3201,167.7
+trocr_training_data/crops/kaggle_License (1028)_0.jpg,MH04BD7328,MH04BBD7328,-11.3201,190.5
+trocr_training_data/crops/kaggle_License (1029)_0.jpg,WB06F1772,WB06F1772,-3.8356,165.4
+trocr_training_data/crops/kaggle_License (103)_0.jpg,WB02AB4631,WB02AB4631,-4.5933,166.8
+trocr_training_data/crops/kaggle_License (1030)_0.jpg,WB06F1772,WB06F1772,-3.8356,161.0
+trocr_training_data/crops/kaggle_License (1031)_0.jpg,KA03MK9670,KA03MK9670,-0.3316,181.6
+trocr_training_data/crops/kaggle_License (1032)_0.jpg,KA03MK9670,KA03MK9670,-0.3316,197.3
+trocr_training_data/crops/kaggle_License (1033)_0.jpg,KL07BU7236,KL07BU7236,-8.0797,161.0
+trocr_training_data/crops/kaggle_License (1034)_0.jpg,KL07BU7236,KL07BU7236,-8.0797,174.9
+trocr_training_data/crops/kaggle_License (1035)_0.jpg,KL07BU7236,KL07BU7236,-3.8077,181.4
+trocr_training_data/crops/kaggle_License (1036)_0.jpg,KL07BU7236,KL07BU7236,-3.8077,180.3
+trocr_training_data/crops/kaggle_License (1037)_0.jpg,KA02MH6677,KA02MH6677,-0.0751,184.7
+trocr_training_data/crops/kaggle_License (1038)_0.jpg,KA02MH6677,KA02MH6677,-0.0751,190.7
+trocr_training_data/crops/kaggle_License (1039)_0.jpg,TN20BC4534,TN20SBC4534,-17.8303,182.3
+trocr_training_data/crops/kaggle_License (104)_0.jpg,WB02AB4631,WB02AB4631,-4.5933,177.7
+trocr_training_data/crops/kaggle_License (1040)_0.jpg,TN20BC4534,TN20SBC4534,-17.8303,184.3
+trocr_training_data/crops/kaggle_License (1041)_0.jpg,GJ1KJ877,GJ1JKJ7877,-22.7203,172.6
+trocr_training_data/crops/kaggle_License (1042)_0.jpg,GJ1KJ877,GJ1JKJ7877,-22.7203,170.5
+trocr_training_data/crops/kaggle_License (1043)_0.jpg,AP23R1651,AP23R1651,-0.8220,167.9
+trocr_training_data/crops/kaggle_License (1044)_0.jpg,AP23R1651,AP23R1651,-0.8220,160.2
+trocr_training_data/crops/kaggle_License (1045)_0.jpg,MH04CT2218,MH04ACT2218,-29.4774,178.2
+trocr_training_data/crops/kaggle_License (1046)_0.jpg,MH04CT2218,MH04ACT2218,-29.4774,196.4
+trocr_training_data/crops/kaggle_License (1047)_0.jpg,ML01CT2218,ML04ACT2218,-20.4907,186.8
+trocr_training_data/crops/kaggle_License (1048)_0.jpg,ML01CT2218,ML04ACT2218,-20.4907,181.9
+trocr_training_data/crops/kaggle_License (1049)_0.jpg,ML01CT2218,ML04CT2218,-25.4377,180.6
+trocr_training_data/crops/kaggle_License (105)_0.jpg,MH12EG5878,MH32AEG5678,-30.7673,185.0
+trocr_training_data/crops/kaggle_License (1050)_0.jpg,ML01CT2218,ML04CT2218,-25.4377,178.9
+trocr_training_data/crops/kaggle_License (1051)_0.jpg,GJ1HN8098,GJ1HN8098,-11.5776,168.2
+trocr_training_data/crops/kaggle_License (1052)_0.jpg,GJ1HN8098,GJ1HN8098,-11.5776,178.4
+trocr_training_data/crops/kaggle_License (1053)_0.jpg,MH04DB1744,MH04DB1744,-0.7199,180.6
+trocr_training_data/crops/kaggle_License (1054)_0.jpg,MH04DB1744,MH04DB1744,-0.7199,177.4
+trocr_training_data/crops/kaggle_License (1055)_0.jpg,TN05AF6991,TN05AAF6699,-29.8054,182.9
+trocr_training_data/crops/kaggle_License (1056)_0.jpg,TN05AF6991,TN05AAF6699,-29.8054,181.8
+trocr_training_data/crops/kaggle_License (1057)_0.jpg,AP09BW4601,AP09BW4601,-0.2341,185.2
+trocr_training_data/crops/kaggle_License (1058)_0.jpg,AP09BW4601,AP09BW4601,-0.2341,199.4
+trocr_training_data/crops/kaggle_License (1059)_0.jpg,AP28BP5030,AP28BP5030,-1.4726,192.5
+trocr_training_data/crops/kaggle_License (106)_0.jpg,MH12EG5878,MH32AEG5678,-30.7673,211.3
+trocr_training_data/crops/kaggle_License (1060)_0.jpg,AP28BP5030,AP28BP5030,-1.4726,202.7
+trocr_training_data/crops/kaggle_License (1061)_0.jpg,WB24R1011,WB24R1011,-5.1760,178.2
+trocr_training_data/crops/kaggle_License (1062)_0.jpg,WB24R1011,WB24R1011,-5.1760,184.7
+trocr_training_data/crops/kaggle_License (1063)_0.jpg,MH12EX7388,MH12EXT3888,-12.3448,201.5
+trocr_training_data/crops/kaggle_License (1064)_0.jpg,MH12EX7388,MH12EXT3888,-12.3448,213.7
+trocr_training_data/crops/kaggle_License (1065)_0.jpg,MH12EX7388,MH12EXT3888,-8.7677,224.3
+trocr_training_data/crops/kaggle_License (1066)_0.jpg,MH12EX7388,MH12EXT3888,-8.7677,203.4
+trocr_training_data/crops/kaggle_License (1067)_0.jpg,TN20BF6121,TN20NBF6121,-30.8720,215.4
+trocr_training_data/crops/kaggle_License (1068)_0.jpg,TN20BF6121,TN20NBF6121,-30.8720,195.0
+trocr_training_data/crops/kaggle_License (1069)_0.jpg,WB24R1436,WB24R1436,-1.0465,176.7
+trocr_training_data/crops/kaggle_License (107)_0.jpg,MH12EG5878,MH12EG5878,-0.2939,184.5
+trocr_training_data/crops/kaggle_License (1070)_0.jpg,WB24R1436,WB24R1436,-1.0465,185.5
+trocr_training_data/crops/kaggle_License (1071)_0.jpg,MP09CL5296,MP09CCL5296,-21.5075,190.2
+trocr_training_data/crops/kaggle_License (1072)_0.jpg,MP09CL5296,MP09CCL5296,-21.5075,178.9
+trocr_training_data/crops/kaggle_License (1073)_0.jpg,TN07AP7059,TN3TM0765,-26.3257,162.6
+trocr_training_data/crops/kaggle_License (1074)_0.jpg,TN07AP7059,TN3TM0765,-26.3257,162.0
+trocr_training_data/crops/kaggle_License (1075)_0.jpg,TN10AJ1863,TN10TAJ1863,-25.1895,190.3
+trocr_training_data/crops/kaggle_License (1076)_0.jpg,TN10AJ1863,TN10TAJ1863,-25.1895,189.3
+trocr_training_data/crops/kaggle_License (1077)_0.jpg,BR01AR2,BR01AR23,-4.1987,225.0
+trocr_training_data/crops/kaggle_License (1078)_0.jpg,BR01AR2,BR01AR23,-4.1987,196.5
+trocr_training_data/crops/kaggle_License (1079)_0.jpg,TN22CZ4300,TN22NCZ4300,-27.4352,187.8
+trocr_training_data/crops/kaggle_License (108)_0.jpg,MH12EG5878,MH12EG5878,-0.2939,177.0
+trocr_training_data/crops/kaggle_License (1080)_0.jpg,TN22CZ4300,TN22NCZ4300,-27.4352,196.9
+trocr_training_data/crops/kaggle_License (1081)_0.jpg,TN22CZ4300,TN22ZCZ4300,-15.7936,198.1
+trocr_training_data/crops/kaggle_License (1082)_0.jpg,TN22CZ4300,TN22ZCZ4300,-15.7936,281.0
+trocr_training_data/crops/kaggle_License (1083)_0.jpg,TN20BT7899,TN20BT7899,-8.4019,193.8
+trocr_training_data/crops/kaggle_License (1084)_0.jpg,TN20BT7899,TN20BT7899,-8.4019,188.7
+trocr_training_data/crops/kaggle_License (1085)_0.jpg,TN20BT7899,TN20BT7899,-10.3892,196.8
+trocr_training_data/crops/kaggle_License (1086)_0.jpg,TN20BT7899,TN20BT7899,-10.3892,180.6
+trocr_training_data/crops/kaggle_License (1087)_0.jpg,KL48A7761,KL48A7761,-2.4944,172.6
+trocr_training_data/crops/kaggle_License (1088)_0.jpg,KL48A7761,KL48A7761,-2.4944,166.3
+trocr_training_data/crops/kaggle_License (1089)_0.jpg,MH02BM1873,MH02BM1873,-0.2348,177.2
+trocr_training_data/crops/kaggle_License (109)_0.jpg,MH12FK1463,MH12FK1463,-0.3946,191.9
+trocr_training_data/crops/kaggle_License (1090)_0.jpg,MH02BM1873,MH02BM1873,-0.2348,171.9
+trocr_training_data/crops/kaggle_License (1091)_0.jpg,MH02BM1873,MH02ABM1873,-25.8307,186.1
+trocr_training_data/crops/kaggle_License (1092)_0.jpg,MH02BM1873,MH02ABM1873,-25.8307,188.4
+trocr_training_data/crops/kaggle_License (1095)_0.jpg,MH17AA0235,MH17AA0235,-0.2605,188.5
+trocr_training_data/crops/kaggle_License (1096)_0.jpg,MH17AA0235,MH17AA0235,-0.2605,182.0
+trocr_training_data/crops/kaggle_License (1097)_0.jpg,GJ3KC8134,GJ11KC2134,-15.8603,176.9
+trocr_training_data/crops/kaggle_License (1098)_0.jpg,GJ3KC8134,GJ11KC2134,-15.8603,193.2
+trocr_training_data/crops/kaggle_License (1099)_0.jpg,KL07BQ3489,KL07BQ3489,-5.5106,170.4
+trocr_training_data/crops/kaggle_License (11)_0.jpg,KA43M2052,KA43M2052,-0.8945,184.0
+trocr_training_data/crops/kaggle_License (110)_0.jpg,MH12FK1463,MH12FK1463,-0.3946,193.4
+trocr_training_data/crops/kaggle_License (1100)_0.jpg,KL07BQ3489,KL07BQ3489,-5.5106,178.0
+trocr_training_data/crops/kaggle_License (1101)_0.jpg,MH12FK3242,MH12FK3242,-1.5586,186.4
+trocr_training_data/crops/kaggle_License (1102)_0.jpg,MH12FK3242,MH12FK3242,-1.5586,183.0
+trocr_training_data/crops/kaggle_License (1103)_0.jpg,MH02CD525,MH02CD2525,-6.4144,189.4
+trocr_training_data/crops/kaggle_License (1104)_0.jpg,MH02CD525,MH02CD2525,-6.4144,190.0
+trocr_training_data/crops/kaggle_License (1105)_0.jpg,DL8CNB7,DL8CNB7,-2.7019,169.3
+trocr_training_data/crops/kaggle_License (1106)_0.jpg,DL8CNB7,DL8CNB7,-2.7019,181.7
+trocr_training_data/crops/kaggle_License (1107)_0.jpg,WB06A5258,WB06A5258,-0.9878,174.4
+trocr_training_data/crops/kaggle_License (1108)_0.jpg,WB06A5258,WB06A5258,-0.9878,182.6
+trocr_training_data/crops/kaggle_License (1109)_0.jpg,TN20CX2288,TN20CCX2288,-26.9576,198.7
+trocr_training_data/crops/kaggle_License (111)_0.jpg,AP09BR1426,AP09BR1426,-2.0298,189.9
+trocr_training_data/crops/kaggle_License (1110)_0.jpg,TN20CX2288,TN20CCX2288,-26.9576,180.4
+trocr_training_data/crops/kaggle_License (1111)_0.jpg,HR26BT979,HR26BT9791,-1.2134,180.8
+trocr_training_data/crops/kaggle_License (1112)_0.jpg,HR26BT979,HR26BT9791,-1.2134,185.3
+trocr_training_data/crops/kaggle_License (1113)_0.jpg,AS8T9791,BR19T9111,-26.0217,160.9
+trocr_training_data/crops/kaggle_License (1114)_0.jpg,AS8T9791,BR19T9111,-26.0217,177.3
+trocr_training_data/crops/kaggle_License (1115)_0.jpg,DL7CN694,DL7CN694,-1.8544,167.3
+trocr_training_data/crops/kaggle_License (1116)_0.jpg,DL7CN694,DL7CN694,-1.8544,165.2
+trocr_training_data/crops/kaggle_License (1117)_0.jpg,DL7CN6944,DL7CN6944,-3.6325,167.1
+trocr_training_data/crops/kaggle_License (1118)_0.jpg,DL7CN6944,DL7CN6944,-3.6325,165.4
+trocr_training_data/crops/kaggle_License (1119)_0.jpg,KA51MC6209,KA51MC6209,-0.2467,180.5
+trocr_training_data/crops/kaggle_License (112)_0.jpg,AP09BR1426,AP09BR1426,-2.0298,192.7
+trocr_training_data/crops/kaggle_License (1120)_0.jpg,KA51MC6209,KA51MC6209,-0.2467,189.9
+trocr_training_data/crops/kaggle_License (1121)_0.jpg,KA51MC6209,KA51MC6209,-0.2758,185.8
+trocr_training_data/crops/kaggle_License (1122)_0.jpg,KA51MC6209,KA51MC6209,-0.2758,189.7
+trocr_training_data/crops/kaggle_License (1123)_0.jpg,AP10BB3651,AP10BB3651,-0.0644,209.8
+trocr_training_data/crops/kaggle_License (1124)_0.jpg,AP10BB3651,AP10BB3651,-0.0644,200.4
+trocr_training_data/crops/kaggle_License (1125)_0.jpg,AP10BB3651,AP10BB3651,-0.7524,194.4
+trocr_training_data/crops/kaggle_License (1126)_0.jpg,AP10BB3651,AP10BB3651,-0.7524,176.4
+trocr_training_data/crops/kaggle_License (1127)_0.jpg,AF1619,AP16I619,-23.8260,160.0
+trocr_training_data/crops/kaggle_License (1128)_0.jpg,AF1619,AP16I619,-23.8260,155.5
+trocr_training_data/crops/kaggle_License (1129)_0.jpg,AP28BV9276,AP28BV9276,-0.0434,175.2
+trocr_training_data/crops/kaggle_License (113)_0.jpg,AP9BN4684,AP9BN4684,-0.0702,156.8
+trocr_training_data/crops/kaggle_License (1130)_0.jpg,AP28BV9276,AP28BV9276,-0.0434,171.6
+trocr_training_data/crops/kaggle_License (1131)_0.jpg,MH03BE6763,MH03BE6763,-0.3117,176.9
+trocr_training_data/crops/kaggle_License (1132)_0.jpg,MH03BE6763,MH03BE6763,-0.3117,171.9
+trocr_training_data/crops/kaggle_License (1137)_0.jpg,MH12EX8481,MH12EX8481,-3.7540,165.0
+trocr_training_data/crops/kaggle_License (1138)_0.jpg,MH12EX8481,MH12EX8481,-3.7540,170.0
+trocr_training_data/crops/kaggle_License (1139)_0.jpg,DL3CBS0440,DL3CBS0440,-1.3609,165.1
+trocr_training_data/crops/kaggle_License (114)_0.jpg,AP9BN4684,AP9BN4684,-0.0702,154.6
+trocr_training_data/crops/kaggle_License (1140)_0.jpg,DL3CBS0440,DL3CBS0440,-1.3609,177.8
+trocr_training_data/crops/kaggle_License (1143)_0.jpg,AP13M7759,AP13M7759,-0.9308,155.7
+trocr_training_data/crops/kaggle_License (1144)_0.jpg,AP13M7759,AP13M7759,-0.9308,159.2
+trocr_training_data/crops/kaggle_License (1145)_0.jpg,AP1AE3196,AP11AE3196,-0.6767,169.3
+trocr_training_data/crops/kaggle_License (1146)_0.jpg,AP1AE3196,AP11AE3196,-0.6767,171.6
+trocr_training_data/crops/kaggle_License (1147)_0.jpg,TN33AJ7490,TN33AJ7490,-0.0628,170.9
+trocr_training_data/crops/kaggle_License (1148)_0.jpg,TN33AJ7490,TN33AJ7490,-0.0628,166.2
+trocr_training_data/crops/kaggle_License (1149)_0.jpg,DL9CAC4888,DL9CAC4888,-9.2307,160.1
+trocr_training_data/crops/kaggle_License (115)_0.jpg,DL2CAJ0238,DL2CAJ0238,-2.3151,181.8
+trocr_training_data/crops/kaggle_License (1150)_0.jpg,DL9CAC4888,DL9CAC4888,-9.2307,168.3
+trocr_training_data/crops/kaggle_License (1151)_0.jpg,MH14DX0087,MH14DX0087,-1.3920,165.5
+trocr_training_data/crops/kaggle_License (1152)_0.jpg,MH14DX0087,MH14DX0087,-1.3920,158.0
+trocr_training_data/crops/kaggle_License (1153)_0.jpg,TN22CF4740,TN22CF4740,-4.6870,185.4
+trocr_training_data/crops/kaggle_License (1154)_0.jpg,TN22CF4740,TN22CF4740,-4.6870,171.8
+trocr_training_data/crops/kaggle_License (1155)_0.jpg,AJ0651,RJ06S1111,-31.6386,146.9
+trocr_training_data/crops/kaggle_License (1156)_0.jpg,AJ0651,RJ06S1111,-31.6386,151.7
+trocr_training_data/crops/kaggle_License (1157)_0.jpg,MH14CS9816,MH14CS9816,-0.7689,168.0
+trocr_training_data/crops/kaggle_License (1158)_0.jpg,MH14CS9816,MH14CS9816,-0.7689,160.6
+trocr_training_data/crops/kaggle_License (1159)_0.jpg,MH04EQ2091,MH02OZO2091,-9.6759,177.3
+trocr_training_data/crops/kaggle_License (116)_0.jpg,DL2CAJ0238,DL2CAJ0238,-2.3151,171.2
+trocr_training_data/crops/kaggle_License (1160)_0.jpg,MH04EQ2091,MH02OZO2091,-9.6759,176.8
+trocr_training_data/crops/kaggle_License (1161)_0.jpg,GJ1KG2754,GJ2LKG2754,-21.9799,180.3
+trocr_training_data/crops/kaggle_License (1162)_0.jpg,GJ1KG2754,GJ2LKG2754,-21.9799,173.5
+trocr_training_data/crops/kaggle_License (1163)_0.jpg,MH04EF3337,MH04EF3337,-0.6086,172.0
+trocr_training_data/crops/kaggle_License (1164)_0.jpg,MH04EF3337,MH04EF3337,-0.6086,168.1
+trocr_training_data/crops/kaggle_License (1165)_0.jpg,MH12FV5288,MH12FV5288,-0.2000,165.9
+trocr_training_data/crops/kaggle_License (1166)_0.jpg,MH12FV5288,MH12FV5288,-0.2000,170.0
+trocr_training_data/crops/kaggle_License (1167)_0.jpg,AP10BB8933,AP10BB8933,-0.1525,169.6
+trocr_training_data/crops/kaggle_License (1168)_0.jpg,AP10BB8933,AP10BB8933,-0.1525,178.4
+trocr_training_data/crops/kaggle_License (1169)_0.jpg,AP25A6300,AP25AA6300,-0.0928,198.5
+trocr_training_data/crops/kaggle_License (117)_0.jpg,MH12GV4495,MH12GV4495,-0.1049,189.0
+trocr_training_data/crops/kaggle_License (1170)_0.jpg,AP25A6300,AP25AA6300,-0.0928,249.4
+trocr_training_data/crops/kaggle_License (1171)_0.jpg,TN02AS2247,TN02AS2247,-7.9474,184.2
+trocr_training_data/crops/kaggle_License (1172)_0.jpg,TN02AS2247,TN02AS2247,-7.9474,164.9
+trocr_training_data/crops/kaggle_License (1173)_0.jpg,MH04EX1364,MH04CEX1364,-29.5882,173.0
+trocr_training_data/crops/kaggle_License (1174)_0.jpg,MH04EX1364,MH04CEX1364,-29.5882,176.7
+trocr_training_data/crops/kaggle_License (1175)_0.jpg,PB10CV7547,PB10CV7547,-0.0612,179.7
+trocr_training_data/crops/kaggle_License (1176)_0.jpg,PB10CV7547,PB10CV7547,-0.0612,168.3
+trocr_training_data/crops/kaggle_License (1177)_0.jpg,DL2CAL7538,DL2CAL7538,-0.7310,168.8
+trocr_training_data/crops/kaggle_License (1178)_0.jpg,DL2CAL7538,DL2CAL7538,-0.7310,153.9
+trocr_training_data/crops/kaggle_License (1179)_0.jpg,MH42H4306,MH42A2,-21.6870,144.1
+trocr_training_data/crops/kaggle_License (118)_0.jpg,MH12GV4495,MH12GV4495,-0.1049,248.9
+trocr_training_data/crops/kaggle_License (1180)_0.jpg,MH42H4306,MH42A2,-21.6870,174.4
+trocr_training_data/crops/kaggle_License (1181)_0.jpg,TN02AR8471,TN02AAR1847,-32.6334,180.8
+trocr_training_data/crops/kaggle_License (1182)_0.jpg,TN02AR8471,TN02AAR1847,-32.6334,182.7
+trocr_training_data/crops/kaggle_License (1183)_0.jpg,DL3CAZ3091,DL3CAZ3091,-0.9755,172.2
+trocr_training_data/crops/kaggle_License (1184)_0.jpg,DL3CAZ3091,DL3CAZ3091,-0.9755,163.8
+trocr_training_data/crops/kaggle_License (1185)_0.jpg,MH12DS8161,MH12LDS1816,-31.5139,178.9
+trocr_training_data/crops/kaggle_License (1186)_0.jpg,MH12DS8161,MH12LDS1816,-31.5139,184.3
+trocr_training_data/crops/kaggle_License (1187)_0.jpg,MH12DS8161,MH12LDS8167,-30.8737,174.4
+trocr_training_data/crops/kaggle_License (1188)_0.jpg,MH12DS8161,MH12LDS8167,-30.8737,178.3
+trocr_training_data/crops/kaggle_License (1189)_0.jpg,TN10U5733,TN10UIC5733,-32.2149,175.9
+trocr_training_data/crops/kaggle_License (119)_0.jpg,MH12GV4495,MH12GV4495,-7.2668,178.1
+trocr_training_data/crops/kaggle_License (1190)_0.jpg,TN10U5733,TN10UIC5733,-32.2149,176.8
+trocr_training_data/crops/kaggle_License (1191)_0.jpg,AP29BJ6333,AP29BJ6333,-0.0908,183.6
+trocr_training_data/crops/kaggle_License (1192)_0.jpg,AP29BJ6333,AP29BJ6333,-0.0908,174.4
+trocr_training_data/crops/kaggle_License (1195)_0.jpg,DL13C1166,DL13C1166,-1.1527,159.7
+trocr_training_data/crops/kaggle_License (1196)_0.jpg,DL13C1166,DL13C1166,-1.1527,163.8
+trocr_training_data/crops/kaggle_License (1197)_0.jpg,WB06A4572,WB06A4572,-1.5738,148.2
+trocr_training_data/crops/kaggle_License (1198)_0.jpg,WB06A4572,WB06A4572,-1.5738,157.8
+trocr_training_data/crops/kaggle_License (1199)_0.jpg,AP29AV2349,AP29AV2349,-0.0308,180.3
+trocr_training_data/crops/kaggle_License (12)_0.jpg,KA43M2052,KA43M2052,-0.8945,163.2
+trocr_training_data/crops/kaggle_License (120)_0.jpg,MH12GV4495,MH12GV4495,-7.2668,175.0
+trocr_training_data/crops/kaggle_License (1200)_0.jpg,AP29AV2349,AP29AV2349,-0.0308,160.3
+trocr_training_data/crops/kaggle_License (1201)_0.jpg,MH04EX7330,MH04EX7330,-4.3701,171.3
+trocr_training_data/crops/kaggle_License (1202)_0.jpg,MH04EX7330,MH04EX7330,-4.3701,174.6
+trocr_training_data/crops/kaggle_License (1203)_0.jpg,WB06E5850,WB06E5850,-4.5968,165.1
+trocr_training_data/crops/kaggle_License (1204)_0.jpg,WB06E5850,WB06E5850,-4.5968,158.3
+trocr_training_data/crops/kaggle_License (1205)_0.jpg,WB06B8579,WB06B8579,-3.4217,160.8
+trocr_training_data/crops/kaggle_License (1206)_0.jpg,WB06B8579,WB06B8579,-3.4217,165.9
+trocr_training_data/crops/kaggle_License (1207)_0.jpg,MH02BP2897,MH02BP2897,-0.2889,167.0
+trocr_training_data/crops/kaggle_License (1208)_0.jpg,MH02BP2897,MH02BP2897,-0.2889,176.2
+trocr_training_data/crops/kaggle_License (1209)_0.jpg,MH02BP6390,MH02BP6390,-0.1726,180.0
+trocr_training_data/crops/kaggle_License (121)_0.jpg,AP29AR5889,AP29AR5889,-0.0794,193.2
+trocr_training_data/crops/kaggle_License (1210)_0.jpg,MH02BP6390,MH02BP6390,-0.1726,181.9
+trocr_training_data/crops/kaggle_License (1211)_0.jpg,AP09CL6815,AP09CL6815,-0.1044,187.0
+trocr_training_data/crops/kaggle_License (1212)_0.jpg,AP09CL6815,AP09CL6815,-0.1044,186.9
+trocr_training_data/crops/kaggle_License (1213)_0.jpg,DL9CS7560,DL9CS7560,-4.9666,175.4
+trocr_training_data/crops/kaggle_License (1214)_0.jpg,DL9CS7560,DL9CS7560,-4.9666,169.5
+trocr_training_data/crops/kaggle_License (1215)_0.jpg,MH14CK0607,MH14CK0607,-4.8198,195.5
+trocr_training_data/crops/kaggle_License (1216)_0.jpg,MH14CK0607,MH14CK0607,-4.8198,192.0
+trocr_training_data/crops/kaggle_License (1217)_0.jpg,TN01AH3778,TN01AH3778,-2.7016,184.9
+trocr_training_data/crops/kaggle_License (1218)_0.jpg,TN01AH3778,TN01AH3778,-2.7016,180.3
+trocr_training_data/crops/kaggle_License (1219)_0.jpg,DL8CU8047,DL8CU8047,-0.9255,172.2
+trocr_training_data/crops/kaggle_License (122)_0.jpg,AP29AR5889,AP29AR5889,-0.0794,199.3
+trocr_training_data/crops/kaggle_License (1220)_0.jpg,DL8CU8047,DL8CU8047,-0.9255,182.7
+trocr_training_data/crops/kaggle_License (1221)_0.jpg,GJ1KE2245,GJ1KE2245,-3.5300,166.4
+trocr_training_data/crops/kaggle_License (1222)_0.jpg,GJ1KE2245,GJ1KE2245,-3.5300,167.2
+trocr_training_data/crops/kaggle_License (1223)_0.jpg,MH12DS7042,MH32LDS7042,-23.0304,199.1
+trocr_training_data/crops/kaggle_License (1224)_0.jpg,MH12DS7042,MH32LDS7042,-23.0304,199.4
+trocr_training_data/crops/kaggle_License (1225)_0.jpg,MH14DT9633,MH14DT9633,-0.2484,194.8
+trocr_training_data/crops/kaggle_License (1226)_0.jpg,MH14DT9633,MH14DT9633,-0.2484,198.9
+trocr_training_data/crops/kaggle_License (1227)_0.jpg,MH14DT9633,MH14DT9633,-0.1379,196.7
+trocr_training_data/crops/kaggle_License (1228)_0.jpg,MH14DT9633,MH14DT9633,-0.1379,196.9
+trocr_training_data/crops/kaggle_License (1229)_0.jpg,WB06A1789,WB06A1789,-1.1702,160.8
+trocr_training_data/crops/kaggle_License (123)_0.jpg,PB59A1367,PB59A1367,-0.8275,174.7
+trocr_training_data/crops/kaggle_License (1230)_0.jpg,WB06A1789,WB06A1789,-1.1702,167.8
+trocr_training_data/crops/kaggle_License (1231)_0.jpg,PB07AM8509,PB07AM8509,-0.1148,182.7
+trocr_training_data/crops/kaggle_License (1232)_0.jpg,PB07AM8509,PB07AM8509,-0.1148,181.7
+trocr_training_data/crops/kaggle_License (1233)_0.jpg,MH12FU5320,MH12FU5326,-0.6906,189.7
+trocr_training_data/crops/kaggle_License (1234)_0.jpg,MH12FU5320,MH12FU5326,-0.6906,201.8
+trocr_training_data/crops/kaggle_License (1235)_0.jpg,MH12FU5326,MH12FU5326,-3.0659,192.3
+trocr_training_data/crops/kaggle_License (1236)_0.jpg,MH12FU5326,MH12FU5326,-3.0659,190.9
+trocr_training_data/crops/kaggle_License (1237)_0.jpg,MH12FU5326,MH12FU5326,-5.8553,184.4
+trocr_training_data/crops/kaggle_License (1238)_0.jpg,MH12FU5326,MH12FU5326,-5.8553,192.5
+trocr_training_data/crops/kaggle_License (1239)_0.jpg,AP29BU3699,AP29BU3699,-0.1191,202.5
+trocr_training_data/crops/kaggle_License (124)_0.jpg,PB59A1367,PB59A1367,-0.8275,186.2
+trocr_training_data/crops/kaggle_License (1240)_0.jpg,AP29BU3699,AP29BU3699,-0.1191,200.9
+trocr_training_data/crops/kaggle_License (1241)_0.jpg,MH16AB1240,MH16AB1240,-10.1947,194.9
+trocr_training_data/crops/kaggle_License (1242)_0.jpg,MH16AB1240,MH16AB1240,-10.1947,204.1
+trocr_training_data/crops/kaggle_License (1243)_0.jpg,MH16RB1240,MH16AB1240,-4.9390,193.5
+trocr_training_data/crops/kaggle_License (1244)_0.jpg,MH16RB1240,MH16AB1240,-4.9390,196.2
+trocr_training_data/crops/kaggle_License (1245)_0.jpg,UP14AY2019,UP14AY2019,-0.1580,199.4
+trocr_training_data/crops/kaggle_License (1246)_0.jpg,UP14AY2019,UP14AY2019,-0.1580,191.8
+trocr_training_data/crops/kaggle_License (1247)_0.jpg,TN01AQ8920,TN01OAQ8920,-27.7887,204.8
+trocr_training_data/crops/kaggle_License (1248)_0.jpg,TN01AQ8920,TN01OAQ8920,-27.7887,206.3
+trocr_training_data/crops/kaggle_License (1249)_0.jpg,MH12DY806,MH12ADY8806,-19.5701,203.6
+trocr_training_data/crops/kaggle_License (125)_0.jpg,MH02SM3295,MH02BM3295,-3.3693,190.3
+trocr_training_data/crops/kaggle_License (1250)_0.jpg,MH12DY806,MH12ADY8806,-19.5701,230.9
+trocr_training_data/crops/kaggle_License (1251)_0.jpg,MH04EF7201,MH04EEF1201,-23.5555,192.6
+trocr_training_data/crops/kaggle_License (1252)_0.jpg,MH04EF7201,MH04EEF1201,-23.5555,187.7
+trocr_training_data/crops/kaggle_License (1253)_0.jpg,MH43X3230,MH43X3230,-3.1966,187.8
+trocr_training_data/crops/kaggle_License (1254)_0.jpg,MH43X3230,MH43X3230,-3.1966,184.6
+trocr_training_data/crops/kaggle_License (1255)_0.jpg,MH01AH4829,MH01AH4829,-0.8071,186.6
+trocr_training_data/crops/kaggle_License (1256)_0.jpg,MH01AH4829,MH01AH4829,-0.8071,187.2
+trocr_training_data/crops/kaggle_License (1257)_0.jpg,KA51MA425,KA51MA425,-4.0993,192.8
+trocr_training_data/crops/kaggle_License (1258)_0.jpg,KA51MA425,KA51MA425,-4.0993,192.7
+trocr_training_data/crops/kaggle_License (1259)_0.jpg,MH43AB1092,MH43AB1092,-0.0944,198.5
+trocr_training_data/crops/kaggle_License (126)_0.jpg,MH02SM3295,MH02BM3295,-3.3693,181.6
+trocr_training_data/crops/kaggle_License (1260)_0.jpg,MH43AB1092,MH43AB1092,-0.0944,190.0
+trocr_training_data/crops/kaggle_License (1261)_0.jpg,MH12EM7242,MH12EM7242,-0.7143,195.2
+trocr_training_data/crops/kaggle_License (1262)_0.jpg,MH12EM7242,MH12EM7242,-0.7143,195.3
+trocr_training_data/crops/kaggle_License (1263)_0.jpg,DL9CN5272,DL9CN5272,-0.4604,178.4
+trocr_training_data/crops/kaggle_License (1264)_0.jpg,DL9CN5272,DL9CN5272,-0.4604,181.8
+trocr_training_data/crops/kaggle_License (1265)_0.jpg,WB02X5983,WB02X5983,-3.0795,168.5
+trocr_training_data/crops/kaggle_License (1266)_0.jpg,WB02X5983,WB02X5983,-3.0795,166.1
+trocr_training_data/crops/kaggle_License (1267)_0.jpg,DL4CAM4820,DL4CAM4820,-0.7626,176.6
+trocr_training_data/crops/kaggle_License (1268)_0.jpg,DL4CAM4820,DL4CAM4820,-0.7626,177.4
+trocr_training_data/crops/kaggle_License (1269)_0.jpg,GJ1IHS5499,GJ1HSS4999,-13.4093,179.5
+trocr_training_data/crops/kaggle_License (127)_0.jpg,MH12EM6015,MH12LEM6015,-16.1249,192.3
+trocr_training_data/crops/kaggle_License (1270)_0.jpg,GJ1IHS5499,GJ1HSS4999,-13.4093,183.7
+trocr_training_data/crops/kaggle_License (1271)_0.jpg,MH01AC8927,MH01AC8927,-0.0945,181.9
+trocr_training_data/crops/kaggle_License (1272)_0.jpg,MH01AC8927,MH01AC8927,-0.0945,182.6
+trocr_training_data/crops/kaggle_License (1273)_0.jpg,DL8CAW3361,DL8CAM3361,-6.8122,183.4
+trocr_training_data/crops/kaggle_License (1274)_0.jpg,DL8CAW3361,DL8CAM3361,-6.8122,183.3
+trocr_training_data/crops/kaggle_License (1275)_0.jpg,MH12FF869,MH12FFF1869,-14.8404,190.1
+trocr_training_data/crops/kaggle_License (1276)_0.jpg,MH12FF869,MH12FFF1869,-14.8404,197.0
+trocr_training_data/crops/kaggle_License (1277)_0.jpg,MH12FF869,MH12FF1869,-13.1308,177.6
+trocr_training_data/crops/kaggle_License (1278)_0.jpg,MH12FF869,MH12FF1869,-13.1308,181.2
+trocr_training_data/crops/kaggle_License (1279)_0.jpg,MH12FF869,MH12FFF869,-13.2536,196.4
+trocr_training_data/crops/kaggle_License (128)_0.jpg,MH12EM6015,MH12LEM6015,-16.1249,193.5
+trocr_training_data/crops/kaggle_License (1280)_0.jpg,MH12FF869,MH12FFF869,-13.2536,264.9
+trocr_training_data/crops/kaggle_License (1281)_0.jpg,MH04ON7910,MH04ON7910,-5.1952,189.4
+trocr_training_data/crops/kaggle_License (1282)_0.jpg,MH04ON7910,MH04ON7910,-5.1952,182.0
+trocr_training_data/crops/kaggle_License (1283)_0.jpg,MH02CH1822,MH02CH1822,-0.2226,185.6
+trocr_training_data/crops/kaggle_License (1284)_0.jpg,MH02CH1822,MH02CH1822,-0.2226,178.8
+trocr_training_data/crops/kaggle_License (1285)_0.jpg,AP9BV4244,AP9BV4244,-0.0644,170.0
+trocr_training_data/crops/kaggle_License (1286)_0.jpg,AP9BV4244,AP9BV4244,-0.0644,171.2
+trocr_training_data/crops/kaggle_License (1287)_0.jpg,WB02Z0439,WB02Z0439,-8.3508,176.1
+trocr_training_data/crops/kaggle_License (1288)_0.jpg,WB02Z0439,WB02Z0439,-8.3508,178.1
+trocr_training_data/crops/kaggle_License (1289)_0.jpg,LA1CJ7138,NL1CJ7138,-13.4790,173.6
+trocr_training_data/crops/kaggle_License (129)_0.jpg,MH02BP5424,MH02BP5424,-1.0021,192.0
+trocr_training_data/crops/kaggle_License (1290)_0.jpg,LA1CJ7138,NL1CJ7138,-13.4790,163.6
+trocr_training_data/crops/kaggle_License (1291)_0.jpg,MH02AG0002,MH02AG0002,-2.5517,188.9
+trocr_training_data/crops/kaggle_License (1292)_0.jpg,MH02AG0002,MH02AG0002,-2.5517,179.3
+trocr_training_data/crops/kaggle_License (1293)_0.jpg,MH2AGC002,MH02AG0002,-4.0091,186.2
+trocr_training_data/crops/kaggle_License (1294)_0.jpg,MH2AGC002,MH02AG0002,-4.0091,184.4
+trocr_training_data/crops/kaggle_License (1295)_0.jpg,AP10AP6069,AP10AP6069,-1.5813,175.4
+trocr_training_data/crops/kaggle_License (1296)_0.jpg,AP10AP6069,AP10AP6069,-1.5813,170.0
+trocr_training_data/crops/kaggle_License (1297)_0.jpg,DL2CAL4370,DL2CAL4370,-1.1303,175.4
+trocr_training_data/crops/kaggle_License (1298)_0.jpg,DL2CAL4370,DL2CAL4370,-1.1303,175.1
+trocr_training_data/crops/kaggle_License (1299)_0.jpg,DL1CL8530,DL1CL8530,-7.7831,167.7
+trocr_training_data/crops/kaggle_License (13)_0.jpg,MH02BZ3234,MH02BZ3234,-1.5436,169.1
+trocr_training_data/crops/kaggle_License (130)_0.jpg,MH02BP5424,MH02BP5424,-1.0021,196.7
+trocr_training_data/crops/kaggle_License (1300)_0.jpg,DL1CL8530,DL1CL8530,-7.7831,167.3
+trocr_training_data/crops/kaggle_License (1301)_0.jpg,WB06C1372,WB06C1372,-4.5128,176.7
+trocr_training_data/crops/kaggle_License (1302)_0.jpg,WB06C1372,WB06C1372,-4.5128,167.5
+trocr_training_data/crops/kaggle_License (1303)_0.jpg,TN07AR2336,TN07ARZ3336,-15.1678,182.7
+trocr_training_data/crops/kaggle_License (1304)_0.jpg,TN07AR2336,TN07ARZ3336,-15.1678,180.4
+trocr_training_data/crops/kaggle_License (1305)_0.jpg,TN07AR2338,TN07AR2336,-8.3262,174.5
+trocr_training_data/crops/kaggle_License (1306)_0.jpg,TN07AR2338,TN07AR2336,-8.3262,180.8
+trocr_training_data/crops/kaggle_License (1307)_0.jpg,TN07AR2336,TN07AR2336,-7.3114,178.1
+trocr_training_data/crops/kaggle_License (1308)_0.jpg,TN07AR2336,TN07AR2336,-7.3114,176.3
+trocr_training_data/crops/kaggle_License (1309)_0.jpg,AP13P8058,AP13P8058,-1.0409,171.1
+trocr_training_data/crops/kaggle_License (131)_0.jpg,WB20H5315,WB20H5315,-1.2076,176.5
+trocr_training_data/crops/kaggle_License (1310)_0.jpg,AP13P8058,AP13P8058,-1.0409,172.5
+trocr_training_data/crops/kaggle_License (1311)_0.jpg,WB06C3031,WB06C3031,-2.4008,170.2
+trocr_training_data/crops/kaggle_License (1312)_0.jpg,WB06C3031,WB06C3031,-2.4008,179.4
+trocr_training_data/crops/kaggle_License (1313)_0.jpg,TN12C9637,TN12Y637,-13.0501,158.0
+trocr_training_data/crops/kaggle_License (1314)_0.jpg,TN12C9637,TN12Y637,-13.0501,159.0
+trocr_training_data/crops/kaggle_License (1315)_0.jpg,MH04EF5078,MH04EF5078,-9.6641,181.9
+trocr_training_data/crops/kaggle_License (1316)_0.jpg,MH04EF5078,MH04EF5078,-9.6641,181.4
+trocr_training_data/crops/kaggle_License (1317)_0.jpg,DL3CBS3000,DL3CBS3000,-2.4459,173.5
+trocr_training_data/crops/kaggle_License (1318)_0.jpg,DL3CBS3000,DL3CBS3000,-2.4459,168.9
+trocr_training_data/crops/kaggle_License (1319)_0.jpg,DL3CBS3000,DL3CBS3000,-3.0308,173.2
+trocr_training_data/crops/kaggle_License (132)_0.jpg,WB20H5315,WB20H5315,-1.2076,172.3
+trocr_training_data/crops/kaggle_License (1320)_0.jpg,DL3CBS3000,DL3CBS3000,-3.0308,174.2
+trocr_training_data/crops/kaggle_License (1321)_0.jpg,DL2CAN7860,DL2CAN7860,-1.0314,175.5
+trocr_training_data/crops/kaggle_License (1322)_0.jpg,DL2CAN7860,DL2CAN7860,-1.0314,168.4
+trocr_training_data/crops/kaggle_License (1323)_0.jpg,DL9CS6580,DL9CS6580,-0.4355,155.1
+trocr_training_data/crops/kaggle_License (1324)_0.jpg,DL9CS6580,DL9CS6580,-0.4355,164.7
+trocr_training_data/crops/kaggle_License (1325)_0.jpg,MH02BJ2665,MH02BU2665,-2.6798,184.2
+trocr_training_data/crops/kaggle_License (1326)_0.jpg,MH02BJ2665,MH02BU2665,-2.6798,179.7
+trocr_training_data/crops/kaggle_License (1327)_0.jpg,MH05AX3628,MH05AX3628,-0.1799,184.6
+trocr_training_data/crops/kaggle_License (1328)_0.jpg,MH05AX3628,MH05AX3628,-0.1799,183.5
+trocr_training_data/crops/kaggle_License (1329)_0.jpg,MH04EX2169,MH04EX2169,-5.5140,185.7
+trocr_training_data/crops/kaggle_License (133)_0.jpg,MH14BK9931,MH14BK9931,-5.9747,186.7
+trocr_training_data/crops/kaggle_License (1330)_0.jpg,MH04EX2169,MH04EX2169,-5.5140,187.4
+trocr_training_data/crops/kaggle_License (1331)_0.jpg,UP14BA8832,UP14BA8832,-0.6880,180.8
+trocr_training_data/crops/kaggle_License (1332)_0.jpg,UP14BA8832,UP14BA8832,-0.6880,171.5
+trocr_training_data/crops/kaggle_License (1333)_0.jpg,MP04FF804,MP04FF804,-3.7085,178.3
+trocr_training_data/crops/kaggle_License (1334)_0.jpg,MP04FF804,MP04FF804,-3.7085,172.4
+trocr_training_data/crops/kaggle_License (1335)_0.jpg,MH04FF804,MH04FF804,-2.2272,185.9
+trocr_training_data/crops/kaggle_License (1336)_0.jpg,MH04FF804,MH04FF804,-2.2272,173.6
+trocr_training_data/crops/kaggle_License (1337)_0.jpg,UP16AB3203,UP16AB3203,-7.4663,164.0
+trocr_training_data/crops/kaggle_License (1338)_0.jpg,UP16AB3203,UP16AB3203,-7.4663,176.2
+trocr_training_data/crops/kaggle_License (1339)_0.jpg,WB06B6251,WB06B6251,-4.6362,179.6
+trocr_training_data/crops/kaggle_License (134)_0.jpg,MH14BK9931,MH14BK9931,-5.9747,204.5
+trocr_training_data/crops/kaggle_License (1340)_0.jpg,WB06B6251,WB06B6251,-4.6362,171.8
+trocr_training_data/crops/kaggle_License (1341)_0.jpg,MH04FF9450,ML04LFF9450,-23.2968,205.3
+trocr_training_data/crops/kaggle_License (1342)_0.jpg,MH04FF9450,ML04LFF9450,-23.2968,198.4
+trocr_training_data/crops/kaggle_License (1343)_0.jpg,AP28CF0372,AP28CF0372,-0.1342,196.9
+trocr_training_data/crops/kaggle_License (1344)_0.jpg,AP28CF0372,AP28CF0372,-0.1342,204.2
+trocr_training_data/crops/kaggle_License (1345)_0.jpg,TN04AE7441,TN04AAE1444,-32.3486,197.3
+trocr_training_data/crops/kaggle_License (1346)_0.jpg,TN04AE7441,TN04AAE1444,-32.3486,197.2
+trocr_training_data/crops/kaggle_License (1347)_0.jpg,WB06A5318,WB06A5318,-1.3507,186.7
+trocr_training_data/crops/kaggle_License (1348)_0.jpg,WB06A5318,WB06A5318,-1.3507,177.5
+trocr_training_data/crops/kaggle_License (1349)_0.jpg,DL3CCB2331,DL3CCB2331,-0.7033,175.5
+trocr_training_data/crops/kaggle_License (135)_0.jpg,MP41BC0360,MP41CBC0360,-24.6091,196.0
+trocr_training_data/crops/kaggle_License (1350)_0.jpg,DL3CCB2331,DL3CCB2331,-0.7033,180.8
+trocr_training_data/crops/kaggle_License (1351)_0.jpg,AP29AS8055,AP29AS8055,-0.3988,189.2
+trocr_training_data/crops/kaggle_License (1352)_0.jpg,AP29AS8055,AP29AS8055,-0.3988,197.7
+trocr_training_data/crops/kaggle_License (1353)_0.jpg,MH14BX0026,MH14BX0025,-3.1888,189.6
+trocr_training_data/crops/kaggle_License (1354)_0.jpg,MH14BX0026,MH14BX0025,-3.1888,184.5
+trocr_training_data/crops/kaggle_License (1355)_0.jpg,MH07Q3643,MH37LQ3643,-18.4001,185.3
+trocr_training_data/crops/kaggle_License (1356)_0.jpg,MH07Q3643,MH37LQ3643,-18.4001,182.3
+trocr_training_data/crops/kaggle_License (1357)_0.jpg,TN02AJ1177,TN02AJ1177,-0.9939,187.3
+trocr_training_data/crops/kaggle_License (1358)_0.jpg,TN02AJ1177,TN02AJ1177,-0.9939,193.1
+trocr_training_data/crops/kaggle_License (1359)_0.jpg,DL3CAY5270,DL3CAY5270,-0.6433,181.7
+trocr_training_data/crops/kaggle_License (136)_0.jpg,MP41BC0360,MP41CBC0360,-24.6091,191.4
+trocr_training_data/crops/kaggle_License (1360)_0.jpg,DL3CAY5270,DL3CAY5270,-0.6433,180.8
+trocr_training_data/crops/kaggle_License (1361)_0.jpg,DL3CAY5270,DL3CAY5270,-0.6602,175.5
+trocr_training_data/crops/kaggle_License (1362)_0.jpg,DL3CAY5270,DL3CAY5270,-0.6602,175.9
+trocr_training_data/crops/kaggle_License (1363)_0.jpg,DL5CH6685,DL5CH6685,-3.0007,181.2
+trocr_training_data/crops/kaggle_License (1364)_0.jpg,DL5CH6685,DL5CH6685,-3.0007,167.2
+trocr_training_data/crops/kaggle_License (1365)_0.jpg,TN09AZ7705,TN09PAZ7705,-26.8573,190.8
+trocr_training_data/crops/kaggle_License (1366)_0.jpg,TN09AZ7705,TN09PAZ7705,-26.8573,186.0
+trocr_training_data/crops/kaggle_License (1367)_0.jpg,MH31CS7301,MH31CS7301,-0.4093,167.6
+trocr_training_data/crops/kaggle_License (1368)_0.jpg,MH31CS7301,MH31CS7301,-0.4093,174.8
+trocr_training_data/crops/kaggle_License (1369)_0.jpg,PB10DF7609,PB10DF7609,-1.3034,170.0
+trocr_training_data/crops/kaggle_License (137)_0.jpg,MP41BC0360,MP41LBC0360,-23.4453,181.7
+trocr_training_data/crops/kaggle_License (1370)_0.jpg,PB10DF7609,PB10DF7609,-1.3034,171.2
+trocr_training_data/crops/kaggle_License (1371)_0.jpg,WB06I1672,WB06T672,-9.8292,155.9
+trocr_training_data/crops/kaggle_License (1372)_0.jpg,WB06I1672,WB06T672,-9.8292,151.4
+trocr_training_data/crops/kaggle_License (1373)_0.jpg,MH06AN7207,MH06LAN7207,-28.0647,183.8
+trocr_training_data/crops/kaggle_License (1374)_0.jpg,MH06AN7207,MH06LAN7207,-28.0647,181.7
+trocr_training_data/crops/kaggle_License (1375)_0.jpg,KA03MN6893,KA03MN6893,-0.0954,179.1
+trocr_training_data/crops/kaggle_License (1376)_0.jpg,KA03MN6893,KA03MN6893,-0.0954,172.8
+trocr_training_data/crops/kaggle_License (1377)_0.jpg,AP09CC1696,AP09CC1696,-1.8988,172.8
+trocr_training_data/crops/kaggle_License (1378)_0.jpg,AP09CC1696,AP09CC1696,-1.8988,170.1
+trocr_training_data/crops/kaggle_License (1379)_0.jpg,MH12FF3425,MH12FFF3425,-9.5310,180.3
+trocr_training_data/crops/kaggle_License (138)_0.jpg,MP41BC0360,MP41LBC0360,-23.4453,177.6
+trocr_training_data/crops/kaggle_License (1380)_0.jpg,MH12FF3425,MH12FFF3425,-9.5310,173.9
+trocr_training_data/crops/kaggle_License (1381)_0.jpg,MH02BP388,MH02BP388,-1.5356,168.2
+trocr_training_data/crops/kaggle_License (1382)_0.jpg,MH02BP388,MH02BP388,-1.5356,171.7
+trocr_training_data/crops/kaggle_License (1383)_0.jpg,DL3CBJ8153,DL3CBJ8153,-0.7433,166.9
+trocr_training_data/crops/kaggle_License (1384)_0.jpg,DL3CBJ8153,DL3CBJ8153,-0.7433,172.2
+trocr_training_data/crops/kaggle_License (1385)_0.jpg,WB06C9351,WB06C9351,-2.9293,155.7
+trocr_training_data/crops/kaggle_License (1386)_0.jpg,WB06C9351,WB06C9351,-2.9293,157.3
+trocr_training_data/crops/kaggle_License (1387)_0.jpg,DL1CL7212,DL1CL7212,-0.1029,163.6
+trocr_training_data/crops/kaggle_License (1388)_0.jpg,DL1CL7212,DL1CL7212,-0.1029,164.0
+trocr_training_data/crops/kaggle_License (1389)_0.jpg,BR01AQ6991,BR01AQ6991,-0.2157,165.2
+trocr_training_data/crops/kaggle_License (139)_0.jpg,WB06A2128,WB06A2128,-3.2435,155.8
+trocr_training_data/crops/kaggle_License (1390)_0.jpg,BR01AQ6991,BR01AQ6991,-0.2157,168.7
+trocr_training_data/crops/kaggle_License (1391)_0.jpg,MH01AH8429,MH31LAH4429,-28.9267,182.0
+trocr_training_data/crops/kaggle_License (1392)_0.jpg,MH01AH8429,MH31LAH4429,-28.9267,180.4
+trocr_training_data/crops/kaggle_License (1395)_0.jpg,MH02BP1387,MH02BP1387,-2.4758,181.3
+trocr_training_data/crops/kaggle_License (1396)_0.jpg,MH02BP1387,MH02BP1387,-2.4758,183.2
+trocr_training_data/crops/kaggle_License (1397)_0.jpg,MH05AS9787,MH05ASS9787,-6.4780,180.5
+trocr_training_data/crops/kaggle_License (1398)_0.jpg,MH05AS9787,MH05ASS9787,-6.4780,178.8
+trocr_training_data/crops/kaggle_License (1399)_0.jpg,MH05AS9787,MH05AS9787,-1.0712,177.4
+trocr_training_data/crops/kaggle_License (14)_0.jpg,MH02BZ3234,MH02BZ3234,-1.5436,168.1
+trocr_training_data/crops/kaggle_License (140)_0.jpg,WB06A2128,WB06A2128,-3.2435,155.3
+trocr_training_data/crops/kaggle_License (1400)_0.jpg,MH05AS9787,MH05AS9787,-1.0712,172.8
+trocr_training_data/crops/kaggle_License (1401)_0.jpg,DL7CK0722,DL7CK0722,-0.4313,176.0
+trocr_training_data/crops/kaggle_License (1402)_0.jpg,DL7CK0722,DL7CK0722,-0.4313,172.0
+trocr_training_data/crops/kaggle_License (1403)_0.jpg,MH04EO1486,MH04EO1486,-7.9783,173.8
+trocr_training_data/crops/kaggle_License (1404)_0.jpg,MH04EO1486,MH04EO1486,-7.9783,176.8
+trocr_training_data/crops/kaggle_License (1405)_0.jpg,DL2CS0367,DL2CAS0367,-3.7039,170.7
+trocr_training_data/crops/kaggle_License (1406)_0.jpg,DL2CS0367,DL2CAS0367,-3.7039,164.1
+trocr_training_data/crops/kaggle_License (1407)_0.jpg,DL2CAS0367,DL2CAS0367,-1.7586,163.8
+trocr_training_data/crops/kaggle_License (1408)_0.jpg,DL2CAS0367,DL2CAS0367,-1.7586,169.3
+trocr_training_data/crops/kaggle_License (1409)_0.jpg,MH04DN5788,MH2MHO4040,-19.0566,169.1
+trocr_training_data/crops/kaggle_License (141)_0.jpg,WB06C9682,WB06C9682,-1.2044,159.4
+trocr_training_data/crops/kaggle_License (1410)_0.jpg,MH04DN5788,MH2MHO4040,-19.0566,166.5
+trocr_training_data/crops/kaggle_License (1411)_0.jpg,PB08BP1616,PB08BP1616,-9.0345,178.5
+trocr_training_data/crops/kaggle_License (1412)_0.jpg,PB08BP1616,PB08BP1616,-9.0345,180.5
+trocr_training_data/crops/kaggle_License (1413)_0.jpg,WB06C9080,WB06CX9080,-9.5613,182.5
+trocr_training_data/crops/kaggle_License (1414)_0.jpg,WB06C9080,WB06CX9080,-9.5613,176.8
+trocr_training_data/crops/kaggle_License (1415)_0.jpg,MH01AL6724,MH01AL6724,-2.8615,189.1
+trocr_training_data/crops/kaggle_License (1416)_0.jpg,MH01AL6724,MH01AL6724,-2.8615,183.9
+trocr_training_data/crops/kaggle_License (1417)_0.jpg,DL4CAL2700,DL4CAL2700,-0.9790,173.0
+trocr_training_data/crops/kaggle_License (1418)_0.jpg,DL4CAL2700,DL4CAL2700,-0.9790,173.4
+trocr_training_data/crops/kaggle_License (1419)_0.jpg,DL13C1679,DL13C1679,-2.8367,166.0
+trocr_training_data/crops/kaggle_License (142)_0.jpg,WB06C9682,WB06C9682,-1.2044,177.5
+trocr_training_data/crops/kaggle_License (1420)_0.jpg,DL13C1679,DL13C1679,-2.8367,162.1
+trocr_training_data/crops/kaggle_License (1421)_0.jpg,AP09BV7573,AP09BV7573,-0.0554,178.1
+trocr_training_data/crops/kaggle_License (1422)_0.jpg,AP09BV7573,AP09BV7573,-0.0554,170.4
+trocr_training_data/crops/kaggle_License (1423)_0.jpg,AP09BN9289,AP09BN9289,-0.2534,169.6
+trocr_training_data/crops/kaggle_License (1424)_0.jpg,AP09BN9289,AP09BN9289,-0.2534,168.8
+trocr_training_data/crops/kaggle_License (1425)_0.jpg,MH12FY8925,MH12FY8925,-0.2427,175.4
+trocr_training_data/crops/kaggle_License (1426)_0.jpg,MH12FY8925,MH12FY8925,-0.2427,168.7
+trocr_training_data/crops/kaggle_License (1427)_0.jpg,AP11AD2187,AP11AD2187,-0.6711,172.4
+trocr_training_data/crops/kaggle_License (1428)_0.jpg,AP11AD2187,AP11AD2187,-0.6711,169.4
+trocr_training_data/crops/kaggle_License (1429)_0.jpg,AP28DD0456,AP28DD0456,-0.0337,179.7
+trocr_training_data/crops/kaggle_License (143)_0.jpg,MH02BT6107,MH2O202,-27.0230,138.0
+trocr_training_data/crops/kaggle_License (1430)_0.jpg,AP28DD0456,AP28DD0456,-0.0337,187.1
+trocr_training_data/crops/kaggle_License (1431)_0.jpg,AP28DD9291,AP28DD9291,-0.0696,175.3
+trocr_training_data/crops/kaggle_License (1432)_0.jpg,AP28DD9291,AP28DD9291,-0.0696,173.5
+trocr_training_data/crops/kaggle_License (1433)_0.jpg,MH02CH3250,MH02CHJ3250,-15.2964,187.1
+trocr_training_data/crops/kaggle_License (1434)_0.jpg,MH02CH3250,MH02CHJ3250,-15.2964,186.4
+trocr_training_data/crops/kaggle_License (1435)_0.jpg,AP29AQ6870,AP29AQ6870,-0.0736,186.8
+trocr_training_data/crops/kaggle_License (1436)_0.jpg,AP29AQ6870,AP29AQ6870,-0.0736,186.5
+trocr_training_data/crops/kaggle_License (1437)_0.jpg,AP29AQ6870,AP29AQ6870,-0.1803,183.0
+trocr_training_data/crops/kaggle_License (1438)_0.jpg,AP29AQ6870,AP29AQ6870,-0.1803,179.8
+trocr_training_data/crops/kaggle_License (1439)_0.jpg,DL9CX6688,DL9CX6688,-1.4138,149.6
+trocr_training_data/crops/kaggle_License (144)_0.jpg,MH02BT6107,MH2O202,-27.0230,150.8
+trocr_training_data/crops/kaggle_License (1440)_0.jpg,DL9CX6688,DL9CX6688,-1.4138,156.6
+trocr_training_data/crops/kaggle_License (1441)_0.jpg,DL9CX6688,DL9CX6688,-0.1024,152.7
+trocr_training_data/crops/kaggle_License (1442)_0.jpg,DL9CX6688,DL9CX6688,-0.1024,151.6
+trocr_training_data/crops/kaggle_License (1443)_0.jpg,HR51AE7771,HR51AE7771,-4.7993,178.8
+trocr_training_data/crops/kaggle_License (1444)_0.jpg,HR51AE7771,HR51AE7771,-4.7993,188.1
+trocr_training_data/crops/kaggle_License (1445)_0.jpg,MH02AY9127,MH02AY9127,-0.4805,184.6
+trocr_training_data/crops/kaggle_License (1446)_0.jpg,MH02AY9127,MH02AY9127,-0.4805,174.9
+trocr_training_data/crops/kaggle_License (1447)_0.jpg,DL5CH2115,DL5CH2115,-7.0090,150.5
+trocr_training_data/crops/kaggle_License (1448)_0.jpg,DL5CH2115,DL5CH2115,-7.0090,159.6
+trocr_training_data/crops/kaggle_License (1449)_0.jpg,DL3CAW9741,DL3CAW9741,-0.9502,165.2
+trocr_training_data/crops/kaggle_License (145)_0.jpg,MH02BT6107,MH02ABT6161,-31.3045,182.8
+trocr_training_data/crops/kaggle_License (1450)_0.jpg,DL3CAW9741,DL3CAW9741,-0.9502,171.9
+trocr_training_data/crops/kaggle_License (1451)_0.jpg,ML01AE5663,MH50LAE6666,-21.6951,174.6
+trocr_training_data/crops/kaggle_License (1452)_0.jpg,ML01AE5663,MH50LAE6666,-21.6951,176.1
+trocr_training_data/crops/kaggle_License (1455)_0.jpg,TN06B1260,TN06B1260,-3.0025,154.1
+trocr_training_data/crops/kaggle_License (1456)_0.jpg,TN06B1260,TN06B1260,-3.0025,168.1
+trocr_training_data/crops/kaggle_License (1457)_0.jpg,MH13AC2716,MH13AC2716,-4.7292,175.3
+trocr_training_data/crops/kaggle_License (1458)_0.jpg,MH13AC2716,MH13AC2716,-4.7292,175.4
+trocr_training_data/crops/kaggle_License (1459)_0.jpg,ML2HZ4414,MH24AZH2414,-18.7068,166.8
+trocr_training_data/crops/kaggle_License (146)_0.jpg,MH02BT6107,MH02ABT6161,-31.3045,170.8
+trocr_training_data/crops/kaggle_License (1460)_0.jpg,ML2HZ4414,MH24AZH2414,-18.7068,170.5
+trocr_training_data/crops/kaggle_License (1461)_0.jpg,MH12HZ4414,MH12HZ4414,-2.6317,172.2
+trocr_training_data/crops/kaggle_License (1462)_0.jpg,MH12HZ4414,MH12HZ4414,-2.6317,178.3
+trocr_training_data/crops/kaggle_License (1463)_0.jpg,KA04MG754,KA04MG754,-0.6444,165.8
+trocr_training_data/crops/kaggle_License (1464)_0.jpg,KA04MG754,KA04MG754,-0.6444,167.4
+trocr_training_data/crops/kaggle_License (1465)_0.jpg,MH14DD0707,MH14DDD0707,-1.9248,175.0
+trocr_training_data/crops/kaggle_License (1466)_0.jpg,MH14DD0707,MH14DDD0707,-1.9248,178.9
+trocr_training_data/crops/kaggle_License (1467)_0.jpg,MH14DD0707,MH14DD0707,-0.3991,171.6
+trocr_training_data/crops/kaggle_License (1468)_0.jpg,MH14DD0707,MH14DD0707,-0.3991,182.8
+trocr_training_data/crops/kaggle_License (1469)_0.jpg,PB37F8999,PB37F8999,-5.9182,214.2
+trocr_training_data/crops/kaggle_License (147)_0.jpg,MH03AW3008,MH03AAW3000,-26.8747,177.6
+trocr_training_data/crops/kaggle_License (1470)_0.jpg,PB37F8999,PB37F8999,-5.9182,170.6
+trocr_training_data/crops/kaggle_License (1471)_0.jpg,MH02RD4870,MH02BD4870,-4.7199,179.4
+trocr_training_data/crops/kaggle_License (1472)_0.jpg,MH02RD4870,MH02BD4870,-4.7199,185.8
+trocr_training_data/crops/kaggle_License (1473)_0.jpg,MH04DJ7852,MH04DJ7952,-8.4706,166.2
+trocr_training_data/crops/kaggle_License (1474)_0.jpg,MH04DJ7852,MH04DJ7952,-8.4706,161.0
+trocr_training_data/crops/kaggle_License (1475)_0.jpg,MH1AE451,MH01AE4518,-4.0107,169.6
+trocr_training_data/crops/kaggle_License (1476)_0.jpg,MH1AE451,MH01AE4518,-4.0107,167.9
+trocr_training_data/crops/kaggle_License (1477)_0.jpg,MH02BD4870,MH02BD4870,-1.8896,156.7
+trocr_training_data/crops/kaggle_License (1478)_0.jpg,MH02BD4870,MH02BD4870,-1.8896,162.7
+trocr_training_data/crops/kaggle_License (1479)_0.jpg,MH02D4870,MH02BD4870,-11.0245,175.2
+trocr_training_data/crops/kaggle_License (148)_0.jpg,MH03AW3008,MH03AAW3000,-26.8747,174.1
+trocr_training_data/crops/kaggle_License (1480)_0.jpg,MH02D4870,MH02BD4870,-11.0245,170.0
+trocr_training_data/crops/kaggle_License (1481)_0.jpg,MH14BR3261,MH14BBR3261,-24.8220,214.0
+trocr_training_data/crops/kaggle_License (1482)_0.jpg,MH14BR3261,MH14BBR3261,-24.8220,194.6
+trocr_training_data/crops/kaggle_License (1483)_0.jpg,MH14DD0707,MH14DD0707,-1.9738,176.9
+trocr_training_data/crops/kaggle_License (1484)_0.jpg,MH14DD0707,MH14DD0707,-1.9738,185.6
+trocr_training_data/crops/kaggle_License (1485)_0.jpg,WB06G8591,WB06S8591,-10.4167,162.6
+trocr_training_data/crops/kaggle_License (1486)_0.jpg,WB06G8591,WB06S8591,-10.4167,169.3
+trocr_training_data/crops/kaggle_License (1487)_0.jpg,WB02Z0944,WB02Z0944,-2.8644,182.5
+trocr_training_data/crops/kaggle_License (1488)_0.jpg,WB02Z0944,WB02Z0944,-2.8644,172.0
+trocr_training_data/crops/kaggle_License (1489)_0.jpg,WB20U6373,WB20U6373,-1.0421,176.9
+trocr_training_data/crops/kaggle_License (149)_0.jpg,WB06C2773,WB06C2773,-1.2414,163.6
+trocr_training_data/crops/kaggle_License (1490)_0.jpg,WB20U6373,WB20U6373,-1.0421,178.2
+trocr_training_data/crops/kaggle_License (1493)_0.jpg,MH12FP1051,MH32FP1051,-7.8650,196.6
+trocr_training_data/crops/kaggle_License (1494)_0.jpg,MH12FP1051,MH32FP1051,-7.8650,178.5
+trocr_training_data/crops/kaggle_License (1495)_0.jpg,DL9CN8804,DL9CN8804,-2.2881,154.9
+trocr_training_data/crops/kaggle_License (1496)_0.jpg,DL9CN8804,DL9CN8804,-2.2881,159.9
+trocr_training_data/crops/kaggle_License (1497)_0.jpg,AP01AA4581,AP01AA4581,-0.3047,175.7
+trocr_training_data/crops/kaggle_License (1498)_0.jpg,AP01AA4581,AP01AA4581,-0.3047,184.0
+trocr_training_data/crops/kaggle_License (1499)_0.jpg,DL8CW0587,DL8CW0587,-1.5156,179.4
+trocr_training_data/crops/kaggle_License (15)_0.jpg,DL4CAD6474,DL4CAD6474,-1.4440,182.6
+trocr_training_data/crops/kaggle_License (150)_0.jpg,WB06C2773,WB06C2773,-1.2414,157.4
+trocr_training_data/crops/kaggle_License (1500)_0.jpg,DL8CW0587,DL8CW0587,-1.5156,164.6
+trocr_training_data/crops/kaggle_License (1501)_0.jpg,DL7CH3669,DL7CH3669,-0.1145,165.8
+trocr_training_data/crops/kaggle_License (1502)_0.jpg,DL7CH3669,DL7CH3669,-0.1145,157.4
+trocr_training_data/crops/kaggle_License (1503)_0.jpg,MH02BJ7808,MH02BJ7808,-0.7624,181.1
+trocr_training_data/crops/kaggle_License (1504)_0.jpg,MH02BJ7808,MH02BJ7808,-0.7624,181.6
+trocr_training_data/crops/kaggle_License (1505)_0.jpg,MH02BJ5704,MH02BJ5704,-1.5467,186.6
+trocr_training_data/crops/kaggle_License (1506)_0.jpg,MH02BJ5704,MH02BJ5704,-1.5467,180.0
+trocr_training_data/crops/kaggle_License (1507)_0.jpg,WB06B2265,WB06B2265,-7.3049,171.6
+trocr_training_data/crops/kaggle_License (1508)_0.jpg,WB06B2265,WB06B2265,-7.3049,171.5
+trocr_training_data/crops/kaggle_License (1509)_0.jpg,WB06F6645,WB06F6645,-5.0419,160.7
+trocr_training_data/crops/kaggle_License (151)_0.jpg,MP09CJ5254,MP09CJ5254,-0.5021,179.5
+trocr_training_data/crops/kaggle_License (1510)_0.jpg,WB06F6645,WB06F6645,-5.0419,159.6
+trocr_training_data/crops/kaggle_License (1511)_0.jpg,MH43AB6682,MH43CAB6668,-30.7882,168.3
+trocr_training_data/crops/kaggle_License (1512)_0.jpg,MH43AB6682,MH43CAB6668,-30.7882,181.4
+trocr_training_data/crops/kaggle_License (1513)_0.jpg,MH05AX0193,MH05AAK0193,-17.3073,184.9
+trocr_training_data/crops/kaggle_License (1514)_0.jpg,MH05AX0193,MH05AAK0193,-17.3073,193.2
+trocr_training_data/crops/kaggle_License (1515)_0.jpg,DL8CAW4610,DL8CAN4610,-3.3865,180.6
+trocr_training_data/crops/kaggle_License (1516)_0.jpg,DL8CAW4610,DL8CAN4610,-3.3865,181.1
+trocr_training_data/crops/kaggle_License (1517)_0.jpg,AP10AP1498,AP10AP1498,-1.5928,179.8
+trocr_training_data/crops/kaggle_License (1518)_0.jpg,AP10AP1498,AP10AP1498,-1.5928,181.9
+trocr_training_data/crops/kaggle_License (1519)_0.jpg,MH04EQ6832,MH04EQ6832,-1.1842,180.5
+trocr_training_data/crops/kaggle_License (152)_0.jpg,MP09CJ5254,MP09CJ5254,-0.5021,178.2
+trocr_training_data/crops/kaggle_License (1520)_0.jpg,MH04EQ6832,MH04EQ6832,-1.1842,181.2
+trocr_training_data/crops/kaggle_License (1521)_0.jpg,MP45C0466,MP45ACO4666,-22.3456,182.6
+trocr_training_data/crops/kaggle_License (1522)_0.jpg,MP45C0466,MP45ACO4666,-22.3456,186.0
+trocr_training_data/crops/kaggle_License (1523)_0.jpg,MH04ED9960,MH04LED3960,-26.7654,177.8
+trocr_training_data/crops/kaggle_License (1524)_0.jpg,MH04ED9960,MH04LED3960,-26.7654,183.0
+trocr_training_data/crops/kaggle_License (1525)_0.jpg,DL8CAW0698,DL8CAW0698,-1.9227,167.8
+trocr_training_data/crops/kaggle_License (1526)_0.jpg,DL8CAW0698,DL8CAW0698,-1.9227,183.2
+trocr_training_data/crops/kaggle_License (1527)_0.jpg,MH03AR371,MH03AR3711,-2.0849,183.2
+trocr_training_data/crops/kaggle_License (1528)_0.jpg,MH03AR371,MH03AR3711,-2.0849,251.9
+trocr_training_data/crops/kaggle_License (1529)_0.jpg,MH03AZ4228,MH03AZ4228,-0.1471,186.0
+trocr_training_data/crops/kaggle_License (153)_0.jpg,MH12EX7946,MH12EX7946,-0.2151,186.2
+trocr_training_data/crops/kaggle_License (1530)_0.jpg,MH03AZ4228,MH03AZ4228,-0.1471,189.4
+trocr_training_data/crops/kaggle_License (1531)_0.jpg,MH01AR9025,MH01AR9025,-3.9691,176.3
+trocr_training_data/crops/kaggle_License (1532)_0.jpg,MH01AR9025,MH01AR9025,-3.9691,184.4
+trocr_training_data/crops/kaggle_License (1533)_0.jpg,DL2CAH1718,DL2CAH1718,-0.7274,187.8
+trocr_training_data/crops/kaggle_License (1534)_0.jpg,DL2CAH1718,DL2CAH1718,-0.7274,174.3
+trocr_training_data/crops/kaggle_License (1535)_0.jpg,KL43A9117,KL43A9117,-14.9817,174.3
+trocr_training_data/crops/kaggle_License (1536)_0.jpg,KL43A9117,KL43A9117,-14.9817,165.2
+trocr_training_data/crops/kaggle_License (1537)_0.jpg,MH43V6517,MH43V6517,-1.1995,169.5
+trocr_training_data/crops/kaggle_License (1538)_0.jpg,MH43V6517,MH43V6517,-1.1995,179.0
+trocr_training_data/crops/kaggle_License (1539)_0.jpg,KL57A6833,KL57AG8833,-15.3537,161.1
+trocr_training_data/crops/kaggle_License (154)_0.jpg,MH12EX7946,MH12EX7946,-0.2151,170.1
+trocr_training_data/crops/kaggle_License (1540)_0.jpg,KL57A6833,KL57AG8833,-15.3537,176.6
+trocr_training_data/crops/kaggle_License (1541)_0.jpg,DL9CN6623,DL9CN6623,-0.2577,167.4
+trocr_training_data/crops/kaggle_License (1542)_0.jpg,DL9CN6623,DL9CN6623,-0.2577,169.1
+trocr_training_data/crops/kaggle_License (1543)_0.jpg,DL9CQ3031,DL9CQ3031,-0.3505,164.7
+trocr_training_data/crops/kaggle_License (1544)_0.jpg,DL9CQ3031,DL9CQ3031,-0.3505,160.4
+trocr_training_data/crops/kaggle_License (1545)_0.jpg,MH04EX9925,MH04EX9925,-0.5624,179.4
+trocr_training_data/crops/kaggle_License (1546)_0.jpg,MH04EX9925,MH04EX9925,-0.5624,179.3
+trocr_training_data/crops/kaggle_License (1547)_0.jpg,MH05AS3078,MH05AS3078,-1.4817,169.9
+trocr_training_data/crops/kaggle_License (1548)_0.jpg,MH05AS3078,MH05AS3078,-1.4817,181.6
+trocr_training_data/crops/kaggle_License (1549)_0.jpg,WB20U7719,WB20U7719,-1.3485,162.6
+trocr_training_data/crops/kaggle_License (155)_0.jpg,MH05AJ6120,MH05AJ6120,-2.2032,184.0
+trocr_training_data/crops/kaggle_License (1550)_0.jpg,WB20U7719,WB20U7719,-1.3485,153.6
+trocr_training_data/crops/kaggle_License (1551)_0.jpg,TN01AJ8805,TN01CAJ8880,-28.9901,195.5
+trocr_training_data/crops/kaggle_License (1552)_0.jpg,TN01AJ8805,TN01CAJ8880,-28.9901,184.1
+trocr_training_data/crops/kaggle_License (1553)_0.jpg,MH12FP4057,MH12FP4057,-5.4063,185.5
+trocr_training_data/crops/kaggle_License (1554)_0.jpg,MH12FP4057,MH12FP4057,-5.4063,185.0
+trocr_training_data/crops/kaggle_License (1555)_0.jpg,DL3CBJ7834,DL3CBJ7834,-0.8420,168.4
+trocr_training_data/crops/kaggle_License (1556)_0.jpg,DL3CBJ7834,DL3CBJ7834,-0.8420,169.4
+trocr_training_data/crops/kaggle_License (1557)_0.jpg,MH12DS9002,MH12DS9002,-7.0057,177.3
+trocr_training_data/crops/kaggle_License (1558)_0.jpg,MH12DS9002,MH12DS9002,-7.0057,177.1
+trocr_training_data/crops/kaggle_License (1559)_0.jpg,MH12DS9002,MH12DS9002,-3.8526,168.6
+trocr_training_data/crops/kaggle_License (156)_0.jpg,MH05AJ6120,MH05AJ6120,-2.2032,199.9
+trocr_training_data/crops/kaggle_License (1560)_0.jpg,MH12DS9002,MH12DS9002,-3.8526,187.2
+trocr_training_data/crops/kaggle_License (1561)_0.jpg,MH15CM5787,MH15CM5787,-2.9655,190.6
+trocr_training_data/crops/kaggle_License (1562)_0.jpg,MH15CM5787,MH15CM5787,-2.9655,186.6
+trocr_training_data/crops/kaggle_License (1563)_0.jpg,AP11AC6483,AP11AC6483,-0.0751,184.4
+trocr_training_data/crops/kaggle_License (1564)_0.jpg,AP11AC6483,AP11AC6483,-0.0751,187.7
+trocr_training_data/crops/kaggle_License (1565)_0.jpg,MH4EX7345,MH3LEX345,-18.4373,167.1
+trocr_training_data/crops/kaggle_License (1566)_0.jpg,MH4EX7345,MH3LEX345,-18.4373,164.8
+trocr_training_data/crops/kaggle_License (1567)_0.jpg,DL9CN9428,DL9CN9428,-0.0620,156.2
+trocr_training_data/crops/kaggle_License (1568)_0.jpg,DL9CN9428,DL9CN9428,-0.0620,163.5
+trocr_training_data/crops/kaggle_License (1569)_0.jpg,MH03AW6507,MH03AW6507,-1.4072,173.4
+trocr_training_data/crops/kaggle_License (157)_0.jpg,MH05AJ6120,MH05AJ6120,-0.7990,188.5
+trocr_training_data/crops/kaggle_License (1570)_0.jpg,MH03AW6507,MH03AW6507,-1.4072,175.6
+trocr_training_data/crops/kaggle_License (1571)_0.jpg,MH12FY469,MH12FY469,-2.3038,179.1
+trocr_training_data/crops/kaggle_License (1572)_0.jpg,MH12FY469,MH12FY469,-2.3038,177.0
+trocr_training_data/crops/kaggle_License (1573)_0.jpg,DL8CQ1584,DL8CQ1584,-1.5607,164.7
+trocr_training_data/crops/kaggle_License (1574)_0.jpg,DL8CQ1584,DL8CQ1584,-1.5607,157.6
+trocr_training_data/crops/kaggle_License (1575)_0.jpg,MH04EF6211,MH04EF6211,-0.2006,198.2
+trocr_training_data/crops/kaggle_License (1576)_0.jpg,MH04EF6211,MH04EF6211,-0.2006,193.8
+trocr_training_data/crops/kaggle_License (1577)_0.jpg,MH04FF871,MH04FF8714,-1.5665,177.9
+trocr_training_data/crops/kaggle_License (1578)_0.jpg,MH04FF871,MH04FF8714,-1.5665,184.3
+trocr_training_data/crops/kaggle_License (1579)_0.jpg,MH04CZ1992,MH04CLC2992,-26.5995,191.8
+trocr_training_data/crops/kaggle_License (158)_0.jpg,MH05AJ6120,MH05AJ6120,-0.7990,181.5
+trocr_training_data/crops/kaggle_License (1580)_0.jpg,MH04CZ1992,MH04CLC2992,-26.5995,181.5
+trocr_training_data/crops/kaggle_License (1581)_0.jpg,AP12H1652,AP12H1652,-4.3492,179.5
+trocr_training_data/crops/kaggle_License (1582)_0.jpg,AP12H1652,AP12H1652,-4.3492,164.9
+trocr_training_data/crops/kaggle_License (1583)_0.jpg,AP09BU5816,AP09BU5816,-0.0801,181.4
+trocr_training_data/crops/kaggle_License (1584)_0.jpg,AP09BU5816,AP09BU5816,-0.0801,188.8
+trocr_training_data/crops/kaggle_License (1585)_0.jpg,AP9CA963,AP9CA963,-0.7238,162.2
+trocr_training_data/crops/kaggle_License (1586)_0.jpg,AP9CA963,AP9CA963,-0.7238,162.9
+trocr_training_data/crops/kaggle_License (1587)_0.jpg,MH04BY6575,MH04BY6575,-1.2944,183.2
+trocr_training_data/crops/kaggle_License (1588)_0.jpg,MH04BY6575,MH04BY6575,-1.2944,192.8
+trocr_training_data/crops/kaggle_License (1589)_0.jpg,MH04DB6948,MH04DB6948,-0.3301,217.3
+trocr_training_data/crops/kaggle_License (159)_0.jpg,KL39A4864,KL39IAS4864,-19.3006,190.1
+trocr_training_data/crops/kaggle_License (1590)_0.jpg,MH04DB6948,MH04DB6948,-0.3301,191.7
+trocr_training_data/crops/kaggle_License (1591)_0.jpg,MH04DB6948,MH04DB6948,-0.4491,181.4
+trocr_training_data/crops/kaggle_License (1592)_0.jpg,MH04DB6948,MH04DB6948,-0.4491,189.2
+trocr_training_data/crops/kaggle_License (1593)_0.jpg,MH04DB6948,MH04DB6948,-0.7088,186.2
+trocr_training_data/crops/kaggle_License (1594)_0.jpg,MH04DB6948,MH04DB6948,-0.7088,175.6
+trocr_training_data/crops/kaggle_License (1595)_0.jpg,MH04DB6948,MH04DB6948,-1.3389,170.2
+trocr_training_data/crops/kaggle_License (1596)_0.jpg,MH04DB6948,MH04DB6948,-1.3389,183.1
+trocr_training_data/crops/kaggle_License (1597)_0.jpg,TN20BH9252,TN20BHH9252,-27.9443,184.9
+trocr_training_data/crops/kaggle_License (1598)_0.jpg,TN20BH9252,TN20BHH9252,-27.9443,183.8
+trocr_training_data/crops/kaggle_License (1599)_0.jpg,MH03BJ5203,MH03BJ5203,-1.7325,187.4
+trocr_training_data/crops/kaggle_License (16)_0.jpg,DL4CAD6474,DL4CAD6474,-1.4440,175.1
+trocr_training_data/crops/kaggle_License (160)_0.jpg,KL39A4864,KL39IAS4864,-19.3006,170.0
+trocr_training_data/crops/kaggle_License (1600)_0.jpg,MH03BJ5203,MH03BJ5203,-1.7325,179.4
+trocr_training_data/crops/kaggle_License (1601)_0.jpg,HR29U2474,HR29U2474,-1.3431,160.2
+trocr_training_data/crops/kaggle_License (1602)_0.jpg,HR29U2474,HR29U2474,-1.3431,184.6
+trocr_training_data/crops/kaggle_License (1603)_0.jpg,MH06AZ1084,MH20GAZ1084,-21.9368,181.3
+trocr_training_data/crops/kaggle_License (1604)_0.jpg,MH06AZ1084,MH20GAZ1084,-21.9368,198.5
+trocr_training_data/crops/kaggle_License (1605)_0.jpg,MH04DB797,MH04LDB1797,-18.3826,196.8
+trocr_training_data/crops/kaggle_License (1606)_0.jpg,MH04DB797,MH04LDB1797,-18.3826,182.3
+trocr_training_data/crops/kaggle_License (1607)_0.jpg,MH14BK3825,MH14BK3825,-0.5359,168.1
+trocr_training_data/crops/kaggle_License (1608)_0.jpg,MH14BK3825,MH14BK3825,-0.5359,165.2
+trocr_training_data/crops/kaggle_License (1609)_0.jpg,AP10AQ1539,AP10AQ1539,-0.1840,172.6
+trocr_training_data/crops/kaggle_License (161)_0.jpg,TN01AQ5955,TN01AQ5955,-15.2298,170.0
+trocr_training_data/crops/kaggle_License (1610)_0.jpg,AP10AQ1539,AP10AQ1539,-0.1840,173.7
+trocr_training_data/crops/kaggle_License (1611)_0.jpg,AP09BM0604,AP09BM0604,-0.1379,161.9
+trocr_training_data/crops/kaggle_License (1612)_0.jpg,AP09BM0604,AP09BM0604,-0.1379,167.6
+trocr_training_data/crops/kaggle_License (1613)_0.jpg,MH14BX4561,MH14BX4561,-0.0376,169.2
+trocr_training_data/crops/kaggle_License (1614)_0.jpg,MH14BX4561,MH14BX4561,-0.0376,162.7
+trocr_training_data/crops/kaggle_License (1615)_0.jpg,MH43AJ735,MH43AJ735,-0.6364,168.6
+trocr_training_data/crops/kaggle_License (1616)_0.jpg,MH43AJ735,MH43AJ735,-0.6364,165.3
+trocr_training_data/crops/kaggle_License (1617)_0.jpg,MH02JP704,MH02JP704,-1.2691,159.3
+trocr_training_data/crops/kaggle_License (1618)_0.jpg,MH02JP704,MH02JP704,-1.2691,163.5
+trocr_training_data/crops/kaggle_License (1619)_0.jpg,MH02BG4844,MH02DBG4844,-9.3221,176.6
+trocr_training_data/crops/kaggle_License (162)_0.jpg,TN01AQ5955,TN01AQ5955,-15.2298,160.0
+trocr_training_data/crops/kaggle_License (1620)_0.jpg,MH02BG4844,MH02DBG4844,-9.3221,181.7
+trocr_training_data/crops/kaggle_License (1621)_0.jpg,MH02BG4844,MH02BG4844,-1.0219,197.4
+trocr_training_data/crops/kaggle_License (1622)_0.jpg,MH02BG4844,MH02BG4844,-1.0219,201.8
+trocr_training_data/crops/kaggle_License (1623)_0.jpg,MH02BG4844,MH02BG4844,-1.2857,184.1
+trocr_training_data/crops/kaggle_License (1624)_0.jpg,MH02BG4844,MH02BG4844,-1.2857,172.7
+trocr_training_data/crops/kaggle_License (1625)_0.jpg,GJ1KB2999,GJ11KB9999,-18.3069,165.9
+trocr_training_data/crops/kaggle_License (1626)_0.jpg,GJ1KB2999,GJ11KB9999,-18.3069,169.6
+trocr_training_data/crops/kaggle_License (1627)_0.jpg,MH12GF0406,MH32GF0406,-5.6041,189.5
+trocr_training_data/crops/kaggle_License (1628)_0.jpg,MH12GF0406,MH32GF0406,-5.6041,169.7
+trocr_training_data/crops/kaggle_License (1629)_0.jpg,WB02Z4408,WB02Z4408,-6.1340,166.6
+trocr_training_data/crops/kaggle_License (163)_0.jpg,TN09BK7357,TN09BK7357,-2.8906,163.4
+trocr_training_data/crops/kaggle_License (1630)_0.jpg,WB02Z4408,WB02Z4408,-6.1340,165.6
+trocr_training_data/crops/kaggle_License (1631)_0.jpg,KL41A9786,KL41A9786,-8.2918,150.0
+trocr_training_data/crops/kaggle_License (1632)_0.jpg,KL41A9786,KL41A9786,-8.2918,151.6
+trocr_training_data/crops/kaggle_License (1633)_0.jpg,MH01AE7873,MH01AE7873,-2.1508,162.2
+trocr_training_data/crops/kaggle_License (1634)_0.jpg,MH01AE7873,MH01AE7873,-2.1508,168.2
+trocr_training_data/crops/kaggle_License (1635)_0.jpg,MH44D3,MH44D3,-2.5564,149.6
+trocr_training_data/crops/kaggle_License (1636)_0.jpg,MH44D3,MH44D3,-2.5564,162.6
+trocr_training_data/crops/kaggle_License (1637)_0.jpg,H1069,CH1O69,-13.1851,155.3
+trocr_training_data/crops/kaggle_License (1638)_0.jpg,H1069,CH1O69,-13.1851,133.2
+trocr_training_data/crops/kaggle_License (1639)_0.jpg,WB06H1069,WB06H1069,-4.1585,154.6
+trocr_training_data/crops/kaggle_License (164)_0.jpg,TN09BK7357,TN09BK7357,-2.8906,168.8
+trocr_training_data/crops/kaggle_License (1640)_0.jpg,WB06H1069,WB06H1069,-4.1585,141.6
+trocr_training_data/crops/kaggle_License (1641)_0.jpg,MH4952,MH49S2,-12.2155,151.4
+trocr_training_data/crops/kaggle_License (1642)_0.jpg,MH4952,MH49S2,-12.2155,151.3
+trocr_training_data/crops/kaggle_License (1643)_0.jpg,HR29Y2072,HR29Y2072,-2.9624,141.2
+trocr_training_data/crops/kaggle_License (1644)_0.jpg,HR29Y2072,HR29Y2072,-2.9624,163.7
+trocr_training_data/crops/kaggle_License (1645)_0.jpg,TN06C9754,TN06C9754,-1.4755,179.7
+trocr_training_data/crops/kaggle_License (1646)_0.jpg,TN06C9754,TN06C9754,-1.4755,203.8
+trocr_training_data/crops/kaggle_License (1647)_0.jpg,DL3CBM9156,DL3CBM9156,-0.7573,179.9
+trocr_training_data/crops/kaggle_License (1648)_0.jpg,DL3CBM9156,DL3CBM9156,-0.7573,179.1
+trocr_training_data/crops/kaggle_License (1649)_0.jpg,WB06H2175,WB06H2175,-4.2787,169.0
+trocr_training_data/crops/kaggle_License (165)_0.jpg,GJ1KL5960,GJ31LKL5980,-26.0127,187.9
+trocr_training_data/crops/kaggle_License (1650)_0.jpg,WB06H2175,WB06H2175,-4.2787,169.6
+trocr_training_data/crops/kaggle_License (1651)_0.jpg,MH14DA509,MH14DA509,-1.4839,174.6
+trocr_training_data/crops/kaggle_License (1652)_0.jpg,MH14DA509,MH14DA509,-1.4839,166.9
+trocr_training_data/crops/kaggle_License (1653)_0.jpg,MH02CB1544,MH02CB1544,-0.6748,181.7
+trocr_training_data/crops/kaggle_License (1654)_0.jpg,MH02CB1544,MH02CB1544,-0.6748,169.5
+trocr_training_data/crops/kaggle_License (1655)_0.jpg,MH02CB1544,MH02CB1544,-0.6611,171.8
+trocr_training_data/crops/kaggle_License (1656)_0.jpg,MH02CB1544,MH02CB1544,-0.6611,158.4
+trocr_training_data/crops/kaggle_License (1657)_0.jpg,MH12JC3534,MH12JC3534,-6.4048,212.8
+trocr_training_data/crops/kaggle_License (1658)_0.jpg,MH12JC3534,MH12JC3534,-6.4048,182.4
+trocr_training_data/crops/kaggle_License (1659)_0.jpg,KA19MB6,KA19MB6,-3.6936,181.9
+trocr_training_data/crops/kaggle_License (166)_0.jpg,GJ1KL5960,GJ31LKL5980,-26.0127,177.3
+trocr_training_data/crops/kaggle_License (1660)_0.jpg,KA19MB6,KA19MB6,-3.6936,180.2
+trocr_training_data/crops/kaggle_License (1661)_0.jpg,GJ02BH936,GJ02BH9360,-11.2273,166.2
+trocr_training_data/crops/kaggle_License (1662)_0.jpg,GJ02BH936,GJ02BH9360,-11.2273,158.8
+trocr_training_data/crops/kaggle_License (1665)_0.jpg,MH14DN6372,MH14MBN6372,-20.3412,183.9
+trocr_training_data/crops/kaggle_License (1666)_0.jpg,MH14DN6372,MH14MBN6372,-20.3412,180.5
+trocr_training_data/crops/kaggle_License (1667)_0.jpg,MH14DN6372,MH14DN6372,-11.2186,181.9
+trocr_training_data/crops/kaggle_License (1668)_0.jpg,MH14DN6372,MH14DN6372,-11.2186,189.2
+trocr_training_data/crops/kaggle_License (1669)_0.jpg,GJ23AF577,GJ23AF577,-0.6185,173.2
+trocr_training_data/crops/kaggle_License (167)_0.jpg,GJ1KL5960,GJ31KLJ5960,-22.3275,184.3
+trocr_training_data/crops/kaggle_License (1670)_0.jpg,GJ23AF577,GJ23AF577,-0.6185,189.2
+trocr_training_data/crops/kaggle_License (1671)_0.jpg,KA04ML3183,KA04ML3183,-0.1135,189.9
+trocr_training_data/crops/kaggle_License (1672)_0.jpg,KA04ML3183,KA04ML3183,-0.1135,191.4
+trocr_training_data/crops/kaggle_License (1673)_0.jpg,KA19MD2608,KA19MD2608,-5.7180,178.3
+trocr_training_data/crops/kaggle_License (1674)_0.jpg,KA19MD2608,KA19MD2608,-5.7180,184.6
+trocr_training_data/crops/kaggle_License (1675)_0.jpg,MH14DA8841,MH14DA8841,-6.1652,180.8
+trocr_training_data/crops/kaggle_License (1676)_0.jpg,MH14DA8841,MH14DA8841,-6.1652,187.4
+trocr_training_data/crops/kaggle_License (1677)_0.jpg,MH12EX2459,MH12EX2459,-0.2520,181.0
+trocr_training_data/crops/kaggle_License (1678)_0.jpg,MH12EX2459,MH12EX2459,-0.2520,177.7
+trocr_training_data/crops/kaggle_License (1679)_0.jpg,DL3CBM6489,DL3CBM6489,-1.2943,164.8
+trocr_training_data/crops/kaggle_License (168)_0.jpg,GJ1KL5960,GJ31KLJ5960,-22.3275,172.5
+trocr_training_data/crops/kaggle_License (1680)_0.jpg,DL3CBM6489,DL3CBM6489,-1.2943,170.7
+trocr_training_data/crops/kaggle_License (1681)_0.jpg,DL3CBM6489,DL3CBM6489,-0.6986,165.5
+trocr_training_data/crops/kaggle_License (1682)_0.jpg,DL3CBM6489,DL3CBM6489,-0.6986,161.5
+trocr_training_data/crops/kaggle_License (1683)_0.jpg,DL3CBM6489,DL3CBM6489,-5.0016,175.3
+trocr_training_data/crops/kaggle_License (1684)_0.jpg,DL3CBM6489,DL3CBM6489,-5.0016,174.2
+trocr_training_data/crops/kaggle_License (1685)_0.jpg,UP14AP5767,UP14AAP5767,-8.4504,182.6
+trocr_training_data/crops/kaggle_License (1686)_0.jpg,UP14AP5767,UP14AAP5767,-8.4504,184.6
+trocr_training_data/crops/kaggle_License (1687)_0.jpg,DL8CNA5717,DL8CNA5717,-8.7322,188.2
+trocr_training_data/crops/kaggle_License (1688)_0.jpg,DL8CNA5717,DL8CNA5717,-8.7322,187.6
+trocr_training_data/crops/kaggle_License (1689)_0.jpg,DL4CAV4880,DL4CAV4880,-7.2019,182.2
+trocr_training_data/crops/kaggle_License (169)_0.jpg,KA04MC5235,KA04MC5235,-1.4398,181.1
+trocr_training_data/crops/kaggle_License (1690)_0.jpg,DL4CAV4880,DL4CAV4880,-7.2019,165.3
+trocr_training_data/crops/kaggle_License (1691)_0.jpg,MH15CH3567,MH15CM3567,-1.3592,184.6
+trocr_training_data/crops/kaggle_License (1692)_0.jpg,MH15CH3567,MH15CM3567,-1.3592,185.8
+trocr_training_data/crops/kaggle_License (1693)_0.jpg,MH04GE5052,MH04GE5052,-0.4232,182.6
+trocr_training_data/crops/kaggle_License (1694)_0.jpg,MH04GE5052,MH04GE5052,-0.4232,173.6
+trocr_training_data/crops/kaggle_License (1695)_0.jpg,KA04ME4151,KA04ME4151,-5.1734,180.7
+trocr_training_data/crops/kaggle_License (1696)_0.jpg,KA04ME4151,KA04ME4151,-5.1734,194.5
+trocr_training_data/crops/kaggle_License (1697)_0.jpg,MH04EC9669,MH04ECC3666,-30.9680,188.8
+trocr_training_data/crops/kaggle_License (1698)_0.jpg,MH04EC9669,MH04ECC3666,-30.9680,180.0
+trocr_training_data/crops/kaggle_License (1699)_0.jpg,AP13M6477,AP13M6477,-1.7952,178.7
+trocr_training_data/crops/kaggle_License (17)_0.jpg,DL3CAE2067,DL3CAE2067,-3.0209,188.2
+trocr_training_data/crops/kaggle_License (170)_0.jpg,KA04MC5235,KA04MC5235,-1.4398,178.8
+trocr_training_data/crops/kaggle_License (1700)_0.jpg,AP13M6477,AP13M6477,-1.7952,169.2
+trocr_training_data/crops/kaggle_License (1701)_0.jpg,MH01AH1080,MH01AH1080,-1.3402,177.7
+trocr_training_data/crops/kaggle_License (1702)_0.jpg,MH01AH1080,MH01AH1080,-1.3402,173.2
+trocr_training_data/crops/kaggle_License (1703)_0.jpg,KA53N6415,KA53N6415,-2.5139,168.8
+trocr_training_data/crops/kaggle_License (1704)_0.jpg,KA53N6415,KA53N6415,-2.5139,175.5
+trocr_training_data/crops/kaggle_License (1705)_0.jpg,MH04DW7092,MH04DW7092,-0.5825,172.3
+trocr_training_data/crops/kaggle_License (1706)_0.jpg,MH04DW7092,MH04DW7092,-0.5825,162.0
+trocr_training_data/crops/kaggle_License (1707)_0.jpg,DL3CBM6060,DL3CBM6060,-0.7615,165.7
+trocr_training_data/crops/kaggle_License (1708)_0.jpg,DL3CBM6060,DL3CBM6060,-0.7615,160.6
+trocr_training_data/crops/kaggle_License (1709)_0.jpg,TN37CA5164,TN37CA5164,-3.8986,177.0
+trocr_training_data/crops/kaggle_License (171)_0.jpg,AP29AJ4668,AP29AJ4668,-0.1612,182.2
+trocr_training_data/crops/kaggle_License (1710)_0.jpg,TN37CA5164,TN37CA5164,-3.8986,177.4
+trocr_training_data/crops/kaggle_License (1711)_0.jpg,MH14DN8522,MH14DN8522,-0.5716,170.7
+trocr_training_data/crops/kaggle_License (1712)_0.jpg,MH14DN8522,MH14DN8522,-0.5716,167.0
+trocr_training_data/crops/kaggle_License (1713)_0.jpg,AP21AB4688,AP21AB4688,-0.1537,169.0
+trocr_training_data/crops/kaggle_License (1714)_0.jpg,AP21AB4688,AP21AB4688,-0.1537,183.7
+trocr_training_data/crops/kaggle_License (1715)_0.jpg,MH12GV6371,MH12GV6371,-1.0176,179.9
+trocr_training_data/crops/kaggle_License (1716)_0.jpg,MH12GV6371,MH12GV6371,-1.0176,177.3
+trocr_training_data/crops/kaggle_License (1717)_0.jpg,AP23AE4446,AP23AE4446,-0.1065,178.1
+trocr_training_data/crops/kaggle_License (1718)_0.jpg,AP23AE4446,AP23AE4446,-0.1065,190.7
+trocr_training_data/crops/kaggle_License (1719)_0.jpg,AP28BK9030,AP28BK9030,-0.0969,175.6
+trocr_training_data/crops/kaggle_License (172)_0.jpg,AP29AJ4668,AP29AJ4668,-0.1612,187.1
+trocr_training_data/crops/kaggle_License (1720)_0.jpg,AP28BK9030,AP28BK9030,-0.0969,169.6
+trocr_training_data/crops/kaggle_License (1721)_0.jpg,TN22CR0097,TN22CR0097,-4.4146,180.8
+trocr_training_data/crops/kaggle_License (1722)_0.jpg,TN22CR0097,TN22CR0097,-4.4146,179.7
+trocr_training_data/crops/kaggle_License (1723)_0.jpg,DL4CAL0801,DL4CAL0801,-1.0799,168.0
+trocr_training_data/crops/kaggle_License (1724)_0.jpg,DL4CAL0801,DL4CAL0801,-1.0799,168.3
+trocr_training_data/crops/kaggle_License (1725)_0.jpg,WB06G9998,WB06J998,-14.4826,154.7
+trocr_training_data/crops/kaggle_License (1726)_0.jpg,WB06G9998,WB06J998,-14.4826,153.4
+trocr_training_data/crops/kaggle_License (1727)_0.jpg,AP29AF1236,AP29AF1236,-0.0261,238.5
+trocr_training_data/crops/kaggle_License (1728)_0.jpg,AP29AF1236,AP29AF1236,-0.0261,168.0
+trocr_training_data/crops/kaggle_License (1729)_0.jpg,AP21Q6978,AP21Q6978,-0.9155,169.4
+trocr_training_data/crops/kaggle_License (173)_0.jpg,MH14AV5091,MH14AV5091,-8.0287,182.3
+trocr_training_data/crops/kaggle_License (1730)_0.jpg,AP21Q6978,AP21Q6978,-0.9155,162.9
+trocr_training_data/crops/kaggle_License (1731)_0.jpg,AP09BQ9041,AP09BQ9041,-0.6127,175.2
+trocr_training_data/crops/kaggle_License (1732)_0.jpg,AP09BQ9041,AP09BQ9041,-0.6127,175.6
+trocr_training_data/crops/kaggle_License (1733)_0.jpg,MH46N0950,MH46N0950,-1.1739,165.2
+trocr_training_data/crops/kaggle_License (1734)_0.jpg,MH46N0950,MH46N0950,-1.1739,168.0
+trocr_training_data/crops/kaggle_License (1735)_0.jpg,WB2OZ2787,WB20Z2787,-1.8935,175.9
+trocr_training_data/crops/kaggle_License (1736)_0.jpg,WB2OZ2787,WB20Z2787,-1.8935,161.4
+trocr_training_data/crops/kaggle_License (1737)_0.jpg,WB06E8883,WB06E8883,-1.3218,167.5
+trocr_training_data/crops/kaggle_License (1738)_0.jpg,WB06E8883,WB06E8883,-1.3218,164.1
+trocr_training_data/crops/kaggle_License (1739)_0.jpg,AP20AL6679,AP20AL6679,-0.0760,180.0
+trocr_training_data/crops/kaggle_License (174)_0.jpg,MH14AV5091,MH14AV5091,-8.0287,189.5
+trocr_training_data/crops/kaggle_License (1740)_0.jpg,AP20AL6679,AP20AL6679,-0.0760,186.3
+trocr_training_data/crops/kaggle_License (1741)_0.jpg,MP09CF7910,MP09CF7910,-2.8510,166.6
+trocr_training_data/crops/kaggle_License (1742)_0.jpg,MP09CF7910,MP09CF7910,-2.8510,171.4
+trocr_training_data/crops/kaggle_License (1743)_0.jpg,AP28BP0101,AP28BP0101,-0.4985,180.4
+trocr_training_data/crops/kaggle_License (1744)_0.jpg,AP28BP0101,AP28BP0101,-0.4985,177.5
+trocr_training_data/crops/kaggle_License (1745)_0.jpg,AP03AN1417,AP03AN1417,-1.3009,167.2
+trocr_training_data/crops/kaggle_License (1746)_0.jpg,AP03AN1417,AP03AN1417,-1.3009,230.8
+trocr_training_data/crops/kaggle_License (1747)_0.jpg,GJ1KH7329,GJ3KH7329,-12.8121,222.1
+trocr_training_data/crops/kaggle_License (1748)_0.jpg,GJ1KH7329,GJ3KH7329,-12.8121,169.4
+trocr_training_data/crops/kaggle_License (1749)_0.jpg,MH12FY2031,MH12FY2031,-0.0941,167.3
+trocr_training_data/crops/kaggle_License (175)_0.jpg,AP28DC6483,AP28DC6483,-0.1399,170.7
+trocr_training_data/crops/kaggle_License (1750)_0.jpg,MH12FY2031,MH12FY2031,-0.0941,170.2
+trocr_training_data/crops/kaggle_License (1751)_0.jpg,DL4CAL1477,DL4CAL1477,-2.9955,162.8
+trocr_training_data/crops/kaggle_License (1752)_0.jpg,DL4CAL1477,DL4CAL1477,-2.9955,167.8
+trocr_training_data/crops/kaggle_License (1753)_0.jpg,DL4CAL1477,DL4CAL1477,-0.7893,161.7
+trocr_training_data/crops/kaggle_License (1754)_0.jpg,DL4CAL1477,DL4CAL1477,-0.7893,163.4
+trocr_training_data/crops/kaggle_License (1755)_0.jpg,AP28DE5128,AP28DE5128,-0.0542,185.6
+trocr_training_data/crops/kaggle_License (1756)_0.jpg,AP28DE5128,AP28DE5128,-0.0542,180.2
+trocr_training_data/crops/kaggle_License (1757)_0.jpg,AP31BT9732,AP31BT9732,-0.0354,172.5
+trocr_training_data/crops/kaggle_License (1758)_0.jpg,AP31BT9732,AP31BT9732,-0.0354,172.4
+trocr_training_data/crops/kaggle_License (1759)_0.jpg,MH12GV814,MH12GV814,-1.6766,179.6
+trocr_training_data/crops/kaggle_License (176)_0.jpg,AP28DC6483,AP28DC6483,-0.1399,175.5
+trocr_training_data/crops/kaggle_License (1760)_0.jpg,MH12GV814,MH12GV814,-1.6766,185.3
+trocr_training_data/crops/kaggle_License (1761)_0.jpg,TN03D8284,TN03D8284,-0.9034,163.7
+trocr_training_data/crops/kaggle_License (1762)_0.jpg,TN03D8284,TN03D8284,-0.9034,169.7
+trocr_training_data/crops/kaggle_License (1763)_0.jpg,MH48P8890,MH48TMA8890,-26.4618,179.5
+trocr_training_data/crops/kaggle_License (1764)_0.jpg,MH48P8890,MH48TMA8890,-26.4618,173.4
+trocr_training_data/crops/kaggle_License (1765)_0.jpg,MH5S95,MP59S595,-11.3387,157.5
+trocr_training_data/crops/kaggle_License (1766)_0.jpg,MH5S95,MP59S595,-11.3387,154.5
+trocr_training_data/crops/kaggle_License (1767)_0.jpg,WB38U9449,WB38U9449,-9.3694,146.3
+trocr_training_data/crops/kaggle_License (1768)_0.jpg,WB38U9449,WB38U9449,-9.3694,147.3
+trocr_training_data/crops/kaggle_License (1769)_0.jpg,WB02AA7968,WB02AA7968,-0.9190,171.2
+trocr_training_data/crops/kaggle_License (177)_0.jpg,MH04DY4587,MH04LDY4587,-22.3770,175.8
+trocr_training_data/crops/kaggle_License (1770)_0.jpg,WB02AA7968,WB02AA7968,-0.9190,170.7
+trocr_training_data/crops/kaggle_License (1771)_0.jpg,MH05AJ6961,MH05AAL6961,-17.7153,169.3
+trocr_training_data/crops/kaggle_License (1772)_0.jpg,MH05AJ6961,MH05AAL6961,-17.7153,176.7
+trocr_training_data/crops/kaggle_License (1773)_0.jpg,WB26K1335,WB26K1335,-1.2530,154.5
+trocr_training_data/crops/kaggle_License (1774)_0.jpg,WB26K1335,WB26K1335,-1.2530,148.4
+trocr_training_data/crops/kaggle_License (1775)_0.jpg,MH06AN7132,MH06LAN1713,-31.6861,166.5
+trocr_training_data/crops/kaggle_License (1776)_0.jpg,MH06AN7132,MH06LAN1713,-31.6861,169.7
+trocr_training_data/crops/kaggle_License (1777)_0.jpg,GJ18AB2587,GJ18AAB2258,-40.9913,171.1
+trocr_training_data/crops/kaggle_License (1778)_0.jpg,GJ18AB2587,GJ18AAB2258,-40.9913,169.6
+trocr_training_data/crops/kaggle_License (1779)_0.jpg,DL4CAE0321,DL4CAE0321,-0.7195,164.1
+trocr_training_data/crops/kaggle_License (178)_0.jpg,MH04DY4587,MH04LDY4587,-22.3770,176.9
+trocr_training_data/crops/kaggle_License (1780)_0.jpg,DL4CAE0321,DL4CAE0321,-0.7195,159.6
+trocr_training_data/crops/kaggle_License (1781)_0.jpg,DL3CBV7949,DL3CBV7949,-5.2117,169.5
+trocr_training_data/crops/kaggle_License (1782)_0.jpg,DL3CBV7949,DL3CBV7949,-5.2117,178.0
+trocr_training_data/crops/kaggle_License (1783)_0.jpg,MH12FU364,MH12FU3643,-3.0529,180.1
+trocr_training_data/crops/kaggle_License (1784)_0.jpg,MH12FU364,MH12FU3643,-3.0529,183.8
+trocr_training_data/crops/kaggle_License (1785)_0.jpg,DL8CNA6310,DL8CNA6310,-6.0071,159.6
+trocr_training_data/crops/kaggle_License (1786)_0.jpg,DL8CNA6310,DL8CNA6310,-6.0071,264.1
+trocr_training_data/crops/kaggle_License (1787)_0.jpg,AR17Z50,AS17F50,-25.5384,147.0
+trocr_training_data/crops/kaggle_License (1788)_0.jpg,AR17Z50,AS17F50,-25.5384,139.1
+trocr_training_data/crops/kaggle_License (1789)_0.jpg,MH43X3148,MH43X3148,-1.0929,143.9
+trocr_training_data/crops/kaggle_License (179)_0.jpg,MH43X7188,MH43MMX7188,-28.2916,170.3
+trocr_training_data/crops/kaggle_License (1790)_0.jpg,MH43X3148,MH43X3148,-1.0929,152.2
+trocr_training_data/crops/kaggle_License (1791)_0.jpg,MH01AL9658,MH01AL9658,-0.3503,158.3
+trocr_training_data/crops/kaggle_License (1792)_0.jpg,MH01AL9658,MH01AL9658,-0.3503,161.2
+trocr_training_data/crops/kaggle_License (1793)_0.jpg,UP16T6435,UP16T6435,-4.8767,162.4
+trocr_training_data/crops/kaggle_License (1794)_0.jpg,UP16T6435,UP16T6435,-4.8767,164.4
+trocr_training_data/crops/kaggle_License (1795)_0.jpg,MH04FA6386,MH04FA6386,-3.1087,175.2
+trocr_training_data/crops/kaggle_License (1796)_0.jpg,MH04FA6386,MH04FA6386,-3.1087,181.5
+trocr_training_data/crops/kaggle_License (1797)_0.jpg,TN07BU7312,TN07BU7312,-0.1493,160.9
+trocr_training_data/crops/kaggle_License (1798)_0.jpg,TN07BU7312,TN07BU7312,-0.1493,161.1
+trocr_training_data/crops/kaggle_License (1799)_0.jpg,DL7CG8493,DL7CG8493,-0.3408,163.1
+trocr_training_data/crops/kaggle_License (18)_0.jpg,DL3CAE2067,DL3CAE2067,-3.0209,170.2
+trocr_training_data/crops/kaggle_License (180)_0.jpg,MH43X7188,MH43MMX7188,-28.2916,176.5
+trocr_training_data/crops/kaggle_License (1800)_0.jpg,DL7CG8493,DL7CG8493,-0.3408,169.7
+trocr_training_data/crops/kaggle_License (1801)_0.jpg,MH20BY8998,MH20BY8998,-7.7792,173.3
+trocr_training_data/crops/kaggle_License (1802)_0.jpg,MH20BY8998,MH20BY8998,-7.7792,183.9
+trocr_training_data/crops/kaggle_License (1803)_0.jpg,TN01AR1200,TN01AR1200,-0.3973,166.5
+trocr_training_data/crops/kaggle_License (1804)_0.jpg,TN01AR1200,TN01AR1200,-0.3973,171.1
+trocr_training_data/crops/kaggle_License (1805)_0.jpg,AP28DM5093,AP28DM5093,-0.1437,175.1
+trocr_training_data/crops/kaggle_License (1806)_0.jpg,AP28DM5093,AP28DM5093,-0.1437,173.0
+trocr_training_data/crops/kaggle_License (1807)_0.jpg,MH02CZ544,MH02CZ5444,-2.7582,161.3
+trocr_training_data/crops/kaggle_License (1808)_0.jpg,MH02CZ544,MH02CZ5444,-2.7582,176.3
+trocr_training_data/crops/kaggle_License (1809)_0.jpg,MH43V6455,MH43VV6455,-11.9678,177.4
+trocr_training_data/crops/kaggle_License (181)_0.jpg,MH43X7188,MH43JX7188,-18.5129,163.8
+trocr_training_data/crops/kaggle_License (1810)_0.jpg,MH43V6455,MH43VV6455,-11.9678,188.2
+trocr_training_data/crops/kaggle_License (1811)_0.jpg,MH43AF1464,MH48AAF1464,-20.0858,192.3
+trocr_training_data/crops/kaggle_License (1812)_0.jpg,MH43AF1464,MH48AAF1464,-20.0858,190.9
+trocr_training_data/crops/kaggle_License (1813)_0.jpg,MH04ICZ2827,MH04CZC2827,-14.4179,198.5
+trocr_training_data/crops/kaggle_License (1814)_0.jpg,MH04ICZ2827,MH04CZC2827,-14.4179,183.3
+trocr_training_data/crops/kaggle_License (1817)_0.jpg,MH01AL5971,MH01AL5971,-0.4437,192.8
+trocr_training_data/crops/kaggle_License (1818)_0.jpg,MH01AL5971,MH01AL5971,-0.4437,177.1
+trocr_training_data/crops/kaggle_License (1819)_0.jpg,MH01AH9985,MH01AH9985,-6.5251,182.7
+trocr_training_data/crops/kaggle_License (182)_0.jpg,MH43X7188,MH43JX7188,-18.5129,163.4
+trocr_training_data/crops/kaggle_License (1820)_0.jpg,MH01AH9985,MH01AH9985,-6.5251,192.8
+trocr_training_data/crops/kaggle_License (1821)_0.jpg,WB20Z2606,WB20Z2606,-4.8064,211.1
+trocr_training_data/crops/kaggle_License (1822)_0.jpg,WB20Z2606,WB20Z2606,-4.8064,194.3
+trocr_training_data/crops/kaggle_License (1823)_0.jpg,AP31AW9513,AP31AW9513,-0.2918,210.7
+trocr_training_data/crops/kaggle_License (1824)_0.jpg,AP31AW9513,AP31AW9513,-0.2918,190.2
+trocr_training_data/crops/kaggle_License (1825)_0.jpg,AP11AP2595,AP11AP2595,-0.0343,186.2
+trocr_training_data/crops/kaggle_License (1826)_0.jpg,AP11AP2595,AP11AP2595,-0.0343,188.3
+trocr_training_data/crops/kaggle_License (1827)_0.jpg,WB20H2215,WB20H2215,-3.2754,171.2
+trocr_training_data/crops/kaggle_License (1828)_0.jpg,WB20H2215,WB20H2215,-3.2754,170.6
+trocr_training_data/crops/kaggle_License (1829)_0.jpg,DL4CAE3388,DL4CAE3388,-1.4846,194.7
+trocr_training_data/crops/kaggle_License (183)_0.jpg,MH20G3794,MH12DS3794,-5.1704,206.5
+trocr_training_data/crops/kaggle_License (1830)_0.jpg,DL4CAE3388,DL4CAE3388,-1.4846,189.3
+trocr_training_data/crops/kaggle_License (1831)_0.jpg,MP48BD1069,MP43BD1069,-0.2862,198.3
+trocr_training_data/crops/kaggle_License (1832)_0.jpg,MP48BD1069,MP43BD1069,-0.2862,189.9
+trocr_training_data/crops/kaggle_License (1833)_0.jpg,MH02AY4723,MH02AY4723,-0.3406,192.3
+trocr_training_data/crops/kaggle_License (1834)_0.jpg,MH02AY4723,MH02AY4723,-0.3406,183.9
+trocr_training_data/crops/kaggle_License (1835)_0.jpg,MH12FP8714,MH12FP8714,-1.7935,187.2
+trocr_training_data/crops/kaggle_License (1836)_0.jpg,MH12FP8714,MH12FP8714,-1.7935,174.1
+trocr_training_data/crops/kaggle_License (1837)_0.jpg,MH12FP8714,MH12FP8714,-0.1099,164.3
+trocr_training_data/crops/kaggle_License (1838)_0.jpg,MH12FP8714,MH12FP8714,-0.1099,170.9
+trocr_training_data/crops/kaggle_License (1839)_0.jpg,MH12FP8714,MH12FP8714,-0.2122,187.4
+trocr_training_data/crops/kaggle_License (184)_0.jpg,MH20G3794,MH12DS3794,-5.1704,179.8
+trocr_training_data/crops/kaggle_License (1840)_0.jpg,MH12FP8714,MH12FP8714,-0.2122,167.7
+trocr_training_data/crops/kaggle_License (1841)_0.jpg,WB02Y7511,WB02Y7511,-3.5913,170.1
+trocr_training_data/crops/kaggle_License (1842)_0.jpg,WB02Y7511,WB02Y7511,-3.5913,162.9
+trocr_training_data/crops/kaggle_License (1843)_0.jpg,GJ1KF2517,GJ14KF2517,-23.8950,176.8
+trocr_training_data/crops/kaggle_License (1844)_0.jpg,GJ1KF2517,GJ14KF2517,-23.8950,164.5
+trocr_training_data/crops/kaggle_License (1845)_0.jpg,TN23AM1200,TN23AM1200,-4.2437,228.2
+trocr_training_data/crops/kaggle_License (1846)_0.jpg,TN23AM1200,TN23AM1200,-4.2437,190.5
+trocr_training_data/crops/kaggle_License (1847)_0.jpg,MH43AL9888,MH43AL9888,-0.1386,175.1
+trocr_training_data/crops/kaggle_License (1848)_0.jpg,MH43AL9888,MH43AL9888,-0.1386,169.9
+trocr_training_data/crops/kaggle_License (1849)_0.jpg,TN07BW0046,TN07BW0046,-7.1107,178.2
+trocr_training_data/crops/kaggle_License (185)_0.jpg,UP16S4858,UP16S4858,-1.2295,157.3
+trocr_training_data/crops/kaggle_License (1850)_0.jpg,TN07BW0046,TN07BW0046,-7.1107,181.4
+trocr_training_data/crops/kaggle_License (1851)_0.jpg,MH1AB350,MH14BG5800,-9.7907,169.2
+trocr_training_data/crops/kaggle_License (1852)_0.jpg,MH1AB350,MH14BG5800,-9.7907,163.0
+trocr_training_data/crops/kaggle_License (1853)_0.jpg,MH09BZ6100,MH09BZ6100,-1.3187,176.9
+trocr_training_data/crops/kaggle_License (1854)_0.jpg,MH09BZ6100,MH09BZ6100,-1.3187,163.3
+trocr_training_data/crops/kaggle_License (1855)_0.jpg,MH9BZ6100,MH09BZ6100,-6.6812,169.1
+trocr_training_data/crops/kaggle_License (1856)_0.jpg,MH9BZ6100,MH09BZ6100,-6.6812,171.7
+trocr_training_data/crops/kaggle_License (1857)_0.jpg,MH43AJ5262,MH43AJS2626,-7.8010,194.6
+trocr_training_data/crops/kaggle_License (1858)_0.jpg,MH43AJ5262,MH43AJS2626,-7.8010,190.6
+trocr_training_data/crops/kaggle_License (1859)_0.jpg,MH02CP4984,MH02CP4984,-3.2940,172.5
+trocr_training_data/crops/kaggle_License (186)_0.jpg,UP16S4858,UP16S4858,-1.2295,160.7
+trocr_training_data/crops/kaggle_License (1860)_0.jpg,MH02CP4984,MH02CP4984,-3.2940,177.6
+trocr_training_data/crops/kaggle_License (1861)_0.jpg,MH16AE8118,MH16AE8118,-1.2241,178.3
+trocr_training_data/crops/kaggle_License (1862)_0.jpg,MH16AE8118,MH16AE8118,-1.2241,175.7
+trocr_training_data/crops/kaggle_License (1863)_0.jpg,MH46N3506,MH46N3506,-1.4625,155.7
+trocr_training_data/crops/kaggle_License (1864)_0.jpg,MH46N3506,MH46N3506,-1.4625,158.4
+trocr_training_data/crops/kaggle_License (1865)_0.jpg,MH01BG1180,MH01BG1180,-15.5169,175.2
+trocr_training_data/crops/kaggle_License (1866)_0.jpg,MH01BG1180,MH01BG1180,-15.5169,180.8
+trocr_training_data/crops/kaggle_License (1867)_0.jpg,DL3CBV0993,DL3CBV0993,-0.8431,170.1
+trocr_training_data/crops/kaggle_License (1868)_0.jpg,DL3CBV0993,DL3CBV0993,-0.8431,169.8
+trocr_training_data/crops/kaggle_License (1869)_0.jpg,MH12GF788,MH12GF7888,-13.1832,164.0
+trocr_training_data/crops/kaggle_License (187)_0.jpg,KL08AL2244,KL08AL2244,-11.3779,166.8
+trocr_training_data/crops/kaggle_License (1870)_0.jpg,MH12GF788,MH12GF7888,-13.1832,167.8
+trocr_training_data/crops/kaggle_License (1871)_0.jpg,MH12GF788,MH12GF7888,-13.8692,182.5
+trocr_training_data/crops/kaggle_License (1872)_0.jpg,MH12GF788,MH12GF7888,-13.8692,166.9
+trocr_training_data/crops/kaggle_License (1873)_0.jpg,AP29BM5949,AP29BM5949,-1.3143,183.5
+trocr_training_data/crops/kaggle_License (1874)_0.jpg,AP29BM5949,AP29BM5949,-1.3143,185.0
+trocr_training_data/crops/kaggle_License (1875)_0.jpg,DL6CJ8775,DL6CJ8775,-6.6920,166.5
+trocr_training_data/crops/kaggle_License (1876)_0.jpg,DL6CJ8775,DL6CJ8775,-6.6920,159.3
+trocr_training_data/crops/kaggle_License (1877)_0.jpg,MH12HE3767,MH12HF3767,-7.0514,167.1
+trocr_training_data/crops/kaggle_License (1878)_0.jpg,MH12HE3767,MH12HF3767,-7.0514,170.0
+trocr_training_data/crops/kaggle_License (1879)_0.jpg,WB06G9042,WB06G9042,-4.6667,166.7
+trocr_training_data/crops/kaggle_License (188)_0.jpg,KL08AL2244,KL08AL2244,-11.3779,166.1
+trocr_training_data/crops/kaggle_License (1880)_0.jpg,WB06G9042,WB06G9042,-4.6667,171.2
+trocr_training_data/crops/kaggle_License (1881)_0.jpg,BR68G8617,25BH2686FT,-38.0067,157.5
+trocr_training_data/crops/kaggle_License (1882)_0.jpg,BR68G8617,25BH2686FT,-38.0067,161.9
+trocr_training_data/crops/kaggle_License (1883)_0.jpg,MH14DF7259,MH14DF7259,-10.4178,175.5
+trocr_training_data/crops/kaggle_License (1884)_0.jpg,MH14DF7259,MH14DF7259,-10.4178,213.8
+trocr_training_data/crops/kaggle_License (1885)_0.jpg,MH01AV7318,MH01AV7318,-1.2252,177.8
+trocr_training_data/crops/kaggle_License (1886)_0.jpg,MH01AV7318,MH01AV7318,-1.2252,184.9
+trocr_training_data/crops/kaggle_License (1887)_0.jpg,MH01AW5111,MH01AWS1111,-13.6892,174.6
+trocr_training_data/crops/kaggle_License (1888)_0.jpg,MH01AW5111,MH01AWS1111,-13.6892,177.9
+trocr_training_data/crops/kaggle_License (1889)_0.jpg,WB06F6711,WB06F6711,-1.3632,165.4
+trocr_training_data/crops/kaggle_License (189)_0.jpg,MH01YA4487,MH01YA4487,-0.5704,172.6
+trocr_training_data/crops/kaggle_License (1890)_0.jpg,WB06F6711,WB06F6711,-1.3632,169.9
+trocr_training_data/crops/kaggle_License (1891)_0.jpg,MH03AZ5074,MH03AZ5074,-2.9990,175.4
+trocr_training_data/crops/kaggle_License (1892)_0.jpg,MH03AZ5074,MH03AZ5074,-2.9990,176.4
+trocr_training_data/crops/kaggle_License (1893)_0.jpg,MH02CD8833,MH02CD8833,-5.2763,178.8
+trocr_training_data/crops/kaggle_License (1894)_0.jpg,MH02CD8833,MH02CD8833,-5.2763,177.8
+trocr_training_data/crops/kaggle_License (1895)_0.jpg,CG04A70,CG04T0470,-20.4131,169.3
+trocr_training_data/crops/kaggle_License (1896)_0.jpg,CG04A70,CG04T0470,-20.4131,168.1
+trocr_training_data/crops/kaggle_License (1897)_0.jpg,TN07BT3859,TN07BT3859,-1.0646,167.6
+trocr_training_data/crops/kaggle_License (1898)_0.jpg,TN07BT3859,TN07BT3859,-1.0646,159.1
+trocr_training_data/crops/kaggle_License (1899)_0.jpg,WB20Z0369,WB20ZOJ69,-4.0066,175.1
+trocr_training_data/crops/kaggle_License (19)_0.jpg,DL9CT0471,DL9CT0471,-1.5776,177.2
+trocr_training_data/crops/kaggle_License (190)_0.jpg,MH01YA4487,MH01YA4487,-0.5704,172.5
+trocr_training_data/crops/kaggle_License (1900)_0.jpg,WB20Z0369,WB20ZOJ69,-4.0066,177.8
+trocr_training_data/crops/kaggle_License (1901)_0.jpg,MH11BB3060,MH11BB3060,-3.0281,176.3
+trocr_training_data/crops/kaggle_License (1902)_0.jpg,MH11BB3060,MH11BB3060,-3.0281,182.0
+trocr_training_data/crops/kaggle_License (191)_0.jpg,MH06AF2528,MH06AF2528,-16.6356,190.3
+trocr_training_data/crops/kaggle_License (192)_0.jpg,MH06AF2528,MH06AF2528,-16.6356,179.1
+trocr_training_data/crops/kaggle_License (193)_0.jpg,MH04CZ862,MH04CZ862,-0.6628,179.9
+trocr_training_data/crops/kaggle_License (194)_0.jpg,MH04CZ862,MH04CZ862,-0.6628,176.8
+trocr_training_data/crops/kaggle_License (195)_0.jpg,DL4CAF1102,DL4CAF1102,-0.8856,187.7
+trocr_training_data/crops/kaggle_License (196)_0.jpg,DL4CAF1102,DL4CAF1102,-0.8856,176.4
+trocr_training_data/crops/kaggle_License (197)_0.jpg,DL4CAF6735,DL4CAF6735,-0.6642,171.0
+trocr_training_data/crops/kaggle_License (198)_0.jpg,DL4CAF6735,DL4CAF6735,-0.6642,180.4
+trocr_training_data/crops/kaggle_License (199)_0.jpg,MH03AZ5344,MH03AAZ5344,-26.4017,197.6
+trocr_training_data/crops/kaggle_License (2)_0.jpg,KA03MN9993,KA03MN9993,-4.8063,285.4
+trocr_training_data/crops/kaggle_License (20)_0.jpg,DL9CT0471,DL9CT0471,-1.5776,171.8
+trocr_training_data/crops/kaggle_License (200)_0.jpg,MH03AZ5344,MH03AAZ5344,-26.4017,197.6
+trocr_training_data/crops/kaggle_License (201)_0.jpg,GJ1KN7175,GJ31KN7175,-15.4163,181.7
+trocr_training_data/crops/kaggle_License (202)_0.jpg,GJ1KN7175,GJ31KN7175,-15.4163,178.6
+trocr_training_data/crops/kaggle_License (203)_0.jpg,GJ1KN7175,GJ1KNJ1750,-17.5887,180.6
+trocr_training_data/crops/kaggle_License (204)_0.jpg,GJ1KN7175,GJ1KNJ1750,-17.5887,179.2
+trocr_training_data/crops/kaggle_License (205)_0.jpg,GJ1KN7175,GJ3JKN1717,-23.3239,183.2
+trocr_training_data/crops/kaggle_License (206)_0.jpg,GJ1KN7175,GJ3JKN1717,-23.3239,185.0
+trocr_training_data/crops/kaggle_License (207)_0.jpg,GJ1KN7175,GJ21KN7175,-21.9724,187.9
+trocr_training_data/crops/kaggle_License (208)_0.jpg,GJ1KN7175,GJ21KN7175,-21.9724,171.1
+trocr_training_data/crops/kaggle_License (209)_0.jpg,MH04ET0334,MH04ETO3334,-20.7867,185.8
+trocr_training_data/crops/kaggle_License (21)_0.jpg,MH12FU780,MH12TFU1780,-26.3783,182.4
+trocr_training_data/crops/kaggle_License (210)_0.jpg,MH04ET0334,MH04ETO3334,-20.7867,187.9
+trocr_training_data/crops/kaggle_License (211)_0.jpg,TN05AM1878,TN05AM1878,-1.3859,175.7
+trocr_training_data/crops/kaggle_License (212)_0.jpg,TN05AM1878,TN05AM1878,-1.3859,180.7
+trocr_training_data/crops/kaggle_License (213)_0.jpg,GJ1KM3306,GJ4KM3306,-13.1613,174.3
+trocr_training_data/crops/kaggle_License (214)_0.jpg,GJ1KM3306,GJ4KM3306,-13.1613,168.0
+trocr_training_data/crops/kaggle_License (215)_0.jpg,DL12CB1619,DL12CB1619,-5.0671,177.7
+trocr_training_data/crops/kaggle_License (216)_0.jpg,DL12CB1619,DL12CB1619,-5.0671,169.0
+trocr_training_data/crops/kaggle_License (217)_0.jpg,WB06G7172,WB06G7172,-4.2262,157.3
+trocr_training_data/crops/kaggle_License (218)_0.jpg,WB06G7172,WB06G7172,-4.2262,173.1
+trocr_training_data/crops/kaggle_License (219)_0.jpg,WB06G7172,WB06G7172,-3.0900,168.2
+trocr_training_data/crops/kaggle_License (22)_0.jpg,MH12FU780,MH12TFU1780,-26.3783,174.4
+trocr_training_data/crops/kaggle_License (220)_0.jpg,WB06G7172,WB06G7172,-3.0900,176.5
+trocr_training_data/crops/kaggle_License (221)_0.jpg,WB06G7172,WB06G7172,-4.1614,176.6
+trocr_training_data/crops/kaggle_License (222)_0.jpg,WB06G7172,WB06G7172,-4.1614,167.6
+trocr_training_data/crops/kaggle_License (223)_0.jpg,MH04EH5222,MH04LEH2522,-35.8436,197.1
+trocr_training_data/crops/kaggle_License (224)_0.jpg,MH04EH5222,MH04LEH2522,-35.8436,185.9
+trocr_training_data/crops/kaggle_License (225)_0.jpg,AP29BJ3434,AP29BJ3434,-0.1365,179.8
+trocr_training_data/crops/kaggle_License (226)_0.jpg,AP29BJ3434,AP29BJ3434,-0.1365,179.9
+trocr_training_data/crops/kaggle_License (227)_0.jpg,MH14DN5256,MH14DN5256,-0.0595,165.3
+trocr_training_data/crops/kaggle_License (228)_0.jpg,MH14DN5256,MH14DN5256,-0.0595,169.1
+trocr_training_data/crops/kaggle_License (229)_0.jpg,MH14DN5256,MH14DN5256,-0.4059,165.6
+trocr_training_data/crops/kaggle_License (230)_0.jpg,MH14DN5256,MH14DN5256,-0.4059,167.9
+trocr_training_data/crops/kaggle_License (231)_0.jpg,AP36AH5297,AP36AH5297,-0.0399,179.6
+trocr_training_data/crops/kaggle_License (232)_0.jpg,AP36AH5297,AP36AH5297,-0.0399,179.6
+trocr_training_data/crops/kaggle_License (233)_0.jpg,AP29BL5485,AP29BL5485,-0.0751,220.8
+trocr_training_data/crops/kaggle_License (234)_0.jpg,AP29BL5485,AP29BL5485,-0.0751,219.4
+trocr_training_data/crops/kaggle_License (235)_0.jpg,TN20CW4713,TN20CW4713,-2.0264,168.8
+trocr_training_data/crops/kaggle_License (236)_0.jpg,TN20CW4713,TN20CW4713,-2.0264,164.8
+trocr_training_data/crops/kaggle_License (237)_0.jpg,GJ1KL536,GJ1ML536,-9.4353,165.7
+trocr_training_data/crops/kaggle_License (238)_0.jpg,GJ1KL536,GJ1ML536,-9.4353,164.2
+trocr_training_data/crops/kaggle_License (239)_0.jpg,MH14DT6998,MH14DT6998,-2.7881,191.8
+trocr_training_data/crops/kaggle_License (240)_0.jpg,MH14DT6998,MH14DT6998,-2.7881,182.6
+trocr_training_data/crops/kaggle_License (241)_0.jpg,AP07AX0048,AP07AX0048,-0.5934,188.5
+trocr_training_data/crops/kaggle_License (242)_0.jpg,AP07AX0048,AP07AX0048,-0.5934,187.4
+trocr_training_data/crops/kaggle_License (243)_0.jpg,TN01AL2508,TN01AL2508,-5.8631,178.9
+trocr_training_data/crops/kaggle_License (244)_0.jpg,TN01AL2508,TN01AL2508,-5.8631,183.7
+trocr_training_data/crops/kaggle_License (245)_0.jpg,MH09BB9894,MH09BBB9894,-4.2719,197.6
+trocr_training_data/crops/kaggle_License (246)_0.jpg,MH09BB9894,MH09BBB9894,-4.2719,203.9
+trocr_training_data/crops/kaggle_License (247)_0.jpg,TN06A1689,TN06A1689,-5.1438,176.2
+trocr_training_data/crops/kaggle_License (248)_0.jpg,TN06A1689,TN06A1689,-5.1438,169.7
+trocr_training_data/crops/kaggle_License (249)_0.jpg,AP28BL4648,AP28BL4648,-0.0799,181.2
+trocr_training_data/crops/kaggle_License (25)_0.jpg,WB02AA3572,WB02AA3572,-1.2438,174.1
+trocr_training_data/crops/kaggle_License (250)_0.jpg,AP28BL4648,AP28BL4648,-0.0799,182.6
+trocr_training_data/crops/kaggle_License (251)_0.jpg,KL44Y7766,KL44A7766,-24.1813,175.9
+trocr_training_data/crops/kaggle_License (252)_0.jpg,KL44Y7766,KL44A7766,-24.1813,193.8
+trocr_training_data/crops/kaggle_License (253)_0.jpg,KA04MA3873,KA04MA3873,-0.9671,186.1
+trocr_training_data/crops/kaggle_License (254)_0.jpg,KA04MA3873,KA04MA3873,-0.9671,187.4
+trocr_training_data/crops/kaggle_License (255)_0.jpg,DL3CAK5323,DL3CAK5323,-3.0549,181.0
+trocr_training_data/crops/kaggle_License (256)_0.jpg,DL3CAK5323,DL3CAK5323,-3.0549,172.8
+trocr_training_data/crops/kaggle_License (257)_0.jpg,KA03MN5959,KA03MMN5959,-3.7060,207.7
+trocr_training_data/crops/kaggle_License (258)_0.jpg,KA03MN5959,KA03MMN5959,-3.7060,185.5
+trocr_training_data/crops/kaggle_License (259)_0.jpg,GJ1RA8132,GJ31RAJ8132,-23.1720,194.1
+trocr_training_data/crops/kaggle_License (26)_0.jpg,WB02AA3572,WB02AA3572,-1.2438,175.8
+trocr_training_data/crops/kaggle_License (260)_0.jpg,GJ1RA8132,GJ31RAJ8132,-23.1720,191.9
+trocr_training_data/crops/kaggle_License (261)_0.jpg,DL4CAN8167,DL4CAN8167,-2.1768,176.1
+trocr_training_data/crops/kaggle_License (262)_0.jpg,DL4CAN8167,DL4CAN8167,-2.1768,185.3
+trocr_training_data/crops/kaggle_License (263)_0.jpg,DL7CN4791,DL7CN4791,-1.3545,218.5
+trocr_training_data/crops/kaggle_License (264)_0.jpg,DL7CN4791,DL7CN4791,-1.3545,185.1
+trocr_training_data/crops/kaggle_License (265)_0.jpg,AP11AM6316,AP11AM6316,-0.0505,186.6
+trocr_training_data/crops/kaggle_License (266)_0.jpg,AP11AM6316,AP11AM6316,-0.0505,179.4
+trocr_training_data/crops/kaggle_License (267)_0.jpg,MH03BE7081,MH03BE7081,-1.3636,179.1
+trocr_training_data/crops/kaggle_License (268)_0.jpg,MH03BE7081,MH03BE7081,-1.3636,194.8
+trocr_training_data/crops/kaggle_License (269)_0.jpg,MH14DT2300,MH14DT2300,-5.7351,185.5
+trocr_training_data/crops/kaggle_License (27)_0.jpg,DL1OCB3132,DL10CB3132,-3.3622,189.7
+trocr_training_data/crops/kaggle_License (270)_0.jpg,MH14DT2300,MH14DT2300,-5.7351,186.4
+trocr_training_data/crops/kaggle_License (271)_0.jpg,AP09CB1403,AP09CB1403,-0.1245,188.8
+trocr_training_data/crops/kaggle_License (272)_0.jpg,AP09CB1403,AP09CB1403,-0.1245,189.8
+trocr_training_data/crops/kaggle_License (273)_0.jpg,DL9CU2292,DL06CU2292,-5.5989,186.1
+trocr_training_data/crops/kaggle_License (274)_0.jpg,DL9CU2292,DL06CU2292,-5.5989,170.0
+trocr_training_data/crops/kaggle_License (275)_0.jpg,DL4CAH9268,DL4CAH9268,-2.7010,177.0
+trocr_training_data/crops/kaggle_License (276)_0.jpg,DL4CAH9268,DL4CAH9268,-2.7010,208.8
+trocr_training_data/crops/kaggle_License (277)_0.jpg,TN06G0196,TN7NO6096,-13.2026,184.2
+trocr_training_data/crops/kaggle_License (278)_0.jpg,TN06G0196,TN7NO6096,-13.2026,176.7
+trocr_training_data/crops/kaggle_License (279)_0.jpg,MH06AS5441,MH06AS5441,-0.3303,186.2
+trocr_training_data/crops/kaggle_License (28)_0.jpg,DL1OCB3132,DL10CB3132,-3.3622,175.2
+trocr_training_data/crops/kaggle_License (280)_0.jpg,MH06AS5441,MH06AS5441,-0.3303,197.6
+trocr_training_data/crops/kaggle_License (281)_0.jpg,MH12FF8680,MH12FFF8680,-9.6812,192.8
+trocr_training_data/crops/kaggle_License (282)_0.jpg,MH12FF8680,MH12FFF8680,-9.6812,209.8
+trocr_training_data/crops/kaggle_License (283)_0.jpg,HR26BH3864,HR26BH3864,-0.1046,194.1
+trocr_training_data/crops/kaggle_License (284)_0.jpg,HR26BH3864,HR26BH3864,-0.1046,195.6
+trocr_training_data/crops/kaggle_License (285)_0.jpg,MH20BY7778,MH20BY7778,-0.2112,180.8
+trocr_training_data/crops/kaggle_License (286)_0.jpg,MH20BY7778,MH20BY7778,-0.2112,173.0
+trocr_training_data/crops/kaggle_License (287)_0.jpg,LA3CBE3718,JK3E3718,-13.5439,173.5
+trocr_training_data/crops/kaggle_License (288)_0.jpg,LA3CBE3718,JK3E3718,-13.5439,156.8
+trocr_training_data/crops/kaggle_License (289)_0.jpg,MH17AA199,MH17AA1199,-0.2088,180.7
+trocr_training_data/crops/kaggle_License (29)_0.jpg,WB06J5095,WB06J5095,-5.2077,199.9
+trocr_training_data/crops/kaggle_License (290)_0.jpg,MH17AA199,MH17AA1199,-0.2088,192.9
+trocr_training_data/crops/kaggle_License (291)_0.jpg,MH17AA119,MH17AA1199,-0.4505,207.8
+trocr_training_data/crops/kaggle_License (292)_0.jpg,MH17AA119,MH17AA1199,-0.4505,210.6
+trocr_training_data/crops/kaggle_License (293)_0.jpg,MH12ET1773,MH32ET1773,-5.2136,189.2
+trocr_training_data/crops/kaggle_License (294)_0.jpg,MH12ET1773,MH32ET1773,-5.2136,176.0
+trocr_training_data/crops/kaggle_License (295)_0.jpg,MH14DN0092,MH14DN0092,-2.1729,205.0
+trocr_training_data/crops/kaggle_License (296)_0.jpg,MH14DN0092,MH14DN0092,-2.1729,192.2
+trocr_training_data/crops/kaggle_License (297)_0.jpg,MH23E8794,MH23E8794,-3.9258,192.3
+trocr_training_data/crops/kaggle_License (298)_0.jpg,MH23E8794,MH23E8794,-3.9258,191.3
+trocr_training_data/crops/kaggle_License (299)_0.jpg,MH43AB860,MH43AB1860,-5.8634,206.3
+trocr_training_data/crops/kaggle_License (3)_0.jpg,KA03MS7979,KA03MS7979,-4.4489,194.4
+trocr_training_data/crops/kaggle_License (30)_0.jpg,WB06J5095,WB06J5095,-5.2077,187.1
+trocr_training_data/crops/kaggle_License (300)_0.jpg,MH43AB860,MH43AB1860,-5.8634,215.0
+trocr_training_data/crops/kaggle_License (301)_0.jpg,MH43AB860,MH43AB860,-2.7702,236.1
+trocr_training_data/crops/kaggle_License (302)_0.jpg,MH43AB860,MH43AB860,-2.7702,194.8
+trocr_training_data/crops/kaggle_License (303)_0.jpg,AP05BK6304,AP05BK6304,-0.3376,189.6
+trocr_training_data/crops/kaggle_License (304)_0.jpg,AP05BK6304,AP05BK6304,-0.3376,179.7
+trocr_training_data/crops/kaggle_License (305)_0.jpg,DL4CAH8648,DL4CAH8648,-4.9692,180.4
+trocr_training_data/crops/kaggle_License (306)_0.jpg,DL4CAH8648,DL4CAH8648,-4.9692,174.6
+trocr_training_data/crops/kaggle_License (307)_0.jpg,AP29E2277,AP29E2277,-0.9363,173.7
+trocr_training_data/crops/kaggle_License (308)_0.jpg,AP29E2277,AP29E2277,-0.9363,181.2
+trocr_training_data/crops/kaggle_License (309)_0.jpg,MH02BY3294,MH02BY3294,-3.0993,188.1
+trocr_training_data/crops/kaggle_License (31)_0.jpg,WB06J5095,WB06J5095,-12.9279,302.4
+trocr_training_data/crops/kaggle_License (310)_0.jpg,MH02BY3294,MH02BY3294,-3.0993,209.8
+trocr_training_data/crops/kaggle_License (311)_0.jpg,MH01AV5711,MH01AV5711,-1.4097,430.9
+trocr_training_data/crops/kaggle_License (312)_0.jpg,MH01AV5711,MH01AV5711,-1.4097,267.3
+trocr_training_data/crops/kaggle_License (315)_0.jpg,WB06C1139,WB06C1139,-3.5836,205.2
+trocr_training_data/crops/kaggle_License (316)_0.jpg,WB06C1139,WB06C1139,-3.5836,195.3
+trocr_training_data/crops/kaggle_License (317)_0.jpg,DL7CF8240,DL7CF8240,-5.8947,179.5
+trocr_training_data/crops/kaggle_License (318)_0.jpg,DL7CF8240,DL7CF8240,-5.8947,183.1
+trocr_training_data/crops/kaggle_License (319)_0.jpg,MH02BZ0619,MH02BZ0619,-4.2656,197.4
+trocr_training_data/crops/kaggle_License (32)_0.jpg,WB06J5095,WB06J5095,-12.9279,191.9
+trocr_training_data/crops/kaggle_License (320)_0.jpg,MH02BZ0619,MH02BZ0619,-4.2656,181.8
+trocr_training_data/crops/kaggle_License (321)_0.jpg,MH02BZ0619,MH02BZ0619,-2.9051,191.1
+trocr_training_data/crops/kaggle_License (322)_0.jpg,MH02BZ0619,MH02BZ0619,-2.9051,184.3
+trocr_training_data/crops/kaggle_License (323)_0.jpg,MH02BZ0619,MH02BZ0619,-3.0217,194.2
+trocr_training_data/crops/kaggle_License (324)_0.jpg,MH02BZ0619,MH02BZ0619,-3.0217,205.3
+trocr_training_data/crops/kaggle_License (325)_0.jpg,GJ1HR9202,GJ1LHR9202,-15.7568,173.4
+trocr_training_data/crops/kaggle_License (326)_0.jpg,GJ1HR9202,GJ1LHR9202,-15.7568,201.5
+trocr_training_data/crops/kaggle_License (327)_0.jpg,MH05AJ9929,MH05AJ9929,-3.9454,184.4
+trocr_training_data/crops/kaggle_License (328)_0.jpg,MH05AJ9929,MH05AJ9929,-3.9454,202.0
+trocr_training_data/crops/kaggle_License (329)_0.jpg,MH01AC9388,MH01ACC1938,-35.0722,194.7
+trocr_training_data/crops/kaggle_License (33)_0.jpg,DL9CT3301,DL9CT3301,-2.3225,167.7
+trocr_training_data/crops/kaggle_License (330)_0.jpg,MH01AC9388,MH01ACC1938,-35.0722,209.0
+trocr_training_data/crops/kaggle_License (331)_0.jpg,MH01AC9388,MH01CAC1938,-31.9788,200.4
+trocr_training_data/crops/kaggle_License (332)_0.jpg,MH01AC9388,MH01CAC1938,-31.9788,204.2
+trocr_training_data/crops/kaggle_License (333)_0.jpg,MH02BT4626,MH02ABT1462,-41.0482,190.9
+trocr_training_data/crops/kaggle_License (334)_0.jpg,MH02BT4626,MH02ABT1462,-41.0482,193.9
+trocr_training_data/crops/kaggle_License (335)_0.jpg,AJ9S26,AS25S26,-16.7351,177.4
+trocr_training_data/crops/kaggle_License (336)_0.jpg,AJ9S26,AS25S26,-16.7351,191.9
+trocr_training_data/crops/kaggle_License (337)_0.jpg,MH14BR334,MH14BR334,-1.5218,186.0
+trocr_training_data/crops/kaggle_License (338)_0.jpg,MH14BR334,MH14BR334,-1.5218,187.7
+trocr_training_data/crops/kaggle_License (339)_0.jpg,MH13AZ8679,MH13AZ8679,-1.3968,175.9
+trocr_training_data/crops/kaggle_License (34)_0.jpg,DL9CT3301,DL9CT3301,-2.3225,175.2
+trocr_training_data/crops/kaggle_License (340)_0.jpg,MH13AZ8679,MH13AZ8679,-1.3968,186.8
+trocr_training_data/crops/kaggle_License (341)_0.jpg,MH13AZ8679,MH13AZ8679,-1.6604,192.8
+trocr_training_data/crops/kaggle_License (342)_0.jpg,MH13AZ8679,MH13AZ8679,-1.6604,193.6
+trocr_training_data/crops/kaggle_License (343)_0.jpg,RJ36A230,RJ36CA2630,-0.5494,191.0
+trocr_training_data/crops/kaggle_License (344)_0.jpg,RJ36A230,RJ36CA2630,-0.5494,185.4
+trocr_training_data/crops/kaggle_License (345)_0.jpg,WB06A2379,WB06A2379,-0.9568,171.6
+trocr_training_data/crops/kaggle_License (346)_0.jpg,WB06A2379,WB06A2379,-0.9568,174.5
+trocr_training_data/crops/kaggle_License (347)_0.jpg,KA19MA4178,KA19MA4178,-1.7670,183.6
+trocr_training_data/crops/kaggle_License (348)_0.jpg,KA19MA4178,KA19MA4178,-1.7670,183.4
+trocr_training_data/crops/kaggle_License (349)_0.jpg,DL3CAY8618,DL3CAY8618,-2.7458,177.6
+trocr_training_data/crops/kaggle_License (35)_0.jpg,MH5S780,CH57B0157,-31.8710,177.3
+trocr_training_data/crops/kaggle_License (350)_0.jpg,DL3CAY8618,DL3CAY8618,-2.7458,176.9
+trocr_training_data/crops/kaggle_License (351)_0.jpg,MH01AX5630,MH01AX5630,-2.5305,197.1
+trocr_training_data/crops/kaggle_License (352)_0.jpg,MH01AX5630,MH01AX5630,-2.5305,193.6
+trocr_training_data/crops/kaggle_License (353)_0.jpg,MH02AK8880,MH02LAK7888,-35.2155,194.3
+trocr_training_data/crops/kaggle_License (354)_0.jpg,MH02AK8880,MH02LAK7888,-35.2155,191.5
+trocr_training_data/crops/kaggle_License (355)_0.jpg,KL07BN9344,KL07BN9344,-18.5832,202.3
+trocr_training_data/crops/kaggle_License (356)_0.jpg,KL07BN9344,KL07BN9344,-18.5832,191.5
+trocr_training_data/crops/kaggle_License (357)_0.jpg,MH04DW1072,MH04DWM1072,-15.9209,188.2
+trocr_training_data/crops/kaggle_License (358)_0.jpg,MH04DW1072,MH04DWM1072,-15.9209,176.3
+trocr_training_data/crops/kaggle_License (359)_0.jpg,MH02NA8975,MH02ANA7897,-36.3471,196.3
+trocr_training_data/crops/kaggle_License (36)_0.jpg,MH5S780,CH57B0157,-31.8710,159.2
+trocr_training_data/crops/kaggle_License (360)_0.jpg,MH02NA8975,MH02ANA7897,-36.3471,184.6
+trocr_training_data/crops/kaggle_License (361)_0.jpg,MH04DY2043,MH04DY2043,-0.7821,171.2
+trocr_training_data/crops/kaggle_License (362)_0.jpg,MH04DY2043,MH04DY2043,-0.7821,241.5
+trocr_training_data/crops/kaggle_License (363)_0.jpg,MH12HL9421,MH12HL9421,-0.7976,174.2
+trocr_training_data/crops/kaggle_License (364)_0.jpg,MH12HL9421,MH12HL9421,-0.7976,177.3
+trocr_training_data/crops/kaggle_License (365)_0.jpg,MH12HL9421,MH12HL9421,-2.9354,176.7
+trocr_training_data/crops/kaggle_License (366)_0.jpg,MH12HL9421,MH12HL9421,-2.9354,183.6
+trocr_training_data/crops/kaggle_License (367)_0.jpg,AP9BM5751,AP9BM5751,-2.7691,176.3
+trocr_training_data/crops/kaggle_License (368)_0.jpg,AP9BM5751,AP9BM5751,-2.7691,178.7
+trocr_training_data/crops/kaggle_License (369)_0.jpg,MH01AE4250,MH01AE4250,-1.3791,168.7
+trocr_training_data/crops/kaggle_License (37)_0.jpg,PB11AQ4942,PB11AQ4942,-10.4571,180.7
+trocr_training_data/crops/kaggle_License (370)_0.jpg,MH01AE4250,MH01AE4250,-1.3791,199.9
+trocr_training_data/crops/kaggle_License (371)_0.jpg,MH12DY5081,MH12DY5681,-11.0841,172.2
+trocr_training_data/crops/kaggle_License (372)_0.jpg,MH12DY5081,MH12DY5681,-11.0841,186.5
+trocr_training_data/crops/kaggle_License (373)_0.jpg,MH12EX182,MH12EX182,-4.1703,178.2
+trocr_training_data/crops/kaggle_License (374)_0.jpg,MH12EX182,MH12EX182,-4.1703,175.8
+trocr_training_data/crops/kaggle_License (375)_0.jpg,MH12DY5676,MH12DY5676,-9.8426,172.6
+trocr_training_data/crops/kaggle_License (376)_0.jpg,MH12DY5676,MH12DY5676,-9.8426,188.6
+trocr_training_data/crops/kaggle_License (377)_0.jpg,DL7CF4290,DL07CF4290,-7.2610,174.2
+trocr_training_data/crops/kaggle_License (378)_0.jpg,DL7CF4290,DL07CF4290,-7.2610,178.5
+trocr_training_data/crops/kaggle_License (379)_0.jpg,MH02JP1491,MH02JP1491,-0.3655,183.5
+trocr_training_data/crops/kaggle_License (38)_0.jpg,PB11AQ4942,PB11AQ4942,-10.4571,180.5
+trocr_training_data/crops/kaggle_License (380)_0.jpg,MH02JP1491,MH02JP1491,-0.3655,169.0
+trocr_training_data/crops/kaggle_License (381)_0.jpg,GJ18AB8628,GJ18AB8628,-19.9734,166.2
+trocr_training_data/crops/kaggle_License (382)_0.jpg,GJ18AB8628,GJ18AB8628,-19.9734,174.4
+trocr_training_data/crops/kaggle_License (383)_0.jpg,GJ18AB8628,GJ18PAB6286,-26.7080,181.4
+trocr_training_data/crops/kaggle_License (384)_0.jpg,GJ18AB8628,GJ18PAB6286,-26.7080,181.2
+trocr_training_data/crops/kaggle_License (385)_0.jpg,MH04DN3751,MH04DN3751,-1.0221,186.8
+trocr_training_data/crops/kaggle_License (386)_0.jpg,MH04DN3751,MH04DN3751,-1.0221,183.1
+trocr_training_data/crops/kaggle_License (387)_0.jpg,MH04DN3751,MH04DN3751,-0.5151,186.6
+trocr_training_data/crops/kaggle_License (388)_0.jpg,MH04DN3751,MH04DN3751,-0.5151,182.3
+trocr_training_data/crops/kaggle_License (389)_0.jpg,MH04ON375,MH04DN375,-0.9734,185.4
+trocr_training_data/crops/kaggle_License (39)_0.jpg,WB62B5170,WB4B6270,-22.1434,157.3
+trocr_training_data/crops/kaggle_License (390)_0.jpg,MH04ON375,MH04DN375,-0.9734,181.1
+trocr_training_data/crops/kaggle_License (391)_0.jpg,MH09B8445,MH09BBB4445,-5.2817,194.2
+trocr_training_data/crops/kaggle_License (392)_0.jpg,MH09B8445,MH09BBB4445,-5.2817,190.7
+trocr_training_data/crops/kaggle_License (393)_0.jpg,MH08BB445,MH09BB4445,-2.1000,175.3
+trocr_training_data/crops/kaggle_License (394)_0.jpg,MH08BB445,MH09BB4445,-2.1000,164.9
+trocr_training_data/crops/kaggle_License (395)_0.jpg,MH08B4514,MH09BB4445,-6.7574,161.5
+trocr_training_data/crops/kaggle_License (396)_0.jpg,MH08B4514,MH09BB4445,-6.7574,162.7
+trocr_training_data/crops/kaggle_License (397)_0.jpg,MH12DY7609,MH12DY7609,-0.2103,178.5
+trocr_training_data/crops/kaggle_License (398)_0.jpg,MH12DY7609,MH12DY7609,-0.2103,166.6
+trocr_training_data/crops/kaggle_License (399)_0.jpg,DL3CBE1458,DL3CBE1458,-0.6686,175.7
+trocr_training_data/crops/kaggle_License (4)_0.jpg,KA03MS7979,KA03MS7979,-4.4489,188.0
+trocr_training_data/crops/kaggle_License (40)_0.jpg,WB62B5170,WB4B6270,-22.1434,149.4
+trocr_training_data/crops/kaggle_License (400)_0.jpg,DL3CBE1458,DL3CBE1458,-0.6686,167.4
+trocr_training_data/crops/kaggle_License (401)_0.jpg,MH14BR0365,MH14BR0365,-0.5319,172.1
+trocr_training_data/crops/kaggle_License (402)_0.jpg,MH14BR0365,MH14BR0365,-0.5319,183.5
+trocr_training_data/crops/kaggle_License (403)_0.jpg,WB20H9705,WB20HS9705,-8.4726,163.6
+trocr_training_data/crops/kaggle_License (404)_0.jpg,WB20H9705,WB20HS9705,-8.4726,167.5
+trocr_training_data/crops/kaggle_License (405)_0.jpg,WB20H9705,WB20HCH9705,-10.8303,180.0
+trocr_training_data/crops/kaggle_License (406)_0.jpg,WB20H9705,WB20HCH9705,-10.8303,179.7
+trocr_training_data/crops/kaggle_License (407)_0.jpg,MH01AH0545,MH01AAH0545,-19.8112,186.0
+trocr_training_data/crops/kaggle_License (408)_0.jpg,MH01AH0545,MH01AAH0545,-19.8112,176.2
+trocr_training_data/crops/kaggle_License (409)_0.jpg,HR26AL8532,HR26AL8532,-0.6233,187.6
+trocr_training_data/crops/kaggle_License (41)_0.jpg,KL16F7310,KL16F7310,-1.0609,172.1
+trocr_training_data/crops/kaggle_License (410)_0.jpg,HR26AL8532,HR26AL8532,-0.6233,181.5
+trocr_training_data/crops/kaggle_License (411)_0.jpg,TN45AT1212,TN45AT1212,-3.1971,174.9
+trocr_training_data/crops/kaggle_License (412)_0.jpg,TN45AT1212,TN45AT1212,-3.1971,182.2
+trocr_training_data/crops/kaggle_License (413)_0.jpg,MH15CD858,MH35CDB5858,-20.9585,185.1
+trocr_training_data/crops/kaggle_License (414)_0.jpg,MH15CD858,MH35CDB5858,-20.9585,181.1
+trocr_training_data/crops/kaggle_License (415)_0.jpg,KL7BF1115,KL77BF1115,-5.6690,172.2
+trocr_training_data/crops/kaggle_License (416)_0.jpg,KL7BF1115,KL77BF1115,-5.6690,181.3
+trocr_training_data/crops/kaggle_License (417)_0.jpg,DL4CAH5018,DL4CAH5018,-3.6469,175.3
+trocr_training_data/crops/kaggle_License (418)_0.jpg,DL4CAH5018,DL4CAH5018,-3.6469,169.4
+trocr_training_data/crops/kaggle_License (419)_0.jpg,HR26AK9672,HR26AK9672,-0.1522,180.9
+trocr_training_data/crops/kaggle_License (42)_0.jpg,KL16F7310,KL16F7310,-1.0609,161.4
+trocr_training_data/crops/kaggle_License (420)_0.jpg,HR26AK9672,HR26AK9672,-0.1522,178.7
+trocr_training_data/crops/kaggle_License (421)_0.jpg,CH60O77,CH4O077,-19.0432,147.8
+trocr_training_data/crops/kaggle_License (422)_0.jpg,CH60O77,CH4O077,-19.0432,156.5
+trocr_training_data/crops/kaggle_License (423)_0.jpg,NL2FHE0077,NL2FHE0077,-7.7988,222.1
+trocr_training_data/crops/kaggle_License (424)_0.jpg,NL2FHE0077,NL2FHE0077,-7.7988,170.5
+trocr_training_data/crops/kaggle_License (425)_0.jpg,MH02AY4888,MH02AY4888,-1.3490,174.8
+trocr_training_data/crops/kaggle_License (426)_0.jpg,MH02AY4888,MH02AY4888,-1.3490,186.6
+trocr_training_data/crops/kaggle_License (427)_0.jpg,MH02AY2018,MH02AY2018,-1.7184,178.2
+trocr_training_data/crops/kaggle_License (428)_0.jpg,MH02AY2018,MH02AY2018,-1.7184,181.9
+trocr_training_data/crops/kaggle_License (429)_0.jpg,MH02AY2018,MH02AY2018,-1.5260,193.0
+trocr_training_data/crops/kaggle_License (43)_0.jpg,DL13CB0545,DL13CB0545,-0.2653,183.3
+trocr_training_data/crops/kaggle_License (430)_0.jpg,MH02AY2018,MH02AY2018,-1.5260,186.1
+trocr_training_data/crops/kaggle_License (431)_0.jpg,MH01AR8912,MH01AR8912,-1.2643,185.0
+trocr_training_data/crops/kaggle_License (432)_0.jpg,MH01AR8912,MH01AR8912,-1.2643,181.9
+trocr_training_data/crops/kaggle_License (433)_0.jpg,MH43AIS4,MH43R1844,-3.7643,184.0
+trocr_training_data/crops/kaggle_License (434)_0.jpg,MH43AIS4,MH43R1844,-3.7643,182.6
+trocr_training_data/crops/kaggle_License (435)_0.jpg,MH04CT2694,MH04TCT2694,-29.2500,175.5
+trocr_training_data/crops/kaggle_License (436)_0.jpg,MH04CT2694,MH04TCT2694,-29.2500,178.7
+trocr_training_data/crops/kaggle_License (437)_0.jpg,MH04CT2694,MH04CT2694,-18.0122,173.7
+trocr_training_data/crops/kaggle_License (438)_0.jpg,MH04CT2694,MH04CT2694,-18.0122,169.0
+trocr_training_data/crops/kaggle_License (439)_0.jpg,MH04CT2694,MH04TCT2694,-23.9696,186.1
+trocr_training_data/crops/kaggle_License (44)_0.jpg,DL13CB0545,DL13CB0545,-0.2653,177.8
+trocr_training_data/crops/kaggle_License (440)_0.jpg,MH04CT2694,MH04TCT2694,-23.9696,175.8
+trocr_training_data/crops/kaggle_License (441)_0.jpg,MH02BY7659,MH02BY7659,-1.0876,166.1
+trocr_training_data/crops/kaggle_License (442)_0.jpg,MH02BY7659,MH02BY7659,-1.0876,169.6
+trocr_training_data/crops/kaggle_License (443)_0.jpg,KA05MG5789,KA05MG5789,-1.5706,178.8
+trocr_training_data/crops/kaggle_License (444)_0.jpg,KA05MG5789,KA05MG5789,-1.5706,194.9
+trocr_training_data/crops/kaggle_License (445)_0.jpg,MH14BC8780,MH34CBC6878,-30.9366,187.6
+trocr_training_data/crops/kaggle_License (446)_0.jpg,MH14BC8780,MH34CBC6878,-30.9366,189.9
+trocr_training_data/crops/kaggle_License (447)_0.jpg,WB02Z9081,WB02Z9081,-2.5937,169.2
+trocr_training_data/crops/kaggle_License (448)_0.jpg,WB02Z9081,WB02Z9081,-2.5937,158.4
+trocr_training_data/crops/kaggle_License (449)_0.jpg,DL4CAH5745,DL4CAH5745,-0.6925,169.0
+trocr_training_data/crops/kaggle_License (45)_0.jpg,ML04FA6281,MH02AFA1628,-36.8834,178.6
+trocr_training_data/crops/kaggle_License (450)_0.jpg,DL4CAH5745,DL4CAH5745,-0.6925,173.9
+trocr_training_data/crops/kaggle_License (451)_0.jpg,MH01AC2577,MH01AC2577,-1.0912,168.5
+trocr_training_data/crops/kaggle_License (452)_0.jpg,MH01AC2577,MH01AC2577,-1.0912,171.7
+trocr_training_data/crops/kaggle_License (453)_0.jpg,KA02ME3286,KA02ME3286,-2.2555,176.0
+trocr_training_data/crops/kaggle_License (454)_0.jpg,KA02ME3286,KA02ME3286,-2.2555,178.6
+trocr_training_data/crops/kaggle_License (455)_0.jpg,MH02BG1870,MH02BG1870,-0.9525,179.9
+trocr_training_data/crops/kaggle_License (456)_0.jpg,MH02BG1870,MH02BG1870,-0.9525,173.4
+trocr_training_data/crops/kaggle_License (457)_0.jpg,DL3CBA2003,DL3CBA2003,-0.9388,182.1
+trocr_training_data/crops/kaggle_License (458)_0.jpg,DL3CBA2003,DL3CBA2003,-0.9388,166.8
+trocr_training_data/crops/kaggle_License (459)_0.jpg,KA18M7152,KA18M7152,-3.4443,160.0
+trocr_training_data/crops/kaggle_License (46)_0.jpg,ML04FA6281,MH02AFA1628,-36.8834,184.0
+trocr_training_data/crops/kaggle_License (460)_0.jpg,KA18M7152,KA18M7152,-3.4443,164.0
+trocr_training_data/crops/kaggle_License (461)_0.jpg,WB06D1010,WB06D1010,-3.1274,190.6
+trocr_training_data/crops/kaggle_License (462)_0.jpg,WB06D1010,WB06D1010,-3.1274,187.3
+trocr_training_data/crops/kaggle_License (467)_0.jpg,WB06E0652,WB06E0652,-1.3993,171.3
+trocr_training_data/crops/kaggle_License (468)_0.jpg,WB06E0652,WB06E0652,-1.3993,168.6
+trocr_training_data/crops/kaggle_License (469)_0.jpg,DL7CL4506,DL7CL4506,-0.1354,165.0
+trocr_training_data/crops/kaggle_License (47)_0.jpg,MH04FA6281,MH04FAF1028,-39.5835,183.4
+trocr_training_data/crops/kaggle_License (470)_0.jpg,DL7CL4506,DL7CL4506,-0.1354,154.8
+trocr_training_data/crops/kaggle_License (471)_0.jpg,DL8CT7939,DL8CTT7939,-4.7579,160.1
+trocr_training_data/crops/kaggle_License (472)_0.jpg,DL8CT7939,DL8CTT7939,-4.7579,163.1
+trocr_training_data/crops/kaggle_License (473)_0.jpg,DL1OCA1436,DL10CA1436,-6.9574,179.7
+trocr_training_data/crops/kaggle_License (474)_0.jpg,DL1OCA1436,DL10CA1436,-6.9574,176.6
+trocr_training_data/crops/kaggle_License (475)_0.jpg,DL8CAA3557,DL8CAA3557,-1.3405,173.9
+trocr_training_data/crops/kaggle_License (476)_0.jpg,DL8CAA3557,DL8CAA3557,-1.3405,166.2
+trocr_training_data/crops/kaggle_License (477)_0.jpg,MH02BG986,MH02BG986,-1.1547,174.8
+trocr_training_data/crops/kaggle_License (478)_0.jpg,MH02BG986,MH02BG986,-1.1547,176.3
+trocr_training_data/crops/kaggle_License (479)_0.jpg,HR26BH9054,HR26BH9054,-0.3145,180.4
+trocr_training_data/crops/kaggle_License (48)_0.jpg,MH04FA6281,MH04FAF1028,-39.5835,183.1
+trocr_training_data/crops/kaggle_License (480)_0.jpg,HR26BH9054,HR26BH9054,-0.3145,217.5
+trocr_training_data/crops/kaggle_License (481)_0.jpg,GJ1KD8610,GJ2KCD3610,-23.1369,178.6
+trocr_training_data/crops/kaggle_License (482)_0.jpg,GJ1KD8610,GJ2KCD3610,-23.1369,168.0
+trocr_training_data/crops/kaggle_License (483)_0.jpg,DL3CAP3897,DL3CAP3897,-0.7651,206.5
+trocr_training_data/crops/kaggle_License (484)_0.jpg,DL3CAP3897,DL3CAP3897,-0.7651,184.5
+trocr_training_data/crops/kaggle_License (485)_0.jpg,MH12ET8442,MH12ET8442,-0.1138,174.6
+trocr_training_data/crops/kaggle_License (486)_0.jpg,MH12ET8442,MH12ET8442,-0.1138,172.0
+trocr_training_data/crops/kaggle_License (487)_0.jpg,MH01MA0077,MH01MA0077,-2.7024,194.8
+trocr_training_data/crops/kaggle_License (488)_0.jpg,MH01MA0077,MH01MA0077,-2.7024,193.9
+trocr_training_data/crops/kaggle_License (489)_0.jpg,MH12ET8673,MH12ET8673,-0.2357,173.3
+trocr_training_data/crops/kaggle_License (49)_0.jpg,MH04FA6281,MH20AFA6281,-27.8845,180.5
+trocr_training_data/crops/kaggle_License (490)_0.jpg,MH12ET8673,MH12ET8673,-0.2357,182.6
+trocr_training_data/crops/kaggle_License (491)_0.jpg,GJ1KR6242,GJ15KR6242,-16.2583,165.5
+trocr_training_data/crops/kaggle_License (492)_0.jpg,GJ1KR6242,GJ15KR6242,-16.2583,169.4
+trocr_training_data/crops/kaggle_License (493)_0.jpg,KL07BU5237,KL07BU5237,-1.1862,172.6
+trocr_training_data/crops/kaggle_License (494)_0.jpg,KL07BU5237,KL07BU5237,-1.1862,186.3
+trocr_training_data/crops/kaggle_License (495)_0.jpg,KA05ML1639,KA05ML1639,-0.3157,175.3
+trocr_training_data/crops/kaggle_License (496)_0.jpg,KA05ML1639,KA05ML1639,-0.3157,184.0
+trocr_training_data/crops/kaggle_License (497)_0.jpg,MH43AN0604,MH43ANO604,-7.4745,190.1
+trocr_training_data/crops/kaggle_License (498)_0.jpg,MH43AN0604,MH43ANO604,-7.4745,187.5
+trocr_training_data/crops/kaggle_License (499)_0.jpg,DL8CA2242,DL8CAA2242,-4.1318,182.9
+trocr_training_data/crops/kaggle_License (5)_0.jpg,KA1MO1968,HR5NO1968,-10.1540,174.0
+trocr_training_data/crops/kaggle_License (50)_0.jpg,MH04FA6281,MH20AFA6281,-27.8845,201.4
+trocr_training_data/crops/kaggle_License (500)_0.jpg,DL8CA2242,DL8CAA2242,-4.1318,192.0
+trocr_training_data/crops/kaggle_License (501)_0.jpg,DL7CL7834,DL7CL7834,-0.1376,148.2
+trocr_training_data/crops/kaggle_License (502)_0.jpg,DL7CL7834,DL7CL7834,-0.1376,154.8
+trocr_training_data/crops/kaggle_License (503)_0.jpg,GJ1KM781,GJ1KM781,-1.8522,158.9
+trocr_training_data/crops/kaggle_License (504)_0.jpg,GJ1KM781,GJ1KM781,-1.8522,158.1
+trocr_training_data/crops/kaggle_License (505)_0.jpg,MH01BB1124,MH01BB1124,-7.6059,184.0
+trocr_training_data/crops/kaggle_License (506)_0.jpg,MH01BB1124,MH01BB1124,-7.6059,181.4
+trocr_training_data/crops/kaggle_License (507)_0.jpg,AP09CR2399,AP09CR2399,-0.3973,174.0
+trocr_training_data/crops/kaggle_License (508)_0.jpg,AP09CR2399,AP09CR2399,-0.3973,176.9
+trocr_training_data/crops/kaggle_License (509)_0.jpg,AP09CQ1681,AP09CQ1681,-0.2402,169.8
+trocr_training_data/crops/kaggle_License (51)_0.jpg,DL13C2618,DL13C2678,-3.0092,159.2
+trocr_training_data/crops/kaggle_License (510)_0.jpg,AP09CQ1681,AP09CQ1681,-0.2402,177.3
+trocr_training_data/crops/kaggle_License (511)_0.jpg,KL05AE3553,KL05AE3553,-0.1229,167.0
+trocr_training_data/crops/kaggle_License (512)_0.jpg,KL05AE3553,KL05AE3553,-0.1229,169.5
+trocr_training_data/crops/kaggle_License (513)_0.jpg,KL05AE3553,KL05AE3553,-0.4680,181.6
+trocr_training_data/crops/kaggle_License (514)_0.jpg,KL05AE3553,KL05AE3553,-0.4680,177.4
+trocr_training_data/crops/kaggle_License (515)_0.jpg,TN02FB9300,TN02RB9900,-5.6793,164.3
+trocr_training_data/crops/kaggle_License (516)_0.jpg,TN02FB9300,TN02RB9900,-5.6793,168.7
+trocr_training_data/crops/kaggle_License (517)_0.jpg,TN02RB9900,TN02AB9900,-4.4091,164.2
+trocr_training_data/crops/kaggle_License (518)_0.jpg,TN02RB9900,TN02AB9900,-4.4091,170.4
+trocr_training_data/crops/kaggle_License (519)_0.jpg,MH12FU8015,MH32FU8015,-14.1292,173.9
+trocr_training_data/crops/kaggle_License (52)_0.jpg,DL13C2618,DL13C2678,-3.0092,155.6
+trocr_training_data/crops/kaggle_License (520)_0.jpg,MH12FU8015,MH32FU8015,-14.1292,171.4
+trocr_training_data/crops/kaggle_License (521)_0.jpg,MH01AH4041,MH01AH4041,-0.8892,171.4
+trocr_training_data/crops/kaggle_License (522)_0.jpg,MH01AH4041,MH01AH4041,-0.8892,170.4
+trocr_training_data/crops/kaggle_License (523)_0.jpg,MH01AE4258,MH01AE4256,-4.3826,170.0
+trocr_training_data/crops/kaggle_License (524)_0.jpg,MH01AE4258,MH01AE4256,-4.3826,178.7
+trocr_training_data/crops/kaggle_License (525)_0.jpg,MH14BX7173,MH14MBX7173,-22.7290,176.2
+trocr_training_data/crops/kaggle_License (526)_0.jpg,MH14BX7173,MH14MBX7173,-22.7290,176.3
+trocr_training_data/crops/kaggle_License (527)_0.jpg,MH01AH7496,MH01AH7496,-1.0845,178.5
+trocr_training_data/crops/kaggle_License (528)_0.jpg,MH01AH7496,MH01AH7496,-1.0845,173.4
+trocr_training_data/crops/kaggle_License (529)_0.jpg,DL4CAJ0769,DL4CAJ0769,-1.7028,152.7
+trocr_training_data/crops/kaggle_License (53)_0.jpg,AP10AZ1099,AP10AZ1099,-0.5325,171.5
+trocr_training_data/crops/kaggle_License (530)_0.jpg,DL4CAJ0769,DL4CAJ0769,-1.7028,162.8
+trocr_training_data/crops/kaggle_License (531)_0.jpg,DL4CAP3969,DL4GAP8969,-3.8478,168.5
+trocr_training_data/crops/kaggle_License (532)_0.jpg,DL4CAP3969,DL4GAP8969,-3.8478,167.2
+trocr_training_data/crops/kaggle_License (533)_0.jpg,MH03AR5479,MH03AR5479,-0.1046,176.0
+trocr_training_data/crops/kaggle_License (534)_0.jpg,MH03AR5479,MH03AR5479,-0.1046,172.1
+trocr_training_data/crops/kaggle_License (535)_0.jpg,TN06F1742,TN30GFI1742,-31.4169,178.6
+trocr_training_data/crops/kaggle_License (536)_0.jpg,TN06F1742,TN30GFI1742,-31.4169,170.9
+trocr_training_data/crops/kaggle_License (537)_0.jpg,TN06F1742,TN06PMN1742,-26.1875,180.4
+trocr_training_data/crops/kaggle_License (538)_0.jpg,TN06F1742,TN06PMN1742,-26.1875,167.1
+trocr_training_data/crops/kaggle_License (539)_0.jpg,DL2CAE5200,DL2CAE5200,-0.8786,158.4
+trocr_training_data/crops/kaggle_License (54)_0.jpg,AP10AZ1099,AP10AZ1099,-0.5325,170.0
+trocr_training_data/crops/kaggle_License (540)_0.jpg,DL2CAE5200,DL2CAE5200,-0.8786,160.4
+trocr_training_data/crops/kaggle_License (541)_0.jpg,MH03AR3037,MH03AR3037,-0.4800,181.9
+trocr_training_data/crops/kaggle_License (542)_0.jpg,MH03AR3037,MH03AR3037,-0.4800,172.9
+trocr_training_data/crops/kaggle_License (543)_0.jpg,WB06B6052,WB06B6052,-1.2211,156.3
+trocr_training_data/crops/kaggle_License (544)_0.jpg,WB06B6052,WB06B6052,-1.2211,154.8
+trocr_training_data/crops/kaggle_License (545)_0.jpg,AP09CF9994,AP09CF9994,-0.2271,180.6
+trocr_training_data/crops/kaggle_License (546)_0.jpg,AP09CF9994,AP09CF9994,-0.2271,170.5
+trocr_training_data/crops/kaggle_License (547)_0.jpg,WB2OU5823,WB20U5823,-2.4430,161.6
+trocr_training_data/crops/kaggle_License (548)_0.jpg,WB2OU5823,WB20U5823,-2.4430,163.6
+trocr_training_data/crops/kaggle_License (549)_0.jpg,TN02A0322,TN02EAJ2322,-40.7270,179.0
+trocr_training_data/crops/kaggle_License (550)_0.jpg,TN02A0322,TN02EAJ2322,-40.7270,177.7
+trocr_training_data/crops/kaggle_License (551)_0.jpg,TN02AJ0322,TN02CAL0322,-21.8027,193.7
+trocr_training_data/crops/kaggle_License (552)_0.jpg,TN02AJ0322,TN02CAL0322,-21.8027,185.9
+trocr_training_data/crops/kaggle_License (553)_0.jpg,GJ1KE1962,GJ31CKE1962,-23.0830,181.5
+trocr_training_data/crops/kaggle_License (554)_0.jpg,GJ1KE1962,GJ31CKE1962,-23.0830,179.4
+trocr_training_data/crops/kaggle_License (555)_0.jpg,DL2AM0312,DL2CAM0312,-1.0937,163.7
+trocr_training_data/crops/kaggle_License (556)_0.jpg,DL2AM0312,DL2CAM0312,-1.0937,173.4
+trocr_training_data/crops/kaggle_License (557)_0.jpg,DL4CAP4631,DL4CAP4631,-0.7328,172.2
+trocr_training_data/crops/kaggle_License (558)_0.jpg,DL4CAP4631,DL4CAP4631,-0.7328,155.5
+trocr_training_data/crops/kaggle_License (559)_0.jpg,TN07BJ8128,TN07ZBJ8128,-28.1994,180.3
+trocr_training_data/crops/kaggle_License (560)_0.jpg,TN07BJ8128,TN07ZBJ8128,-28.1994,180.7
+trocr_training_data/crops/kaggle_License (561)_0.jpg,DL2CAE9643,DL2CAE9643,-0.7079,176.9
+trocr_training_data/crops/kaggle_License (562)_0.jpg,DL2CAE9643,DL2CAE9643,-0.7079,228.6
+trocr_training_data/crops/kaggle_License (563)_0.jpg,MH03AR7455,MH03AR7455,-0.6908,215.9
+trocr_training_data/crops/kaggle_License (564)_0.jpg,MH03AR7455,MH03AR7455,-0.6908,202.0
+trocr_training_data/crops/kaggle_License (565)_0.jpg,MH02BY1576,MH02BY1576,-0.3311,192.5
+trocr_training_data/crops/kaggle_License (566)_0.jpg,MH02BY1576,MH02BY1576,-0.3311,195.8
+trocr_training_data/crops/kaggle_License (567)_0.jpg,DL7CJ6464,DL7GJ6464,-10.4685,162.0
+trocr_training_data/crops/kaggle_License (568)_0.jpg,DL7CJ6464,DL7GJ6464,-10.4685,167.0
+trocr_training_data/crops/kaggle_License (569)_0.jpg,DL3CBP0423,DL3CBP0423,-0.8604,182.3
+trocr_training_data/crops/kaggle_License (57)_0.jpg,MH27AR0665,MH27AR0665,-3.9418,196.5
+trocr_training_data/crops/kaggle_License (570)_0.jpg,DL3CBP0423,DL3CBP0423,-0.8604,171.8
+trocr_training_data/crops/kaggle_License (571)_0.jpg,MH03AR3037,MH03AR3037,-0.4002,198.3
+trocr_training_data/crops/kaggle_License (572)_0.jpg,MH03AR3037,MH03AR3037,-0.4002,195.3
+trocr_training_data/crops/kaggle_License (573)_0.jpg,GJ1HR8803,GJ1LHR8803,-20.9913,173.4
+trocr_training_data/crops/kaggle_License (574)_0.jpg,GJ1HR8803,GJ1LHR8803,-20.9913,175.8
+trocr_training_data/crops/kaggle_License (575)_0.jpg,GJ1HR8803,GJ1LHS3803,-25.2297,180.4
+trocr_training_data/crops/kaggle_License (576)_0.jpg,GJ1HR8803,GJ1LHS3803,-25.2297,175.5
+trocr_training_data/crops/kaggle_License (577)_0.jpg,GJ1HR8803,GJ3HR8803,-22.6052,175.4
+trocr_training_data/crops/kaggle_License (578)_0.jpg,GJ1HR8803,GJ3HR8803,-22.6052,163.3
+trocr_training_data/crops/kaggle_License (579)_0.jpg,KA1O04,KA04TMA1104,-20.4157,193.8
+trocr_training_data/crops/kaggle_License (58)_0.jpg,MH27AR0665,MH27AR0665,-3.9418,186.5
+trocr_training_data/crops/kaggle_License (580)_0.jpg,KA1O04,KA04TMA1104,-20.4157,183.4
+trocr_training_data/crops/kaggle_License (581)_0.jpg,KL02AE2873,KL02AE2873,-0.5987,179.9
+trocr_training_data/crops/kaggle_License (582)_0.jpg,KL02AE2873,KL02AE2873,-0.5987,182.4
+trocr_training_data/crops/kaggle_License (583)_0.jpg,GJ1KP6056,GJ11KP6056,-22.2431,175.4
+trocr_training_data/crops/kaggle_License (584)_0.jpg,GJ1KP6056,GJ11KP6056,-22.2431,173.0
+trocr_training_data/crops/kaggle_License (585)_0.jpg,AP05BY0244,AP05BY0244,-0.2061,185.2
+trocr_training_data/crops/kaggle_License (586)_0.jpg,AP05BY0244,AP05BY0244,-0.2061,178.3
+trocr_training_data/crops/kaggle_License (587)_0.jpg,CH1I30,CH13DNE1130,-35.0021,187.7
+trocr_training_data/crops/kaggle_License (588)_0.jpg,CH1I30,CH13DNE1130,-35.0021,183.7
+trocr_training_data/crops/kaggle_License (589)_0.jpg,KL45B6567,KL45B58,-14.0402,154.1
+trocr_training_data/crops/kaggle_License (590)_0.jpg,KL45B6567,KL45B58,-14.0402,152.3
+trocr_training_data/crops/kaggle_License (591)_0.jpg,MH01AE9545,MH01AE9545,-7.0748,182.5
+trocr_training_data/crops/kaggle_License (592)_0.jpg,MH01AE9545,MH01AE9545,-7.0748,175.3
+trocr_training_data/crops/kaggle_License (593)_0.jpg,TN19B3753,TN19B3753,-1.0715,165.1
+trocr_training_data/crops/kaggle_License (594)_0.jpg,TN19B3753,TN19B3753,-1.0715,162.0
+trocr_training_data/crops/kaggle_License (595)_0.jpg,GJ1KS6929,GJ11KS6929,-25.9093,156.4
+trocr_training_data/crops/kaggle_License (596)_0.jpg,GJ1KS6929,GJ11KS6929,-25.9093,169.6
+trocr_training_data/crops/kaggle_License (597)_0.jpg,GJ1KS6929,GJ1KS6929,-12.6967,168.8
+trocr_training_data/crops/kaggle_License (598)_0.jpg,GJ1KS6929,GJ1KS6929,-12.6967,166.1
+trocr_training_data/crops/kaggle_License (599)_0.jpg,GJ1KS6929,GJ10KS6929,-10.9401,180.7
+trocr_training_data/crops/kaggle_License (6)_0.jpg,KA1MO1968,HR5NO1968,-10.1540,180.4
+trocr_training_data/crops/kaggle_License (600)_0.jpg,GJ1KS6929,GJ10KS6929,-10.9401,176.3
+trocr_training_data/crops/kaggle_License (601)_0.jpg,MH02BY9142,MH02BYS1421,-6.0451,186.0
+trocr_training_data/crops/kaggle_License (602)_0.jpg,MH02BY9142,MH02BYS1421,-6.0451,187.4
+trocr_training_data/crops/kaggle_License (603)_0.jpg,MH02BY9142,MH02BY9142,-0.4715,188.7
+trocr_training_data/crops/kaggle_License (604)_0.jpg,MH02BY9142,MH02BY9142,-0.4715,172.0
+trocr_training_data/crops/kaggle_License (605)_0.jpg,TN22BS6660,TN22SBS6666,-27.6400,179.7
+trocr_training_data/crops/kaggle_License (606)_0.jpg,TN22BS6660,TN22SBS6666,-27.6400,170.9
+trocr_training_data/crops/kaggle_License (607)_0.jpg,MH43V9267,MH43V9267,-1.3278,167.5
+trocr_training_data/crops/kaggle_License (608)_0.jpg,MH43V9267,MH43V9267,-1.3278,162.1
+trocr_training_data/crops/kaggle_License (609)_0.jpg,DL2CAR2985,DL2CAR2985,-1.3794,169.0
+trocr_training_data/crops/kaggle_License (61)_0.jpg,BR34A06,BR03A06,-24.6732,156.7
+trocr_training_data/crops/kaggle_License (610)_0.jpg,DL2CAR2985,DL2CAR2985,-1.3794,163.2
+trocr_training_data/crops/kaggle_License (611)_0.jpg,AP28DN6507,AP28DN6507,-2.3579,165.9
+trocr_training_data/crops/kaggle_License (612)_0.jpg,AP28DN6507,AP28DN6507,-2.3579,175.3
+trocr_training_data/crops/kaggle_License (613)_0.jpg,TN07BF5202,TN07BBF5202,-32.3202,175.8
+trocr_training_data/crops/kaggle_License (614)_0.jpg,TN07BF5202,TN07BBF5202,-32.3202,179.3
+trocr_training_data/crops/kaggle_License (615)_0.jpg,MH12GR709,MH32IGR1709,-17.8015,185.3
+trocr_training_data/crops/kaggle_License (616)_0.jpg,MH12GR709,MH32IGR1709,-17.8015,187.6
+trocr_training_data/crops/kaggle_License (617)_0.jpg,MH12GR709,MH12GR1709,-8.8090,185.2
+trocr_training_data/crops/kaggle_License (618)_0.jpg,MH12GR709,MH12GR1709,-8.8090,165.5
+trocr_training_data/crops/kaggle_License (619)_0.jpg,MH46N4474,MH46N4474,-0.9365,154.8
+trocr_training_data/crops/kaggle_License (62)_0.jpg,BR34A06,BR03A06,-24.6732,154.9
+trocr_training_data/crops/kaggle_License (620)_0.jpg,MH46N4474,MH46N4474,-0.9365,160.6
+trocr_training_data/crops/kaggle_License (621)_0.jpg,AP24AP7089,AP24AP7089,-0.0571,178.4
+trocr_training_data/crops/kaggle_License (622)_0.jpg,AP24AP7089,AP24AP7089,-0.0571,170.7
+trocr_training_data/crops/kaggle_License (623)_0.jpg,TN02AK3898,TN02AAK0389,-35.9889,179.3
+trocr_training_data/crops/kaggle_License (624)_0.jpg,TN02AK3898,TN02AAK0389,-35.9889,183.2
+trocr_training_data/crops/kaggle_License (625)_0.jpg,DL7CL4589,DL7CL4589,-0.0927,181.5
+trocr_training_data/crops/kaggle_License (626)_0.jpg,DL7CL4589,DL7CL4589,-0.0927,163.2
+trocr_training_data/crops/kaggle_License (63)_0.jpg,MH15CT4851,MH15CT4851,-1.1036,167.0
+trocr_training_data/crops/kaggle_License (630)_0.jpg,CH93O3,BR19J03,-26.4836,155.5
+trocr_training_data/crops/kaggle_License (631)_0.jpg,MH02BY3240,MH02LBY3240,-23.5349,177.7
+trocr_training_data/crops/kaggle_License (632)_0.jpg,MH02BY3240,MH02LBY3240,-23.5349,195.5
+trocr_training_data/crops/kaggle_License (633)_0.jpg,DL1OCA5229,DL10CA5229,-0.6731,180.0
+trocr_training_data/crops/kaggle_License (634)_0.jpg,DL1OCA5229,DL10CA5229,-0.6731,182.5
+trocr_training_data/crops/kaggle_License (635)_0.jpg,TN02AL7695,TN02AAL7695,-26.7310,177.5
+trocr_training_data/crops/kaggle_License (636)_0.jpg,TN02AL7695,TN02AAL7695,-26.7310,186.2
+trocr_training_data/crops/kaggle_License (637)_0.jpg,DL8CS7073,DL8CS7073,-0.6245,169.1
+trocr_training_data/crops/kaggle_License (638)_0.jpg,DL8CS7073,DL8CS7073,-0.6245,167.4
+trocr_training_data/crops/kaggle_License (639)_0.jpg,TN01AR4483,TN01CAR4448,-30.9188,277.4
+trocr_training_data/crops/kaggle_License (64)_0.jpg,MH15CT4851,MH15CT4851,-1.1036,162.5
+trocr_training_data/crops/kaggle_License (640)_0.jpg,TN01AR4483,TN01CAR4448,-30.9188,179.5
+trocr_training_data/crops/kaggle_License (641)_0.jpg,GJ1KC9974,GJ11KCJ9974,-16.7892,174.6
+trocr_training_data/crops/kaggle_License (642)_0.jpg,GJ1KC9974,GJ11KCJ9974,-16.7892,188.0
+trocr_training_data/crops/kaggle_License (643)_0.jpg,MH06AZ9999,MH06AZA2999,-25.4019,179.2
+trocr_training_data/crops/kaggle_License (644)_0.jpg,MH06AZ9999,MH06AZA2999,-25.4019,176.1
+trocr_training_data/crops/kaggle_License (645)_0.jpg,HR29AA3004,HR29AA3004,-0.5829,174.6
+trocr_training_data/crops/kaggle_License (646)_0.jpg,HR29AA3004,HR29AA3004,-0.5829,164.6
+trocr_training_data/crops/kaggle_License (647)_0.jpg,MH12V8947,MH32GV6694,-24.5475,171.8
+trocr_training_data/crops/kaggle_License (648)_0.jpg,MH12V8947,MH32GV6694,-24.5475,166.2
+trocr_training_data/crops/kaggle_License (649)_0.jpg,UP16AA9755,UP16AA9755,-0.3162,170.5
+trocr_training_data/crops/kaggle_License (65)_0.jpg,MH02BP5688,MH02BP5068,-12.0542,160.2
+trocr_training_data/crops/kaggle_License (650)_0.jpg,UP16AA9755,UP16AA9755,-0.3162,167.5
+trocr_training_data/crops/kaggle_License (651)_0.jpg,TN10RM5254,TN10RM5254,-5.6324,174.9
+trocr_training_data/crops/kaggle_License (652)_0.jpg,TN10RM5254,TN10RM5254,-5.6324,176.3
+trocr_training_data/crops/kaggle_License (653)_0.jpg,MH02BT4600,MH02BT4600,-0.3821,170.0
+trocr_training_data/crops/kaggle_License (654)_0.jpg,MH02BT4600,MH02BT4600,-0.3821,176.7
+trocr_training_data/crops/kaggle_License (655)_0.jpg,WB06D1256,WB06D1256,-2.1848,160.7
+trocr_training_data/crops/kaggle_License (656)_0.jpg,WB06D1256,WB06D1256,-2.1848,166.0
+trocr_training_data/crops/kaggle_License (657)_0.jpg,MH14DX0585,MH14CDX0585,-23.4029,177.9
+trocr_training_data/crops/kaggle_License (658)_0.jpg,MH14DX0585,MH14CDX0585,-23.4029,185.1
+trocr_training_data/crops/kaggle_License (659)_0.jpg,MH04EX5888,MH04TEX2588,-29.2502,191.6
+trocr_training_data/crops/kaggle_License (66)_0.jpg,MH02BP5688,MH02BP5068,-12.0542,176.4
+trocr_training_data/crops/kaggle_License (660)_0.jpg,MH04EX5888,MH04TEX2588,-29.2502,180.6
+trocr_training_data/crops/kaggle_License (661)_0.jpg,MH05AX8009,MH05AX8009,-0.1030,168.6
+trocr_training_data/crops/kaggle_License (662)_0.jpg,MH05AX8009,MH05AX8009,-0.1030,165.5
+trocr_training_data/crops/kaggle_License (663)_0.jpg,TN04AD9185,TN04AD9185,-0.4151,173.7
+trocr_training_data/crops/kaggle_License (664)_0.jpg,TN04AD9185,TN04AD9185,-0.4151,180.8
+trocr_training_data/crops/kaggle_License (665)_0.jpg,DL2CAR2636,DL2CAR2636,-0.6463,169.1
+trocr_training_data/crops/kaggle_License (666)_0.jpg,DL2CAR2636,DL2CAR2636,-0.6463,161.0
+trocr_training_data/crops/kaggle_License (667)_0.jpg,DL10CA4752,DL10CA4752,-2.3606,177.7
+trocr_training_data/crops/kaggle_License (668)_0.jpg,DL10CA4752,DL10CA4752,-2.3606,175.8
+trocr_training_data/crops/kaggle_License (669)_0.jpg,TN10AF1638,TN10AF1638,-0.8907,158.7
+trocr_training_data/crops/kaggle_License (67)_0.jpg,GJ18BA5429,GJ18BA5429,-1.8770,173.5
+trocr_training_data/crops/kaggle_License (670)_0.jpg,TN10AF1638,TN10AF1638,-0.8907,162.4
+trocr_training_data/crops/kaggle_License (671)_0.jpg,TN10AF1638,TN10AF1638,-0.3769,161.1
+trocr_training_data/crops/kaggle_License (672)_0.jpg,TN10AF1638,TN10AF1638,-0.3769,178.6
+trocr_training_data/crops/kaggle_License (673)_0.jpg,TN10AF1638,TN10AF1638,-0.4427,178.2
+trocr_training_data/crops/kaggle_License (674)_0.jpg,TN10AF1638,TN10AF1638,-0.4427,181.5
+trocr_training_data/crops/kaggle_License (675)_0.jpg,TN10AF1638,TN10AF1638,-0.2403,177.4
+trocr_training_data/crops/kaggle_License (676)_0.jpg,TN10AF1638,TN10AF1638,-0.2403,163.1
+trocr_training_data/crops/kaggle_License (677)_0.jpg,AP10BB4320,AP10BB4320,-0.1872,160.4
+trocr_training_data/crops/kaggle_License (678)_0.jpg,AP10BB4320,AP10BB4320,-0.1872,153.8
+trocr_training_data/crops/kaggle_License (679)_0.jpg,WB06C9765,WB06C9765,-1.7981,146.6
+trocr_training_data/crops/kaggle_License (68)_0.jpg,GJ18BA5429,GJ18BA5429,-1.8770,165.2
+trocr_training_data/crops/kaggle_License (680)_0.jpg,WB06C9765,WB06C9765,-1.7981,141.0
+trocr_training_data/crops/kaggle_License (681)_0.jpg,WB06C9765,WB06C9765,-1.1342,137.4
+trocr_training_data/crops/kaggle_License (682)_0.jpg,WB06C9765,WB06C9765,-1.1342,145.0
+trocr_training_data/crops/kaggle_License (683)_0.jpg,MH14BX2323,MH14BX2323,-0.2849,166.3
+trocr_training_data/crops/kaggle_License (684)_0.jpg,MH14BX2323,MH14BX2323,-0.2849,166.4
+trocr_training_data/crops/kaggle_License (685)_0.jpg,MH12HV1731,MH12HV1735,-6.8395,159.5
+trocr_training_data/crops/kaggle_License (686)_0.jpg,MH12HV1731,MH12HV1735,-6.8395,161.0
+trocr_training_data/crops/kaggle_License (687)_0.jpg,MH12HV1735,MH32LHV1735,-19.4379,165.1
+trocr_training_data/crops/kaggle_License (688)_0.jpg,MH12HV1735,MH32LHV1735,-19.4379,172.0
+trocr_training_data/crops/kaggle_License (689)_0.jpg,TN02AV6916,TN02AAV6916,-21.6193,176.8
+trocr_training_data/crops/kaggle_License (69)_0.jpg,MH04EF8726,MH04EF8726,-0.7638,163.3
+trocr_training_data/crops/kaggle_License (690)_0.jpg,TN02AV6916,TN02AAV6916,-21.6193,169.7
+trocr_training_data/crops/kaggle_License (691)_0.jpg,TN02AV6916,TN02AV6916,-24.6740,168.0
+trocr_training_data/crops/kaggle_License (692)_0.jpg,TN02AV6916,TN02AV6916,-24.6740,164.8
+trocr_training_data/crops/kaggle_License (693)_0.jpg,MH01AX4488,MH20LAX4488,-12.8505,187.1
+trocr_training_data/crops/kaggle_License (694)_0.jpg,MH01AX4488,MH20LAX4488,-12.8505,172.9
+trocr_training_data/crops/kaggle_License (695)_0.jpg,WB02AE3951,WB02AE395,-4.5301,156.8
+trocr_training_data/crops/kaggle_License (696)_0.jpg,WB02AE3951,WB02AE395,-4.5301,169.7
+trocr_training_data/crops/kaggle_License (697)_0.jpg,MH12FK3500,MH12FK3500,-0.5097,163.2
+trocr_training_data/crops/kaggle_License (698)_0.jpg,MH12FK3500,MH12FK3500,-0.5097,162.8
+trocr_training_data/crops/kaggle_License (699)_0.jpg,MH12GK4908,MH32GK4908,-17.2039,164.9
+trocr_training_data/crops/kaggle_License (7)_0.jpg,HR26BG0383,HR26BG0383,-0.0370,174.9
+trocr_training_data/crops/kaggle_License (70)_0.jpg,MH04EF8726,MH04EF8726,-0.7638,163.6
+trocr_training_data/crops/kaggle_License (700)_0.jpg,MH12GK4908,MH32GK4908,-17.2039,165.7
+trocr_training_data/crops/kaggle_License (701)_0.jpg,DL12CE2720,DL12CE2720,-0.9351,168.6
+trocr_training_data/crops/kaggle_License (702)_0.jpg,DL12CE2720,DL12CE2720,-0.9351,167.0
+trocr_training_data/crops/kaggle_License (703)_0.jpg,GJ27K5210,GJ27JZZ5210,-22.8887,181.7
+trocr_training_data/crops/kaggle_License (704)_0.jpg,GJ27K5210,GJ27JZZ5210,-22.8887,179.9
+trocr_training_data/crops/kaggle_License (705)_0.jpg,MH46N1822,MH46N1822,-3.4423,163.6
+trocr_training_data/crops/kaggle_License (706)_0.jpg,MH46N1822,MH46N1822,-3.4423,181.4
+trocr_training_data/crops/kaggle_License (709)_0.jpg,WB06H2315,WB06H2315,-5.2988,153.9
+trocr_training_data/crops/kaggle_License (71)_0.jpg,MH04EF8726,MH04EF8726,-1.3111,179.9
+trocr_training_data/crops/kaggle_License (710)_0.jpg,WB06H2315,WB06H2315,-5.2988,161.5
+trocr_training_data/crops/kaggle_License (711)_0.jpg,MH12GV5892,MH12AGV6892,-17.7007,196.2
+trocr_training_data/crops/kaggle_License (712)_0.jpg,MH12GV5892,MH12AGV6892,-17.7007,208.6
+trocr_training_data/crops/kaggle_License (713)_0.jpg,MH12GV5892,MH12GV5892,-5.6768,173.0
+trocr_training_data/crops/kaggle_License (714)_0.jpg,MH12GV5892,MH12GV5892,-5.6768,163.9
+trocr_training_data/crops/kaggle_License (715)_0.jpg,TN10AF1638,TN10AF1638,-5.4347,166.1
+trocr_training_data/crops/kaggle_License (716)_0.jpg,TN10AF1638,TN10AF1638,-5.4347,174.2
+trocr_training_data/crops/kaggle_License (717)_0.jpg,MN04DR934,NL04DR9934,-22.5643,170.5
+trocr_training_data/crops/kaggle_License (718)_0.jpg,MN04DR934,NL04DR9934,-22.5643,168.0
+trocr_training_data/crops/kaggle_License (719)_0.jpg,AP1OAL1720,AP10AL1720,-8.4757,179.3
+trocr_training_data/crops/kaggle_License (72)_0.jpg,MH04EF8726,MH04EF8726,-1.3111,172.2
+trocr_training_data/crops/kaggle_License (720)_0.jpg,AP1OAL1720,AP10AL1720,-8.4757,177.6
+trocr_training_data/crops/kaggle_License (721)_0.jpg,MH03AM4625,MH03AM4625,-2.1708,172.9
+trocr_training_data/crops/kaggle_License (722)_0.jpg,MH03AM4625,MH03AM4625,-2.1708,167.8
+trocr_training_data/crops/kaggle_License (725)_0.jpg,DL2CAM7746,DL2CAM7746,-1.1436,163.7
+trocr_training_data/crops/kaggle_License (726)_0.jpg,DL2CAM7746,DL2CAM7746,-1.1436,167.3
+trocr_training_data/crops/kaggle_License (727)_0.jpg,DL2CAM7746,DL2CAM7746,-0.7713,215.7
+trocr_training_data/crops/kaggle_License (728)_0.jpg,DL2CAM7746,DL2CAM7746,-0.7713,312.4
+trocr_training_data/crops/kaggle_License (729)_0.jpg,MH12EM9358,MH12EMA9358,-20.0340,240.8
+trocr_training_data/crops/kaggle_License (73)_0.jpg,PB10DN2421,PB10DN2421,-0.1377,186.0
+trocr_training_data/crops/kaggle_License (730)_0.jpg,MH12EM9358,MH12EMA9358,-20.0340,179.5
+trocr_training_data/crops/kaggle_License (731)_0.jpg,DL8CAA2668,DL8CAA2668,-0.8311,204.4
+trocr_training_data/crops/kaggle_License (732)_0.jpg,DL8CAA2668,DL8CAA2668,-0.8311,169.6
+trocr_training_data/crops/kaggle_License (733)_0.jpg,AP10AP9486,AP10AP9486,-0.1589,170.0
+trocr_training_data/crops/kaggle_License (734)_0.jpg,AP10AP9486,AP10AP9486,-0.1589,176.7
+trocr_training_data/crops/kaggle_License (735)_0.jpg,MH04DR6768,MH04HDR6768,-15.5785,193.5
+trocr_training_data/crops/kaggle_License (736)_0.jpg,MH04DR6768,MH04HDR6768,-15.5785,192.1
+trocr_training_data/crops/kaggle_License (737)_0.jpg,MH04DR6768,MH04HDR6768,-14.0275,192.5
+trocr_training_data/crops/kaggle_License (738)_0.jpg,MH04DR6768,MH04HDR6768,-14.0275,180.7
+trocr_training_data/crops/kaggle_License (739)_0.jpg,DL10CD7259,DL10CD7259,-3.7576,161.3
+trocr_training_data/crops/kaggle_License (74)_0.jpg,PB10DN2421,PB10DN2421,-0.1377,180.1
+trocr_training_data/crops/kaggle_License (740)_0.jpg,DL10CD7259,DL10CD7259,-3.7576,176.0
+trocr_training_data/crops/kaggle_License (741)_0.jpg,DL10CD7259,DL10CD7259,-2.1383,183.1
+trocr_training_data/crops/kaggle_License (742)_0.jpg,DL10CD7259,DL10CD7259,-2.1383,170.9
+trocr_training_data/crops/kaggle_License (743)_0.jpg,MH12DS817,MH32NDS4817,-29.1068,173.6
+trocr_training_data/crops/kaggle_License (744)_0.jpg,MH12DS817,MH32NDS4817,-29.1068,203.6
+trocr_training_data/crops/kaggle_License (745)_0.jpg,MH12DS8171,MH32ADS2817,-32.4363,376.6
+trocr_training_data/crops/kaggle_License (746)_0.jpg,MH12DS8171,MH32ADS2817,-32.4363,191.1
+trocr_training_data/crops/kaggle_License (747)_0.jpg,MH12DS8171,MH32ADS2817,-31.9182,186.1
+trocr_training_data/crops/kaggle_License (748)_0.jpg,MH12DS8171,MH32ADS2817,-31.9182,188.9
+trocr_training_data/crops/kaggle_License (749)_0.jpg,AP09BH8702,AP09BH8702,-0.3393,162.9
+trocr_training_data/crops/kaggle_License (75)_0.jpg,WB06F5364,WB06F5364,-2.5372,160.2
+trocr_training_data/crops/kaggle_License (750)_0.jpg,AP09BH8702,AP09BH8702,-0.3393,160.4
+trocr_training_data/crops/kaggle_License (751)_0.jpg,DL3CAL3739,DL3CAL3739,-0.6375,166.4
+trocr_training_data/crops/kaggle_License (752)_0.jpg,DL3CAL3739,DL3CAL3739,-0.6375,174.5
+trocr_training_data/crops/kaggle_License (753)_0.jpg,MH04BY4318,MH04BY4318,-0.9512,166.8
+trocr_training_data/crops/kaggle_License (754)_0.jpg,MH04BY4318,MH04BY4318,-0.9512,166.8
+trocr_training_data/crops/kaggle_License (755)_0.jpg,DL3CBQ0799,DL3CBQ0799,-3.0803,170.5
+trocr_training_data/crops/kaggle_License (756)_0.jpg,DL3CBQ0799,DL3CBQ0799,-3.0803,174.8
+trocr_training_data/crops/kaggle_License (757)_0.jpg,DL7CP0206,DL7CP0206,-3.0949,172.9
+trocr_training_data/crops/kaggle_License (758)_0.jpg,DL7CP0206,DL7CP0206,-3.0949,170.6
+trocr_training_data/crops/kaggle_License (759)_0.jpg,WB47E6,BR47ZA1111,-38.6499,167.9
+trocr_training_data/crops/kaggle_License (76)_0.jpg,WB06F5364,WB06F5364,-2.5372,171.7
+trocr_training_data/crops/kaggle_License (760)_0.jpg,WB47E6,BR47ZA1111,-38.6499,179.0
+trocr_training_data/crops/kaggle_License (761)_0.jpg,TN02AD0613,TN02AD0613,-1.5914,188.0
+trocr_training_data/crops/kaggle_License (762)_0.jpg,TN02AD0613,TN02AD0613,-1.5914,192.7
+trocr_training_data/crops/kaggle_License (763)_0.jpg,TN07BB1423,TN07BB1423,-0.3063,175.0
+trocr_training_data/crops/kaggle_License (764)_0.jpg,TN07BB1423,TN07BB1423,-0.3063,170.3
+trocr_training_data/crops/kaggle_License (765)_0.jpg,HR26AQ2766,HR26AQ2766,-0.7105,165.4
+trocr_training_data/crops/kaggle_License (766)_0.jpg,HR26AQ2766,HR26AQ2766,-0.7105,167.4
+trocr_training_data/crops/kaggle_License (767)_0.jpg,HR26AK5022,HR26AK5022,-0.0259,178.2
+trocr_training_data/crops/kaggle_License (768)_0.jpg,HR26AK5022,HR26AK5022,-0.0259,182.2
+trocr_training_data/crops/kaggle_License (769)_0.jpg,DL7CJ3540,DL7CJ3540,-1.4632,169.6
+trocr_training_data/crops/kaggle_License (77)_0.jpg,MH04FF4440,MH04FFF4440,-9.1827,184.0
+trocr_training_data/crops/kaggle_License (770)_0.jpg,DL7CJ3540,DL7CJ3540,-1.4632,165.2
+trocr_training_data/crops/kaggle_License (771)_0.jpg,AN76O5,AR76O5005,-38.9457,151.1
+trocr_training_data/crops/kaggle_License (772)_0.jpg,AN76O5,AR76O5005,-38.9457,154.3
+trocr_training_data/crops/kaggle_License (773)_0.jpg,MH03Z4583,MH03MMI4583,-26.6544,176.5
+trocr_training_data/crops/kaggle_License (774)_0.jpg,MH03Z4583,MH03MMI4583,-26.6544,172.9
+trocr_training_data/crops/kaggle_License (775)_0.jpg,MH04BQ6905,MH04BQ6905,-6.1632,180.4
+trocr_training_data/crops/kaggle_License (776)_0.jpg,MH04BQ6905,MH04BQ6905,-6.1632,190.0
+trocr_training_data/crops/kaggle_License (777)_0.jpg,WB2L4997,WB22A997,-19.2028,173.9
+trocr_training_data/crops/kaggle_License (778)_0.jpg,WB2L4997,WB22A997,-19.2028,177.8
+trocr_training_data/crops/kaggle_License (779)_0.jpg,AP10AK5807,AP10AK5807,-0.0367,201.9
+trocr_training_data/crops/kaggle_License (78)_0.jpg,MH04FF4440,MH04FFF4440,-9.1827,185.8
+trocr_training_data/crops/kaggle_License (780)_0.jpg,AP10AK5807,AP10AK5807,-0.0367,203.6
+trocr_training_data/crops/kaggle_License (781)_0.jpg,UP16AN0179,UP16AN0179,-0.1865,202.8
+trocr_training_data/crops/kaggle_License (782)_0.jpg,UP16AN0179,UP16AN0179,-0.1865,233.7
+trocr_training_data/crops/kaggle_License (783)_0.jpg,TR6G34,TG63ANT1000,-42.1071,216.9
+trocr_training_data/crops/kaggle_License (784)_0.jpg,TR6G34,TG63ANT1000,-42.1071,201.2
+trocr_training_data/crops/kaggle_License (785)_0.jpg,DL8CS4926,DL8CS4926,-0.2113,170.5
+trocr_training_data/crops/kaggle_License (786)_0.jpg,DL8CS4926,DL8CS4926,-0.2113,162.9
+trocr_training_data/crops/kaggle_License (787)_0.jpg,UP16P5702,UP16P5702,-1.1086,181.1
+trocr_training_data/crops/kaggle_License (788)_0.jpg,UP16P5702,UP16P5702,-1.1086,166.9
+trocr_training_data/crops/kaggle_License (789)_0.jpg,UP16Q8002,UP16Q8002,-1.2020,172.4
+trocr_training_data/crops/kaggle_License (79)_0.jpg,MH43AN4685,MH43AM4685,-3.4503,177.0
+trocr_training_data/crops/kaggle_License (790)_0.jpg,UP16Q8002,UP16Q8002,-1.2020,171.5
+trocr_training_data/crops/kaggle_License (791)_0.jpg,AP36AG8474,AP36AG8474,-1.1525,179.7
+trocr_training_data/crops/kaggle_License (792)_0.jpg,AP36AG8474,AP36AG8474,-1.1525,180.9
+trocr_training_data/crops/kaggle_License (793)_0.jpg,AS6G15,AS64X1515,-25.4728,162.4
+trocr_training_data/crops/kaggle_License (794)_0.jpg,AS6G15,AS64X1515,-25.4728,164.2
+trocr_training_data/crops/kaggle_License (795)_0.jpg,GJ1KE3786,GJ21KE3786,-23.0436,179.9
+trocr_training_data/crops/kaggle_License (796)_0.jpg,GJ1KE3786,GJ21KE3786,-23.0436,170.4
+trocr_training_data/crops/kaggle_License (797)_0.jpg,GJ1KE3785,GJ1KE3786,-8.4961,171.3
+trocr_training_data/crops/kaggle_License (798)_0.jpg,GJ1KE3785,GJ1KE3786,-8.4961,191.4
+trocr_training_data/crops/kaggle_License (799)_0.jpg,HR26BY4807,HR26BY4807,-1.3184,195.9
+trocr_training_data/crops/kaggle_License (8)_0.jpg,HR26BG0383,HR26BG0383,-0.0370,195.0
+trocr_training_data/crops/kaggle_License (80)_0.jpg,MH43AN4685,MH43AM4685,-3.4503,190.7
+trocr_training_data/crops/kaggle_License (800)_0.jpg,HR26BY4807,HR26BY4807,-1.3184,179.8
+trocr_training_data/crops/kaggle_License (801)_0.jpg,TN22CS1483,TN22CS1483,-1.3174,177.0
+trocr_training_data/crops/kaggle_License (802)_0.jpg,TN22CS1483,TN22CS1483,-1.3174,182.5
+trocr_training_data/crops/kaggle_License (803)_0.jpg,TN22CS1483,TN22CS1483,-1.4410,181.7
+trocr_training_data/crops/kaggle_License (804)_0.jpg,TN22CS1483,TN22CS1483,-1.4410,195.4
+trocr_training_data/crops/kaggle_License (805)_0.jpg,GJ1KAD1,GJ1KAB1111,-21.8037,188.8
+trocr_training_data/crops/kaggle_License (806)_0.jpg,GJ1KAD1,GJ1KAB1111,-21.8037,235.3
+trocr_training_data/crops/kaggle_License (807)_0.jpg,GJ1KC6890,GJ31CKC6890,-24.5005,203.4
+trocr_training_data/crops/kaggle_License (808)_0.jpg,GJ1KC6890,GJ31CKC6890,-24.5005,180.8
+trocr_training_data/crops/kaggle_License (809)_0.jpg,DL7CN3006,DL7CN3006,-0.8782,156.9
+trocr_training_data/crops/kaggle_License (81)_0.jpg,MH43AN4685,MH43AN4685,-5.7939,175.9
+trocr_training_data/crops/kaggle_License (810)_0.jpg,DL7CN3006,DL7CN3006,-0.8782,155.8
+trocr_training_data/crops/kaggle_License (811)_0.jpg,MH06AN3997,MH06AN3997,-0.4987,179.4
+trocr_training_data/crops/kaggle_License (812)_0.jpg,MH06AN3997,MH06AN3997,-0.4987,186.5
+trocr_training_data/crops/kaggle_License (813)_0.jpg,AP23P0123,AP23P0123,-1.4169,181.4
+trocr_training_data/crops/kaggle_License (814)_0.jpg,AP23P0123,AP23P0123,-1.4169,162.3
+trocr_training_data/crops/kaggle_License (815)_0.jpg,PB07Y5629,PB07Y5629,-0.9627,166.2
+trocr_training_data/crops/kaggle_License (816)_0.jpg,PB07Y5629,PB07Y5629,-0.9627,162.4
+trocr_training_data/crops/kaggle_License (817)_0.jpg,PB10CJ0029,PB10CJ0029,-1.6548,186.1
+trocr_training_data/crops/kaggle_License (818)_0.jpg,PB10CJ0029,PB10CJ0029,-1.6548,179.8
+trocr_training_data/crops/kaggle_License (819)_0.jpg,MH01AL5289,MH01AL5289,-1.9228,179.2
+trocr_training_data/crops/kaggle_License (82)_0.jpg,MH43AN4685,MH43AN4685,-5.7939,179.3
+trocr_training_data/crops/kaggle_License (820)_0.jpg,MH01AL5289,MH01AL5289,-1.9228,182.1
+trocr_training_data/crops/kaggle_License (821)_0.jpg,TN04AC6132,TN04AC6132,-4.6722,176.8
+trocr_training_data/crops/kaggle_License (822)_0.jpg,TN04AC6132,TN04AC6132,-4.6722,167.5
+trocr_training_data/crops/kaggle_License (823)_0.jpg,DL3CAL4640,DL3CAL4640,-0.7019,164.2
+trocr_training_data/crops/kaggle_License (824)_0.jpg,DL3CAL4640,DL3CAL4640,-0.7019,152.7
+trocr_training_data/crops/kaggle_License (825)_0.jpg,MH14CC2054,MH14CC2054,-0.3544,170.1
+trocr_training_data/crops/kaggle_License (826)_0.jpg,MH14CC2054,MH14CC2054,-0.3544,166.4
+trocr_training_data/crops/kaggle_License (827)_0.jpg,AP10AK7788,AP10AK7788,-0.9449,176.9
+trocr_training_data/crops/kaggle_License (828)_0.jpg,AP10AK7788,AP10AK7788,-0.9449,175.8
+trocr_training_data/crops/kaggle_License (829)_0.jpg,WB06A6630,WB06A6630,-1.0720,167.7
+trocr_training_data/crops/kaggle_License (83)_0.jpg,MH15CT4515,MH15CT4515,-0.2067,171.3
+trocr_training_data/crops/kaggle_License (830)_0.jpg,WB06A6630,WB06A6630,-1.0720,160.5
+trocr_training_data/crops/kaggle_License (831)_0.jpg,AP20AH2244,AP20AH2244,-0.0486,173.7
+trocr_training_data/crops/kaggle_License (832)_0.jpg,AP20AH2244,AP20AH2244,-0.0486,165.2
+trocr_training_data/crops/kaggle_License (833)_0.jpg,MH04DUB8,MH04CU6558,-7.2194,162.5
+trocr_training_data/crops/kaggle_License (834)_0.jpg,MH04DUB8,MH04CU6558,-7.2194,160.4
+trocr_training_data/crops/kaggle_License (835)_0.jpg,MH43V4129,MH43V4129,-3.2221,155.9
+trocr_training_data/crops/kaggle_License (836)_0.jpg,MH43V4129,MH43V4129,-3.2221,156.9
+trocr_training_data/crops/kaggle_License (837)_0.jpg,MH43Y4129,MH43V4129,-3.9423,158.4
+trocr_training_data/crops/kaggle_License (838)_0.jpg,MH43Y4129,MH43V4129,-3.9423,157.1
+trocr_training_data/crops/kaggle_License (839)_0.jpg,WB06F8152,WB06F8152,-1.3987,155.6
+trocr_training_data/crops/kaggle_License (84)_0.jpg,MH15CT4515,MH15CT4515,-0.2067,160.6
+trocr_training_data/crops/kaggle_License (840)_0.jpg,WB06F8152,WB06F8152,-1.3987,155.8
+trocr_training_data/crops/kaggle_License (841)_0.jpg,DL2CAD9154,DL2CAD9154,-0.7945,157.3
+trocr_training_data/crops/kaggle_License (842)_0.jpg,DL2CAD9154,DL2CAD9154,-0.7945,156.3
+trocr_training_data/crops/kaggle_License (843)_0.jpg,AP09BV4350,AP09BV4350,-0.0638,162.8
+trocr_training_data/crops/kaggle_License (844)_0.jpg,AP09BV4350,AP09BV4350,-0.0638,174.3
+trocr_training_data/crops/kaggle_License (845)_0.jpg,JH4I3,MH43A3,-13.3647,155.9
+trocr_training_data/crops/kaggle_License (846)_0.jpg,JH4I3,MH43A3,-13.3647,160.4
+trocr_training_data/crops/kaggle_License (847)_0.jpg,DL4CND3660,DL4CND3660,-0.7037,170.6
+trocr_training_data/crops/kaggle_License (848)_0.jpg,DL4CND3660,DL4CND3660,-0.7037,166.5
+trocr_training_data/crops/kaggle_License (849)_0.jpg,MH13AZ3659,MH13AZ3659,-0.3688,172.5
+trocr_training_data/crops/kaggle_License (85)_0.jpg,AP19Y1,AP10AY1179,-15.0187,165.0
+trocr_training_data/crops/kaggle_License (850)_0.jpg,MH13AZ3659,MH13AZ3659,-0.3688,163.9
+trocr_training_data/crops/kaggle_License (851)_0.jpg,TN07BZ6242,TN07BZ6242,-2.3383,165.3
+trocr_training_data/crops/kaggle_License (852)_0.jpg,TN07BZ6242,TN07BZ6242,-2.3383,160.6
+trocr_training_data/crops/kaggle_License (853)_0.jpg,PB24L2,MZ82NOT1112,-33.6607,167.6
+trocr_training_data/crops/kaggle_License (854)_0.jpg,PB24L2,MZ82NOT1112,-33.6607,170.2
+trocr_training_data/crops/kaggle_License (855)_0.jpg,PB10CE5758,PB10CE5758,-0.1815,175.1
+trocr_training_data/crops/kaggle_License (856)_0.jpg,PB10CE5758,PB10CE5758,-0.1815,176.2
+trocr_training_data/crops/kaggle_License (857)_0.jpg,AR43K1,LA54J41,-26.9352,145.7
+trocr_training_data/crops/kaggle_License (858)_0.jpg,AR43K1,LA54J41,-26.9352,145.5
+trocr_training_data/crops/kaggle_License (859)_0.jpg,MP41BC0824,MP41BC0824,-2.1493,173.8
+trocr_training_data/crops/kaggle_License (86)_0.jpg,AP19Y1,AP10AY1179,-15.0187,163.0
+trocr_training_data/crops/kaggle_License (860)_0.jpg,MP41BC0824,MP41BC0824,-2.1493,182.9
+trocr_training_data/crops/kaggle_License (861)_0.jpg,KA14G69,MP14G9,-11.5520,158.9
+trocr_training_data/crops/kaggle_License (862)_0.jpg,KA14G69,MP14G9,-11.5520,155.6
+trocr_training_data/crops/kaggle_License (863)_0.jpg,WB26K7597,WB26K7597,-0.9583,166.8
+trocr_training_data/crops/kaggle_License (864)_0.jpg,WB26K7597,WB26K7597,-0.9583,163.0
+trocr_training_data/crops/kaggle_License (865)_0.jpg,KA1A1469,MP14K1469,-17.2195,153.1
+trocr_training_data/crops/kaggle_License (866)_0.jpg,KA1A1469,MP14K1469,-17.2195,152.9
+trocr_training_data/crops/kaggle_License (867)_0.jpg,MH06BC4786,MH06BC4786,-2.5145,178.5
+trocr_training_data/crops/kaggle_License (868)_0.jpg,MH06BC4786,MH06BC4786,-2.5145,184.8
+trocr_training_data/crops/kaggle_License (869)_0.jpg,TN03J0964,TN03J0964,-1.4394,163.7
+trocr_training_data/crops/kaggle_License (87)_0.jpg,MH46P977,MH46TMW6977,-28.8286,173.0
+trocr_training_data/crops/kaggle_License (870)_0.jpg,TN03J0964,TN03J0964,-1.4394,162.9
+trocr_training_data/crops/kaggle_License (871)_0.jpg,WB16AC2063,WB16AC2063,-5.2423,178.6
+trocr_training_data/crops/kaggle_License (872)_0.jpg,WB16AC2063,WB16AC2063,-5.2423,168.5
+trocr_training_data/crops/kaggle_License (873)_0.jpg,MH12EG675,MH32LEG6756,-22.3519,172.5
+trocr_training_data/crops/kaggle_License (874)_0.jpg,MH12EG675,MH32LEG6756,-22.3519,184.5
+trocr_training_data/crops/kaggle_License (875)_0.jpg,UP14BD3465,UP14BD3465,-0.1534,168.0
+trocr_training_data/crops/kaggle_License (876)_0.jpg,UP14BD3465,UP14BD3465,-0.1534,176.9
+trocr_training_data/crops/kaggle_License (877)_0.jpg,MH14BK1918,MH14LBK1918,-15.9437,186.2
+trocr_training_data/crops/kaggle_License (878)_0.jpg,MH14BK1918,MH14LBK1918,-15.9437,182.5
+trocr_training_data/crops/kaggle_License (879)_0.jpg,MH14BK2799,MH14BK2799,-7.7413,196.0
+trocr_training_data/crops/kaggle_License (88)_0.jpg,MH46P977,MH46TMW6977,-28.8286,183.7
+trocr_training_data/crops/kaggle_License (880)_0.jpg,MH14BK2799,MH14BK2799,-7.7413,224.3
+trocr_training_data/crops/kaggle_License (881)_0.jpg,HR51AS1615,HR51AS1615,-0.2078,206.2
+trocr_training_data/crops/kaggle_License (882)_0.jpg,HR51AS1615,HR51AS1615,-0.2078,198.5
+trocr_training_data/crops/kaggle_License (883)_0.jpg,MH04DR5018,MH04DR5018,-15.2943,186.3
+trocr_training_data/crops/kaggle_License (884)_0.jpg,MH04DR5018,MH04DR5018,-15.2943,269.8
+trocr_training_data/crops/kaggle_License (885)_0.jpg,WB20Z5984,WB20Z5984,-3.5566,190.5
+trocr_training_data/crops/kaggle_License (886)_0.jpg,WB20Z5984,WB20Z5984,-3.5566,187.7
+trocr_training_data/crops/kaggle_License (887)_0.jpg,TN21AH1234,TN21AH1234,-0.3354,189.6
+trocr_training_data/crops/kaggle_License (888)_0.jpg,TN21AH1234,TN21AH1234,-0.3354,183.7
+trocr_training_data/crops/kaggle_License (889)_0.jpg,MH03AM5958,MH03AMS9598,-13.3409,181.0
+trocr_training_data/crops/kaggle_License (89)_0.jpg,MH42H3088,MH42HA2088,-30.3718,162.3
+trocr_training_data/crops/kaggle_License (890)_0.jpg,MH03AM5958,MH03AMS9598,-13.3409,200.6
+trocr_training_data/crops/kaggle_License (891)_0.jpg,MH12ET6622,MH32LET6662,-32.0257,190.9
+trocr_training_data/crops/kaggle_License (892)_0.jpg,MH12ET6622,MH32LET6662,-32.0257,188.1
+trocr_training_data/crops/kaggle_License (893)_0.jpg,DL3CAS1315,DL3CAS1315,-4.0215,194.3
+trocr_training_data/crops/kaggle_License (894)_0.jpg,DL3CAS1315,DL3CAS1315,-4.0215,180.6
+trocr_training_data/crops/kaggle_License (895)_0.jpg,MH1AW5893,MH11AW5983,-1.1290,177.7
+trocr_training_data/crops/kaggle_License (896)_0.jpg,MH1AW5893,MH11AW5983,-1.1290,187.9
+trocr_training_data/crops/kaggle_License (897)_0.jpg,MH12ET7866,MH32AET7866,-23.6705,180.6
+trocr_training_data/crops/kaggle_License (898)_0.jpg,MH12ET7866,MH32AET7866,-23.6705,181.5
+trocr_training_data/crops/kaggle_License (899)_0.jpg,GJ1KR2485,GJ2KR2485,-11.6826,162.7
+trocr_training_data/crops/kaggle_License (9)_0.jpg,DL1CP0290,DL1CPO290,-3.4035,174.6
+trocr_training_data/crops/kaggle_License (90)_0.jpg,MH42H3088,MH42HA2088,-30.3718,168.2
+trocr_training_data/crops/kaggle_License (900)_0.jpg,GJ1KR2485,GJ2KR2485,-11.6826,166.1
+trocr_training_data/crops/kaggle_License (901)_0.jpg,MH06AL833,MH06ALS3333,-10.4480,179.7
+trocr_training_data/crops/kaggle_License (902)_0.jpg,MH06AL833,MH06ALS3333,-10.4480,176.3
+trocr_training_data/crops/kaggle_License (903)_0.jpg,UP14DT5151,UP14DT5151,-0.0783,169.5
+trocr_training_data/crops/kaggle_License (904)_0.jpg,UP14DT5151,UP14DT5151,-0.0783,184.3
+trocr_training_data/crops/kaggle_License (905)_0.jpg,MH15CT1188,MH15CT1188,-2.3057,175.3
+trocr_training_data/crops/kaggle_License (906)_0.jpg,MH15CT1188,MH15CT1188,-2.3057,176.1
+trocr_training_data/crops/kaggle_License (907)_0.jpg,WB02W7187,WB02W7187,-1.1354,174.1
+trocr_training_data/crops/kaggle_License (908)_0.jpg,WB02W7187,WB02W7187,-1.1354,162.9
+trocr_training_data/crops/kaggle_License (909)_0.jpg,AP04Q4949,AP04Q4949,-5.6574,151.5
+trocr_training_data/crops/kaggle_License (91)_0.jpg,KA34N3007,KA34N3007,-3.7418,160.8
+trocr_training_data/crops/kaggle_License (910)_0.jpg,AP04Q4949,AP04Q4949,-5.6574,168.5
+trocr_training_data/crops/kaggle_License (911)_0.jpg,TN01AJ8334,TN01AJ8334,-2.4271,182.9
+trocr_training_data/crops/kaggle_License (912)_0.jpg,TN01AJ8334,TN01AJ8334,-2.4271,178.7
+trocr_training_data/crops/kaggle_License (913)_0.jpg,DL1CP6078,DL1CP6078,-6.6911,155.8
+trocr_training_data/crops/kaggle_License (914)_0.jpg,DL1CP6078,DL1CP6078,-6.6911,163.9
+trocr_training_data/crops/kaggle_License (915)_0.jpg,DL1CP6078,DL1CP6078,-6.5609,169.4
+trocr_training_data/crops/kaggle_License (916)_0.jpg,DL1CP6078,DL1CP6078,-6.5609,173.5
+trocr_training_data/crops/kaggle_License (917)_0.jpg,UP14BP0510,UP14BP0510,-1.5739,188.1
+trocr_training_data/crops/kaggle_License (918)_0.jpg,UP14BP0510,UP14BP0510,-1.5739,184.5
+trocr_training_data/crops/kaggle_License (919)_0.jpg,WB22U6847,WB22U6847,-4.4479,168.3
+trocr_training_data/crops/kaggle_License (92)_0.jpg,KA34N3007,KA34N3007,-3.7418,152.8
+trocr_training_data/crops/kaggle_License (920)_0.jpg,WB22U6847,WB22U6847,-4.4479,165.4
+trocr_training_data/crops/kaggle_License (921)_0.jpg,PB10DW3466,PB10DDW3466,-7.1825,188.0
+trocr_training_data/crops/kaggle_License (922)_0.jpg,PB10DW3466,PB10DDW3466,-7.1825,185.1
+trocr_training_data/crops/kaggle_License (923)_0.jpg,MH14DA0570,MH14DA0570,-3.8394,181.0
+trocr_training_data/crops/kaggle_License (924)_0.jpg,MH14DA0570,MH14DA0570,-3.8394,184.5
+trocr_training_data/crops/kaggle_License (925)_0.jpg,MH14DA0570,MH14DA0570,-2.9154,183.8
+trocr_training_data/crops/kaggle_License (926)_0.jpg,MH14DA0570,MH14DA0570,-2.9154,172.5
+trocr_training_data/crops/kaggle_License (927)_0.jpg,MH14DA0570,MH14DA0570,-2.9020,182.5
+trocr_training_data/crops/kaggle_License (928)_0.jpg,MH14DA0570,MH14DA0570,-2.9020,178.0
+trocr_training_data/crops/kaggle_License (929)_0.jpg,MH05AJ9011,MH05AJ9011,-2.5314,179.3
+trocr_training_data/crops/kaggle_License (93)_0.jpg,MH12EM5804,MH12EM5804,-0.3578,182.0
+trocr_training_data/crops/kaggle_License (930)_0.jpg,MH05AJ9011,MH05AJ9011,-2.5314,174.6
+trocr_training_data/crops/kaggle_License (931)_0.jpg,TN22BW4008,TN22BW4008,-3.7287,169.4
+trocr_training_data/crops/kaggle_License (932)_0.jpg,TN22BW4008,TN22BW4008,-3.7287,174.4
+trocr_training_data/crops/kaggle_License (933)_0.jpg,AP26AD199,AP26AD199,-0.8478,170.1
+trocr_training_data/crops/kaggle_License (934)_0.jpg,AP26AD199,AP26AD199,-0.8478,169.9
+trocr_training_data/crops/kaggle_License (935)_0.jpg,HR26BE1394,HR26BE1394,-0.2097,179.5
+trocr_training_data/crops/kaggle_License (936)_0.jpg,HR26BE1394,HR26BE1394,-0.2097,179.8
+trocr_training_data/crops/kaggle_License (937)_0.jpg,MH48A6131,MH48ABA6131,-10.4507,261.8
+trocr_training_data/crops/kaggle_License (938)_0.jpg,MH48A6131,MH48ABA6131,-10.4507,184.6
+trocr_training_data/crops/kaggle_License (939)_0.jpg,DL3CAS4229,DL3CAS4229,-0.7678,172.2
+trocr_training_data/crops/kaggle_License (94)_0.jpg,MH12EM5804,MH12EM5804,-0.3578,186.3
+trocr_training_data/crops/kaggle_License (940)_0.jpg,DL3CAS4229,DL3CAS4229,-0.7678,174.0
+trocr_training_data/crops/kaggle_License (941)_0.jpg,MH01AX7656,MH01TAX7656,-24.5135,184.2
+trocr_training_data/crops/kaggle_License (942)_0.jpg,MH01AX7656,MH01TAX7656,-24.5135,187.3
+trocr_training_data/crops/kaggle_00000002_1.jpg,KA04JQ5657,KA02UO5657,-14.0299,167.2
+trocr_training_data/crops/kaggle_00000003_0.jpg,TN33BR0909,BR69G991,-11.0324,163.2
+trocr_training_data/crops/kaggle_00000009_0.jpg,TN22DQ6016,TN22DO6016,-13.0154,174.7
+trocr_training_data/crops/kaggle_00000011_1.jpg,KL04AM165,MH4CK1659,-22.6995,163.3
+trocr_training_data/crops/kaggle_00000012_0.jpg,GJ01MW7581,AR19A1911,-25.2066,166.5
+trocr_training_data/crops/kaggle_00000014_1.jpg,UP14DV8828,UP14DV1828,-20.2242,199.8
+trocr_training_data/crops/kaggle_00000015_1.jpg,JH24C1100,JH24P2400,-23.3572,174.1
+trocr_training_data/crops/kaggle_00000019_1.jpg,KL17T2393,LD39S3333,-26.2782,154.3
+trocr_training_data/crops/kaggle_00000020_1.jpg,TN57M0297,TN57MLM1110,-22.2846,180.3
+trocr_training_data/crops/kaggle_00000020_4.jpg,KL13AJ1664,RJ1G64,-8.6058,158.3
+trocr_training_data/crops/kaggle_00000020_9.jpg,KL14T9274,KL22ZZ4,-13.6211,174.6
+trocr_training_data/crops/kaggle_00000023_1.jpg,TN72BF3366,33BH6673BJ,-40.0379,174.9
+trocr_training_data/crops/kaggle_00000029_1.jpg,JH01R004,OD4DO4100,-25.8936,161.9
+trocr_training_data/crops/kaggle_00000042_0.jpg,GJ04CF7956,GJ07E7956,-14.7838,176.1
+trocr_training_data/crops/kaggle_00000045_1.jpg,KL12H2880,KL18B0010,-29.7258,165.6
+trocr_training_data/crops/kaggle_00000053_1.jpg,TN66U7498,OD22O8008,-30.0309,168.9
+trocr_training_data/crops/kaggle_00000054_1.jpg,UP54Z0690,UP54UP54,-9.1646,178.0
+trocr_training_data/crops/kaggle_00000062_1.jpg,TN06O0008,TN10O0011,-22.1814,167.2
+trocr_training_data/crops/kaggle_00000067_1.jpg,AS10M4804,AS10M464,-12.6527,159.8
+trocr_training_data/crops/kaggle_00000073_1.jpg,KL12H2880,KL13AM1,-16.7524,171.1
+trocr_training_data/crops/kaggle_00000085_0.jpg,GJ23BM9629,BR19M9629,-15.1921,166.7
+trocr_training_data/crops/kaggle_00000088_0.jpg,KL07CQ2360,SK23G0001,-24.8040,158.2
+trocr_training_data/crops/kaggle_00000093_1.jpg,WB74AL5823,WB82S823,-18.7677,160.6
+trocr_training_data/crops/kaggle_00000102_1.jpg,AN01N7510,TS10ING1010,-25.8003,185.3
+trocr_training_data/crops/kaggle_00000107_1.jpg,KL55X3310,CH10PMD1000,-31.9309,180.5
+trocr_training_data/crops/kaggle_00000109_0.jpg,KL55X3310,CG12N2174,-23.3631,156.2
+trocr_training_data/crops/kaggle_00000113_0.jpg,KL23Q8091,KL23BC808,-9.0254,181.2
+trocr_training_data/crops/kaggle_00000113_1.jpg,KL23Q8091,OD08TMS1008,-36.0308,181.9
+trocr_training_data/crops/kaggle_00000121_1.jpg,KL47F228,KL22R4778,-18.7724,151.9
+trocr_training_data/crops/kaggle_00000123_0.jpg,TN33BR0909,BR1N3551,-10.2340,154.6
+trocr_training_data/crops/kaggle_00000125_1.jpg,AP11M3804,AP38G414,-12.2309,187.5
+trocr_training_data/crops/kaggle_00000165_1.jpg,KL39F1895,CH18P5951,-29.2414,162.5
+trocr_training_data/crops/kaggle_00000181_0.jpg,KL01AU585,KL01S85,-11.9721,160.9
+trocr_training_data/crops/kaggle_00000182_0.jpg,KA03MY00,KA03MY0008,-12.7055,179.9
+trocr_training_data/crops/kaggle_00000194_1.jpg,TN72BB4105,TN41G51,-13.4774,160.6
+trocr_training_data/crops/kaggle_00000204_1.jpg,KL17T2393,NL39JJJ1123,-34.8575,187.0
+trocr_training_data/crops/kaggle_00000204_3.jpg,RJ36SP7636,AP76J636,-21.3142,167.5
+trocr_training_data/crops/kaggle_00000208_1.jpg,KL41P7714,KL7Z14,-6.8518,158.9
+trocr_training_data/crops/kaggle_00000213_1.jpg,KL49G4801,KL48O1,-11.2809,162.0
+trocr_training_data/crops/kaggle_00000213_3.jpg,KL706464,KL2ZZ0162,-16.0737,163.4
+trocr_training_data/crops/kaggle_00000215_1.jpg,MH03CE9253,MH03R53,-10.7954,167.7
+trocr_training_data/crops/kaggle_00000217_1.jpg,TN59AQ1515,CH11C6472,-19.9328,166.3
+trocr_training_data/crops/kaggle_00000243_0.jpg,MP07NF9055,MP05SNE5,-19.6159,186.2
+trocr_training_data/crops/kaggle_00000251_1.jpg,TN11AL1014,PB21A1411,-22.3226,166.8
+trocr_training_data/crops/kaggle_00000272_1.jpg,WB74AL5823,ML58B2313,-27.5208,151.4
+trocr_training_data/crops/kaggle_00000289_1.jpg,TN19AF2112,TN19AS1251,-20.3056,178.8
+trocr_training_data/crops/kaggle_00000291_5.jpg,PB29AC5100,OR29ACC1100,-31.6472,171.8
+trocr_training_data/crops/kaggle_00000334_1.jpg,JK16K1616,UK1G1616,-17.5539,155.1
+trocr_training_data/crops/kaggle_00000369_0.jpg,KL65E1000,KL1GGG5,-12.2056,165.2
+trocr_training_data/crops/kaggle_00000369_3.jpg,TN66U7498,TN74D81,-18.8024,262.5
+trocr_training_data/crops/kaggle_00000371_2.jpg,KL11BO6964,KL11B62,-8.9812,160.0
+trocr_training_data/crops/kaggle_00000373_0.jpg,AP39BD0606,AP36BOD1111,-28.6082,178.9
+trocr_training_data/crops/kaggle_00000376_1.jpg,KL07CP0269,KL02O769,-16.0224,157.8
+trocr_training_data/crops/kaggle_00000383_1.jpg,KL18S2728,KL12Z81,-16.3817,163.4
+trocr_training_data/crops/kaggle_00000395_1.jpg,UP14DH4701,UP14A701,-14.7694,165.8
+trocr_training_data/crops/kaggle_00000417_0.jpg,KA18N9500,KA18KA1000,-20.6396,170.1
+trocr_training_data/crops/kaggle_00000434_0.jpg,BB44N4444,BR44A44,-13.9870,158.4
+trocr_training_data/crops/kaggle_License (1393)_0.jpg,GJ1HR7130,71BH1111TM,-42.1990,160.2
+trocr_training_data/crops/kaggle_License (1394)_0.jpg,GJ1HR7130,71BH1111TM,-42.1990,148.1
+trocr_training_data/crops/kaggle_License (1453)_0.jpg,MH12ET7118,MH8ET118,-20.0593,150.4
+trocr_training_data/crops/kaggle_License (1454)_0.jpg,MH12ET7118,MH8ET118,-20.0593,155.1
+trocr_training_data/crops/kaggle_License (1491)_0.jpg,MH14BK7373,WB73MBX1373,-26.5732,172.4
+trocr_training_data/crops/kaggle_License (1492)_0.jpg,MH14BK7373,WB73MBX1373,-26.5732,179.4
+trocr_training_data/crops/kaggle_License (1815)_0.jpg,AL9900,ML99Q0010,-32.9977,162.3
+trocr_training_data/crops/kaggle_License (1816)_0.jpg,AL9900,ML99Q0010,-32.9977,163.1
+trocr_training_data/crops/kaggle_License (23)_0.jpg,Z6539,AS39CVV1112,-38.6540,180.2
+trocr_training_data/crops/kaggle_License (24)_0.jpg,Z6539,AS39CVV1112,-38.6540,178.2
+trocr_training_data/crops/kaggle_License (313)_0.jpg,C0160,CH60NE0160,-37.1606,163.9
+trocr_training_data/crops/kaggle_License (314)_0.jpg,C0160,CH60NE0160,-37.1606,157.7
+trocr_training_data/crops/kaggle_License (463)_0.jpg,MH43X,MH43JX43,-18.4092,171.5
+trocr_training_data/crops/kaggle_License (464)_0.jpg,MH43X,MH43JX43,-18.4092,162.3
+trocr_training_data/crops/kaggle_License (465)_0.jpg,MH43X7863,MH43AXX1111,-28.3693,186.0
+trocr_training_data/crops/kaggle_License (466)_0.jpg,MH43X7863,MH43AXX1111,-28.3693,185.0
